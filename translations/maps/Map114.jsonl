@@ -1,0 +1,3 @@
+{"id": "Map114.rvdata2#0", "file": "Map114.rvdata2", "path": "$.@events{10}.@pages[0].@list[2].@parameters[0]", "jp": "宝箱には鍵が掛かっている……", "cn": "宝箱上挂着锁……"}
+{"id": "Map114.rvdata2#1", "file": "Map114.rvdata2", "path": "$.@events{11}.@pages[0].@list[10].@parameters[0]", "jp": "3700\\G 手に入れた！", "cn": "3700\\G 入手了！"}
+{"id": "Map114.rvdata2#2", "file": "Map114.rvdata2", "path": "$.@display_name", "jp": "ピラミッド 1F", "cn": "金字塔 1F"}

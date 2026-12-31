@@ -1,0 +1,12 @@
+{"id": "Map363.rvdata2#0", "file": "Map363.rvdata2", "path": "$.@events{2}.@pages[0].@list[0].@parameters[0]", "jp": "明かり設定3300300", "cn": "照明设置3300300"}
+{"id": "Map363.rvdata2#1", "file": "Map363.rvdata2", "path": "$.@events{3}.@pages[0].@list[0].@parameters[0]", "jp": "明かり設定3300300", "cn": "照明设置3300300"}
+{"id": "Map363.rvdata2#2", "file": "Map363.rvdata2", "path": "$.@events{4}.@pages[0].@list[0].@parameters[0]", "jp": "明かり設定3300300", "cn": "照明设置3300300"}
+{"id": "Map363.rvdata2#3", "file": "Map363.rvdata2", "path": "$.@events{5}.@pages[0].@list[0].@parameters[0]", "jp": "明かり設定3300300", "cn": "照明设置3300300"}
+{"id": "Map363.rvdata2#4", "file": "Map363.rvdata2", "path": "$.@events{8}.@pages[0].@list[12].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map363.rvdata2#5", "file": "Map363.rvdata2", "path": "$.@events{8}.@pages[0].@list[13].@parameters[0]", "jp": "このアイテムで、さっきの階段を降りる事ができるだろう。", "cn": "有了这个道具，就能走下刚才那个楼梯了吧。"}
+{"id": "Map363.rvdata2#6", "file": "Map363.rvdata2", "path": "$.@events{8}.@pages[0].@list[14].@parameters[0]", "jp": "さあ、行くぞ！", "cn": "好了，出发吧！"}
+{"id": "Map363.rvdata2#7", "file": "Map363.rvdata2", "path": "$.@events{8}.@pages[0].@list[19].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map363.rvdata2#8", "file": "Map363.rvdata2", "path": "$.@events{8}.@pages[0].@list[20].@parameters[0]", "jp": "このアイテムで、さっきの階段を降りる事ができますね。", "cn": "有了这个道具，就可以下刚才的楼梯了呢。"}
+{"id": "Map363.rvdata2#9", "file": "Map363.rvdata2", "path": "$.@events{8}.@pages[0].@list[21].@parameters[0]", "jp": "さあ、行きましょう！", "cn": "好了，出发吧！"}
+{"id": "Map363.rvdata2#10", "file": "Map363.rvdata2", "path": "$.@events{9}.@pages[0].@list[1].@parameters[0]", "jp": "壺は蜜壺だった！", "cn": "壶是蜜壶！"}
+{"id": "Map363.rvdata2#11", "file": "Map363.rvdata2", "path": "$.@display_name", "jp": "リリィの館 2F", "cn": "莉莉的馆 2F"}

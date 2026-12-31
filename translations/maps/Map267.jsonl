@@ -1,0 +1,38 @@
+{"id": "Map267.rvdata2#0", "file": "Map267.rvdata2", "path": "$.@events{7}.@pages[0].@list[6].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map267.rvdata2#1", "file": "Map267.rvdata2", "path": "$.@events{7}.@pages[0].@list[7].@parameters[0]", "jp": "これで、オリハルコン装備が作れるな。", "cn": "这样，就能制作出奥利哈钢装备了。"}
+{"id": "Map267.rvdata2#2", "file": "Map267.rvdata2", "path": "$.@events{7}.@pages[0].@list[8].@parameters[0]", "jp": "さっそく鍛冶屋に行くぞ！", "cn": "马上就去铁匠铺吧！"}
+{"id": "Map267.rvdata2#3", "file": "Map267.rvdata2", "path": "$.@events{7}.@pages[0].@list[13].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map267.rvdata2#4", "file": "Map267.rvdata2", "path": "$.@events{7}.@pages[0].@list[14].@parameters[0]", "jp": "これで、オリハルコンの装備が作れますね。", "cn": "这样，就能制作出奥利哈钢装备了呢。"}
+{"id": "Map267.rvdata2#5", "file": "Map267.rvdata2", "path": "$.@events{7}.@pages[0].@list[15].@parameters[0]", "jp": "さっそく鍛冶屋に行きましょう！", "cn": "马上就去铁匠铺吧！"}
+{"id": "Map267.rvdata2#6", "file": "Map267.rvdata2", "path": "$.@events{8}.@pages[0].@list[3].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map267.rvdata2#7", "file": "Map267.rvdata2", "path": "$.@events{8}.@pages[0].@list[4].@parameters[0]", "jp": "このフロアには溶岩が流れているな……", "cn": "这一层有熔岩流动啊……"}
+{"id": "Map267.rvdata2#8", "file": "Map267.rvdata2", "path": "$.@events{8}.@pages[0].@list[5].@parameters[0]", "jp": "無理に渡れない事もないが、対策がなければダメージを受けるぞ。", "cn": "虽然不是不能强行渡过，但没有对策的话会受伤的。"}
+{"id": "Map267.rvdata2#9", "file": "Map267.rvdata2", "path": "$.@events{8}.@pages[0].@list[10].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map267.rvdata2#10", "file": "Map267.rvdata2", "path": "$.@events{8}.@pages[0].@list[11].@parameters[0]", "jp": "このフロアには溶岩が流れていますね……", "cn": "这个楼层有岩浆流过呢……"}
+{"id": "Map267.rvdata2#11", "file": "Map267.rvdata2", "path": "$.@events{8}.@pages[0].@list[12].@parameters[0]", "jp": "強引に渡る事も可能ですが、対策がなければダメージを受けますよ。", "cn": "虽然可以强行渡过，但没有对策的话会受伤哦。"}
+{"id": "Map267.rvdata2#12", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[8].@parameters[0]", "jp": "宝箱はハコイリだった！", "cn": "宝箱是箱中千金！"}
+{"id": "Map267.rvdata2#13", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[10].@parameters[0]", "jp": "【ハコイリ】", "cn": "【箱中千金】"}
+{"id": "Map267.rvdata2#14", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[11].@parameters[0]", "jp": "ひゃぁっ！　熱いです！", "cn": "哈咿！　好烫！"}
+{"id": "Map267.rvdata2#15", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[12].@parameters[0]", "jp": "よ、溶岩が……！　ひゃぁぁっ！", "cn": "哇，岩浆……！　哈咿咿！"}
+{"id": "Map267.rvdata2#16", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[14].@parameters[0]", "jp": "しかしハコイリは、溶岩を浴びてもがいている……", "cn": "然而箱中千金，正在熔岩中挣扎……"}
+{"id": "Map267.rvdata2#17", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[15].@parameters[0]", "jp": "助けてあげますか？", "cn": "要救他吗？"}
+{"id": "Map267.rvdata2#18", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[16].@parameters[0][0]", "jp": "助けてあげる", "cn": "我会帮助你"}
+{"id": "Map267.rvdata2#19", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[16].@parameters[0][1]", "jp": "放っておく", "cn": "放任不管"}
+{"id": "Map267.rvdata2#20", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[17].@parameters[1]", "jp": "助けてあげる", "cn": "我会帮助你"}
+{"id": "Map267.rvdata2#21", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[19].@parameters[0]", "jp": "【ルカ】", "cn": "【鲁卡】"}
+{"id": "Map267.rvdata2#22", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[20].@parameters[0]", "jp": "仕方ないなぁ……", "cn": "真拿你没办法呢……"}
+{"id": "Map267.rvdata2#23", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[22].@parameters[0]", "jp": "ルカ達は、ハコイリを溶岩から運び出した……", "cn": "鲁卡一行人，把箱中千金从熔岩中救了出来……"}
+{"id": "Map267.rvdata2#24", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[29].@parameters[1]", "jp": "放っておく", "cn": "放任不管"}
+{"id": "Map267.rvdata2#25", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[31].@parameters[0]", "jp": "【ハコイリ】", "cn": "【箱中千金】"}
+{"id": "Map267.rvdata2#26", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[32].@parameters[0]", "jp": "ひ、ひどい……！　ひゃぁぁぁっ！！", "cn": "好、好过分……！　哈咿咿咿咿！！"}
+{"id": "Map267.rvdata2#27", "file": "Map267.rvdata2", "path": "$.@events{9}.@pages[0].@list[40].@parameters[0]", "jp": "ハコイリは宝箱に引っ込んでしまった……", "cn": "箱中千金躲进了宝箱里……"}
+{"id": "Map267.rvdata2#28", "file": "Map267.rvdata2", "path": "$.@events{10}.@pages[0].@list[4].@parameters[0]", "jp": "【ハコイリ】", "cn": "【箱中千金】"}
+{"id": "Map267.rvdata2#29", "file": "Map267.rvdata2", "path": "$.@events{10}.@pages[0].@list[5].@parameters[0]", "jp": "ありがとうございます。", "cn": "非常感谢。"}
+{"id": "Map267.rvdata2#30", "file": "Map267.rvdata2", "path": "$.@events{10}.@pages[0].@list[6].@parameters[0]", "jp": "お礼に、これを受け取って下さい♪", "cn": "作为谢礼，请收下这个♪"}
+{"id": "Map267.rvdata2#31", "file": "Map267.rvdata2", "path": "$.@events{10}.@pages[0].@list[10].@parameters[0]", "jp": "【ハコイリ】", "cn": "【箱中千金】"}
+{"id": "Map267.rvdata2#32", "file": "Map267.rvdata2", "path": "$.@events{10}.@pages[0].@list[11].@parameters[0]", "jp": "もう一つ、良い事を教えて差し上げましょう。", "cn": "再告诉你一个好消息。"}
+{"id": "Map267.rvdata2#33", "file": "Map267.rvdata2", "path": "$.@events{10}.@pages[0].@list[12].@parameters[0]", "jp": "ハピネス村から東方向に外海を進めば、ミミックの楽園があるとか。", "cn": "听说从幸福村向东出海，有一个宝箱怪的乐园。"}
+{"id": "Map267.rvdata2#34", "file": "Map267.rvdata2", "path": "$.@events{10}.@pages[1].@list[1].@parameters[0]", "jp": "【ハコイリ】", "cn": "【箱中千金】"}
+{"id": "Map267.rvdata2#35", "file": "Map267.rvdata2", "path": "$.@events{10}.@pages[1].@list[2].@parameters[0]", "jp": "助けて頂いたお礼に、良い事を教えて差し上げましょう。", "cn": "作为救了我的感谢，告诉你一个好消息。"}
+{"id": "Map267.rvdata2#36", "file": "Map267.rvdata2", "path": "$.@events{10}.@pages[1].@list[3].@parameters[0]", "jp": "ハピネス村から東方向に外海を進めば、ミミックの楽園があるとか。", "cn": "听说从幸福村向东出海，有一个宝箱怪的乐园。"}
+{"id": "Map267.rvdata2#37", "file": "Map267.rvdata2", "path": "$.@display_name", "jp": "溶岩鉱窟 B1F", "cn": "熔岩矿窟 B1F"}

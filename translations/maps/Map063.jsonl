@@ -1,0 +1,3 @@
+{"id": "Map063.rvdata2#0", "file": "Map063.rvdata2", "path": "$.@events{2}.@pages[0].@list[2].@parameters[0]", "jp": "「兵士の鍵」で鍵を開けた！", "cn": "用「士兵之钥」打开了锁！"}
+{"id": "Map063.rvdata2#1", "file": "Map063.rvdata2", "path": "$.@events{2}.@pages[0].@list[15].@parameters[0]", "jp": "宝箱には鍵が掛かっている……", "cn": "宝箱上挂着锁……"}
+{"id": "Map063.rvdata2#2", "file": "Map063.rvdata2", "path": "$.@display_name", "jp": "試しの洞窟 B2F", "cn": "试炼洞窟 B2F"}

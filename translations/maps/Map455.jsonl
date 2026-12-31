@@ -1,0 +1,69 @@
+{"id": "Map455.rvdata2#6", "file": "Map455.rvdata2", "path": "$.@events{10}.@pages[0].@list[1].@parameters[0]", "jp": "【メイド】", "cn": "【女仆】"}
+{"id": "Map455.rvdata2#7", "file": "Map455.rvdata2", "path": "$.@events{10}.@pages[0].@list[2].@parameters[0]", "jp": "ご用を申し付け下さい。", "cn": "请吩咐。"}
+{"id": "Map455.rvdata2#8", "file": "Map455.rvdata2", "path": "$.@events{10}.@pages[0].@list[3].@parameters[0]", "jp": "座標取得エラーにより、城内ワープは使用不可能です。", "cn": "由于坐标获取错误，城内传送无法使用。"}
+{"id": "Map455.rvdata2#9", "file": "Map455.rvdata2", "path": "$.@events{10}.@pages[0].@list[4].@parameters[0]", "jp": "unlimited_choices(11, [\"パーティを編集する\",", "cn": "unlimited_choices(11, [\"编辑队伍\","}
+{"id": "Map455.rvdata2#10", "file": "Map455.rvdata2", "path": "$.@events{10}.@pages[0].@list[5].@parameters[0]", "jp": "\"パーティの登録・呼び出しを行う\",", "cn": "\"进行队伍的录入・呼出\","}
+{"id": "Map455.rvdata2#11", "file": "Map455.rvdata2", "path": "$.@events{10}.@pages[0].@list[6].@parameters[0]", "jp": "\"アイテム倉庫を使う\", ", "cn": "\"使用物品仓库\", "}
+{"id": "Map455.rvdata2#12", "file": "Map455.rvdata2", "path": "$.@events{10}.@pages[0].@list[7].@parameters[0]", "jp": "\"控えメンバーの装備を全て外す\",  ", "cn": "\"卸下所有替补成员的装备\",  "}
+{"id": "Map455.rvdata2#13", "file": "Map455.rvdata2", "path": "$.@events{10}.@pages[0].@list[8].@parameters[0]", "jp": "\"用はない\"])", "cn": "\"没有事情\"])"}
+{"id": "Map455.rvdata2#14", "file": "Map455.rvdata2", "path": "$.@events{10}.@pages[0].@list[17].@parameters[0][0]", "jp": "登録したパーティを呼び出す", "cn": "呼出已录入的队伍"}
+{"id": "Map455.rvdata2#15", "file": "Map455.rvdata2", "path": "$.@events{10}.@pages[0].@list[17].@parameters[0][1]", "jp": "パーティを登録する ", "cn": "录入队伍 "}
+{"id": "Map455.rvdata2#16", "file": "Map455.rvdata2", "path": "$.@events{10}.@pages[0].@list[17].@parameters[0][2]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map455.rvdata2#17", "file": "Map455.rvdata2", "path": "$.@events{10}.@pages[0].@list[18].@parameters[1]", "jp": "登録したパーティを呼び出す", "cn": "呼出已录入的队伍"}
+{"id": "Map455.rvdata2#18", "file": "Map455.rvdata2", "path": "$.@events{10}.@pages[0].@list[21].@parameters[1]", "jp": "パーティを登録する ", "cn": "录入队伍 "}
+{"id": "Map455.rvdata2#19", "file": "Map455.rvdata2", "path": "$.@events{10}.@pages[0].@list[24].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map455.rvdata2#20", "file": "Map455.rvdata2", "path": "$.@events{12}.@pages[1].@list[1].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map455.rvdata2#21", "file": "Map455.rvdata2", "path": "$.@events{12}.@pages[1].@list[2].@parameters[0]", "jp": "どれだけ戦ったって無駄さ！", "cn": "无论战斗多少次都是徒劳的！"}
+{"id": "Map455.rvdata2#22", "file": "Map455.rvdata2", "path": "$.@events{12}.@pages[1].@list[3].@parameters[0]", "jp": "僕は偏在しているんだからね！", "cn": "因为我无处不在！"}
+{"id": "Map455.rvdata2#23", "file": "Map455.rvdata2", "path": "$.@events{13}.@pages[1].@list[1].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map455.rvdata2#24", "file": "Map455.rvdata2", "path": "$.@events{13}.@pages[1].@list[2].@parameters[0]", "jp": "どれだけ戦ったって無駄さ！", "cn": "无论战斗多少次都是徒劳的！"}
+{"id": "Map455.rvdata2#25", "file": "Map455.rvdata2", "path": "$.@events{13}.@pages[1].@list[3].@parameters[0]", "jp": "僕は偏在しているんだからね！", "cn": "因为我无处不在！"}
+{"id": "Map455.rvdata2#26", "file": "Map455.rvdata2", "path": "$.@events{14}.@pages[1].@list[1].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map455.rvdata2#27", "file": "Map455.rvdata2", "path": "$.@events{14}.@pages[1].@list[2].@parameters[0]", "jp": "どれだけ戦ったって無駄さ！", "cn": "无论战斗多少次都是徒劳的！"}
+{"id": "Map455.rvdata2#28", "file": "Map455.rvdata2", "path": "$.@events{14}.@pages[1].@list[3].@parameters[0]", "jp": "僕は偏在しているんだからね！", "cn": "因为我无处不在！"}
+{"id": "Map455.rvdata2#29", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[1].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map455.rvdata2#30", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[2].@parameters[0]", "jp": "なっ……！　ポケット魔王城が……！！", "cn": "什么……！　口袋魔王城……！！"}
+{"id": "Map455.rvdata2#31", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[4].@parameters[0]", "jp": "アピロ・ラゴスの放った混沌の瘴気が、室内を侵蝕する。", "cn": "阿皮洛・拉戈斯释放的混沌瘴气，正在侵蚀室内。"}
+{"id": "Map455.rvdata2#32", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[5].@parameters[0]", "jp": "時空が歪み、僕達の存在する空間を蚕食する――", "cn": "时空扭曲，蚕食着我们所在的空间――"}
+{"id": "Map455.rvdata2#33", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[9].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map455.rvdata2#34", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[10].@parameters[0]", "jp": "あははははっ！！", "cn": "啊哈哈哈哈！！"}
+{"id": "Map455.rvdata2#35", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[11].@parameters[0]", "jp": "みんな、混沌に呑み込まれて消えるのさ！！", "cn": "大家，都会被混沌吞噬而消失的！！"}
+{"id": "Map455.rvdata2#36", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[13].@parameters[0]", "jp": "まずい、このままではポケット魔王城は崩壊する。", "cn": "糟了，这样下去口袋魔王城会崩塌的。"}
+{"id": "Map455.rvdata2#37", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[14].@parameters[0]", "jp": "なんとしても、アピロ・ラゴスを止めないと――", "cn": "无论如何，必须阻止阿皮洛・拉戈斯――"}
+{"id": "Map455.rvdata2#38", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[16].@parameters[0]", "jp": "【ルカ】", "cn": "【鲁卡】"}
+{"id": "Map455.rvdata2#39", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[17].@parameters[0]", "jp": "くっ、戦うしかない！", "cn": "可恶，只能战斗了！"}
+{"id": "Map455.rvdata2#40", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[18].@parameters[0]", "jp": "みんな、やるぞ！！", "cn": "大家，上吧！！"}
+{"id": "Map455.rvdata2#41", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[20].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map455.rvdata2#42", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[21].@parameters[0]", "jp": "あははっ、僕と遊びたいのぉ……？", "cn": "啊哈哈，想和我玩吗……？"}
+{"id": "Map455.rvdata2#43", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[22].@parameters[0]", "jp": "それじゃあ、相手をしてあげるよ！", "cn": "那就来陪我玩吧！"}
+{"id": "Map455.rvdata2#45", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[26].@parameters[0]", "jp": "お主には、一度会ったな……", "cn": "汝这家伙，我们见过一次……"}
+{"id": "Map455.rvdata2#46", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[27].@parameters[0]", "jp": "口上には飽いた、力を見せてもらおうか。", "cn": "已经听腻了你的废话，让我看看你的实力吧。"}
+{"id": "Map455.rvdata2#47", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[38].@parameters[0]", "jp": "アピロ・ラゴスを、倒した――", "cn": "阿皮洛・拉戈斯，被打倒了――"}
+{"id": "Map455.rvdata2#48", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[39].@parameters[0]", "jp": "それも、あっけなく――", "cn": "而且，还这么轻易――"}
+{"id": "Map455.rvdata2#49", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[41].@parameters[0]", "jp": "【モリガン】", "cn": "【摩莉甘】"}
+{"id": "Map455.rvdata2#50", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[42].@parameters[0]", "jp": "おい、やけに弱くなかったか……？", "cn": "喂，是不是太弱了……？"}
+{"id": "Map455.rvdata2#51", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[44].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map455.rvdata2#52", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[45].@parameters[0]", "jp": "気を抜くな、おそらくこいつは――", "cn": "别大意，恐怕这家伙是――"}
+{"id": "Map455.rvdata2#53", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[52].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map455.rvdata2#54", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[53].@parameters[0]", "jp": "そう、ボクは偏在しているのさ！", "cn": "没错，我可是无处不在的！"}
+{"id": "Map455.rvdata2#55", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[54].@parameters[0]", "jp": "白兎がそうだったようにね！", "cn": "就像白兔那样！"}
+{"id": "Map455.rvdata2#56", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[64].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map455.rvdata2#57", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[65].@parameters[0]", "jp": "ボクはどこにでもいるんだ！", "cn": "我可是无处不在的！"}
+{"id": "Map455.rvdata2#58", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[66].@parameters[0]", "jp": "何人でも、どこにでもね！　あはははっ！！", "cn": "无论多少人，无论在哪里！　哈哈哈哈！！"}
+{"id": "Map455.rvdata2#59", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[68].@parameters[0]", "jp": "次々に、周囲からアピロ・ラゴスが姿を見せる。", "cn": "一个接一个，阿皮洛・拉戈斯从周围现身。"}
+{"id": "Map455.rvdata2#60", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[69].@parameters[0]", "jp": "敵は多勢、まともに戦っても勝ち目はない――", "cn": "敌人众多，正面对抗毫无胜算――"}
+{"id": "Map455.rvdata2#62", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[73].@parameters[0]", "jp": "ふん、分裂体とは小癪な真似を。", "cn": "哼，分裂体这种小把戏真让人不爽。"}
+{"id": "Map455.rvdata2#63", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[74].@parameters[0]", "jp": "大昔の妾のような凌ぎ方をしおるわ…。", "cn": "像妾身当年那样耍花招…。"}
+{"id": "Map455.rvdata2#64", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[78].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map455.rvdata2#65", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[79].@parameters[0]", "jp": "いちいち相手にしていられません！", "cn": "没时间一个个对付了！"}
+{"id": "Map455.rvdata2#66", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[80].@parameters[0]", "jp": "逃げますよ！", "cn": "我们逃吧！"}
+{"id": "Map455.rvdata2#67", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[82].@parameters[0]", "jp": "【アスタロト】", "cn": "【阿斯塔洛特】"}
+{"id": "Map455.rvdata2#68", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[83].@parameters[0]", "jp": "逃げるって……どこへ！？", "cn": "逃跑……去哪里！？"}
+{"id": "Map455.rvdata2#69", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[85].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map455.rvdata2#70", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[86].@parameters[0]", "jp": "知るか！", "cn": "鬼知道！"}
+{"id": "Map455.rvdata2#71", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[87].@parameters[0]", "jp": "とにかく、ここから出るぞ！！", "cn": "总之，先离开这里！！"}
+{"id": "Map455.rvdata2#72", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[89].@parameters[0]", "jp": "混沌の使徒の襲撃を受け、混乱に陥ったポケット魔王城。", "cn": "受到混沌使徒的袭击，口袋魔王城陷入混乱。"}
+{"id": "Map455.rvdata2#73", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[90].@parameters[0]", "jp": "とにかくここから離れなければ、全滅は避けられない。", "cn": "总之不离开这里，全军覆没是不可避免的。"}
+{"id": "Map455.rvdata2#74", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[92].@parameters[0]", "jp": "とにかく今は、脱出を優先する。", "cn": "总之现在，优先考虑逃脱。"}
+{"id": "Map455.rvdata2#75", "file": "Map455.rvdata2", "path": "$.@events{15}.@pages[0].@list[93].@parameters[0]", "jp": "立ちはだかる敵は、倒すのが厄介なら逃げてしまおう――", "cn": "挡路的敌人，如果难以对付就逃吧――"}
+{"id": "Map455.rvdata2#76", "file": "Map455.rvdata2", "path": "$.@display_name", "jp": "ポケット魔王城 会議場", "cn": "口袋魔王城 会议场"}

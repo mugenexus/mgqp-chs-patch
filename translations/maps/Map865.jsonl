@@ -1,0 +1,833 @@
+{"id": "Map865.rvdata2#0", "file": "Map865.rvdata2", "path": "$.@events{8}.@pages[0].@list[6].@parameters[0]", "jp": "【ラルス】（好感度：\\V[3801]）", "cn": "【拉尔斯】（好感度：\\V[3801]）"}
+{"id": "Map865.rvdata2#1", "file": "Map865.rvdata2", "path": "$.@events{8}.@pages[0].@list[18].@parameters[0]", "jp": "【ラルス】（好感度：\\V[3801]）", "cn": "【拉尔斯】（好感度：\\V[3801]）"}
+{"id": "Map865.rvdata2#2", "file": "Map865.rvdata2", "path": "$.@events{8}.@pages[0].@list[30].@parameters[0]", "jp": "【ラルス】（好感度：\\V[3801]）", "cn": "【拉尔斯】（好感度：\\V[3801]）"}
+{"id": "Map865.rvdata2#3", "file": "Map865.rvdata2", "path": "$.@events{8}.@pages[0].@list[42].@parameters[0]", "jp": "【ラルス】（好感度：\\V[3801]）", "cn": "【拉尔斯】（好感度：\\V[3801]）"}
+{"id": "Map865.rvdata2#4", "file": "Map865.rvdata2", "path": "$.@events{8}.@pages[0].@list[52].@parameters[0]", "jp": "【ラルス】（好感度：\\V[3801]）", "cn": "【拉尔斯】（好感度：\\V[3801]）"}
+{"id": "Map865.rvdata2#5", "file": "Map865.rvdata2", "path": "$.@events{8}.@pages[0].@list[54].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#6", "file": "Map865.rvdata2", "path": "$.@events{8}.@pages[0].@list[55].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#7", "file": "Map865.rvdata2", "path": "$.@events{8}.@pages[0].@list[57].@parameters[0]", "jp": "unlimited_choices(11, [\"パーティに加える\",", "cn": "unlimited_choices(11, [\"加入队伍\","}
+{"id": "Map865.rvdata2#8", "file": "Map865.rvdata2", "path": "$.@events{8}.@pages[0].@list[58].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"やめる\"])", "cn": "\"查看礼物列表\",\"放弃\"])"}
+{"id": "Map865.rvdata2#9", "file": "Map865.rvdata2", "path": "$.@events{8}.@pages[0].@list[67].@parameters[0]", "jp": "好感度 500:バトルリスト", "cn": "好感度 500:战斗护腕"}
+{"id": "Map865.rvdata2#10", "file": "Map865.rvdata2", "path": "$.@events{8}.@pages[0].@list[68].@parameters[0]", "jp": "好感度2000:鼓動の指輪", "cn": "好感度2000:脉动之戒"}
+{"id": "Map865.rvdata2#11", "file": "Map865.rvdata2", "path": "$.@events{8}.@pages[0].@list[69].@parameters[0]", "jp": "好感度4000:剣の秘伝書", "cn": "好感度4000:剑之秘传书"}
+{"id": "Map865.rvdata2#12", "file": "Map865.rvdata2", "path": "$.@events{8}.@pages[0].@list[70].@parameters[0]", "jp": "好感度6000:ギガントリスト", "cn": "好感度6000:巨人护腕"}
+{"id": "Map865.rvdata2#13", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[6].@parameters[0]", "jp": "【ルヴィッサ】（好感度：\\V[3802]）", "cn": "【露维莎】（好感度：\\V[3802]）"}
+{"id": "Map865.rvdata2#14", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[7].@parameters[0]", "jp": "これあげるわ。", "cn": "这个给你。"}
+{"id": "Map865.rvdata2#15", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[8].@parameters[0]", "jp": "……何よ、私にはいらないだけよ。", "cn": "……什么啊，对我来说只是不需要的东西而已。"}
+{"id": "Map865.rvdata2#16", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[19].@parameters[0]", "jp": "【ルヴィッサ】（好感度：\\V[3802]）", "cn": "【露维莎】（好感度：\\V[3802]）"}
+{"id": "Map865.rvdata2#17", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[20].@parameters[0]", "jp": "これあげるわ。", "cn": "这个给你。"}
+{"id": "Map865.rvdata2#18", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[21].@parameters[0]", "jp": "……何よ、私にはいらないだけよ。", "cn": "……什么啊，对我来说只是不需要的东西而已。"}
+{"id": "Map865.rvdata2#19", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[32].@parameters[0]", "jp": "【ルヴィッサ】（好感度：\\V[3802]）", "cn": "【露维莎】（好感度：\\V[3802]）"}
+{"id": "Map865.rvdata2#20", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[33].@parameters[0]", "jp": "これあげるわ。", "cn": "这个给你。"}
+{"id": "Map865.rvdata2#21", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[34].@parameters[0]", "jp": "……何よ、私にはいらないだけよ。", "cn": "……什么啊，对我来说只是不需要的东西而已。"}
+{"id": "Map865.rvdata2#22", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[45].@parameters[0]", "jp": "【ルヴィッサ】（好感度：\\V[3802]）", "cn": "【露维莎】（好感度：\\V[3802]）"}
+{"id": "Map865.rvdata2#23", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[46].@parameters[0]", "jp": "これあげるわ。", "cn": "这个给你。"}
+{"id": "Map865.rvdata2#24", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[47].@parameters[0]", "jp": "……何よ、私にはいらないだけよ。", "cn": "……什么啊，对我来说只是不需要的东西而已。"}
+{"id": "Map865.rvdata2#25", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[56].@parameters[0]", "jp": "【ルヴィッサ】（好感度：\\V[3802]）", "cn": "【露维莎】（好感度：\\V[3802]）"}
+{"id": "Map865.rvdata2#26", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[57].@parameters[0]", "jp": "ねえ、私の力が必要でしょ？", "cn": "呐，你需要我的力量吧？"}
+{"id": "Map865.rvdata2#27", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[58].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#28", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#29", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[61].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#30", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[62].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#31", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[63].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"やめる\"])", "cn": "\"查看礼物列表\",\"放弃\"])"}
+{"id": "Map865.rvdata2#32", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[76].@parameters[0]", "jp": "好感度 500:ムーンオーブ", "cn": "好感度 500:月之宝珠"}
+{"id": "Map865.rvdata2#33", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[77].@parameters[0]", "jp": "好感度2000:天使の指輪", "cn": "好感度2000:天使之戒"}
+{"id": "Map865.rvdata2#34", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[78].@parameters[0]", "jp": "好感度4000:淫魔破りの呪符", "cn": "好感度4000:淫魔破除的咒符"}
+{"id": "Map865.rvdata2#35", "file": "Map865.rvdata2", "path": "$.@events{9}.@pages[0].@list[79].@parameters[0]", "jp": "好感度6000:奇跡のイヤリング", "cn": "好感度6000:奇迹耳环"}
+{"id": "Map865.rvdata2#36", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[6].@parameters[0]", "jp": "【エスト】（好感度：\\V[3803]）", "cn": "【艾斯特】（好感度：\\V[3803]）"}
+{"id": "Map865.rvdata2#37", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[7].@parameters[0]", "jp": "これで、もっと素敵になって……♡", "cn": "这样，会变得更漂亮……♡"}
+{"id": "Map865.rvdata2#38", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[18].@parameters[0]", "jp": "【エスト】（好感度：\\V[3803]）", "cn": "【艾斯特】（好感度：\\V[3803]）"}
+{"id": "Map865.rvdata2#39", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[19].@parameters[0]", "jp": "これで、もっと素敵になって……♡", "cn": "这样，会变得更漂亮……♡"}
+{"id": "Map865.rvdata2#40", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[30].@parameters[0]", "jp": "【エスト】（好感度：\\V[3803]）", "cn": "【艾斯特】（好感度：\\V[3803]）"}
+{"id": "Map865.rvdata2#41", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[31].@parameters[0]", "jp": "これで、もっと素敵になって……♡", "cn": "这样，会变得更漂亮……♡"}
+{"id": "Map865.rvdata2#42", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[42].@parameters[0]", "jp": "【エスト】（好感度：\\V[3803]）", "cn": "【艾斯特】（好感度：\\V[3803]）"}
+{"id": "Map865.rvdata2#43", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[43].@parameters[0]", "jp": "これで、もっと素敵になって……♡", "cn": "这样，会变得更漂亮……♡"}
+{"id": "Map865.rvdata2#44", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[52].@parameters[0]", "jp": "【エスト】（好感度：\\V[3803]）", "cn": "【艾斯特】（好感度：\\V[3803]）"}
+{"id": "Map865.rvdata2#45", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[53].@parameters[0]", "jp": "アタシとイイこと、シに行かない？", "cn": "要不要和我一起去做好事？"}
+{"id": "Map865.rvdata2#46", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[54].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#47", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[55].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#48", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[57].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#49", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[58].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#50", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[59].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#51", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[60].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#52", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[73].@parameters[0]", "jp": "好感度 500:淫具の書", "cn": "好感度 500:淫具之书"}
+{"id": "Map865.rvdata2#53", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[74].@parameters[0]", "jp": "好感度2000:リフレクトリング", "cn": "好感度2000:反射手环"}
+{"id": "Map865.rvdata2#54", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[75].@parameters[0]", "jp": "好感度4000:快楽のペンダント", "cn": "好感度4000:快乐之吊坠"}
+{"id": "Map865.rvdata2#55", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[76].@parameters[0]", "jp": "好感度6000:虹の髪飾り", "cn": "好感度6000:虹制发饰"}
+{"id": "Map865.rvdata2#56", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[82].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3803]）", "cn": "你想要什么？（好感度：\\V[3803]）"}
+{"id": "Map865.rvdata2#57", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[83].@parameters[0][0]", "jp": "騎乗位吸精（好感度:10）", "cn": "骑乘位吸精（好感度:10）"}
+{"id": "Map865.rvdata2#58", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[83].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#59", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[84].@parameters[1]", "jp": "騎乗位吸精（好感度:10）", "cn": "骑乘位吸精（好感度:10）"}
+{"id": "Map865.rvdata2#60", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[91].@parameters[0]", "jp": "【エスト】（好感度：\\V[3803]）", "cn": "【艾斯特】（好感度：\\V[3803]）"}
+{"id": "Map865.rvdata2#61", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[92].@parameters[0]", "jp": "まだお預けよ……ふふっ♡", "cn": "还要再等等……呵呵♡"}
+{"id": "Map865.rvdata2#62", "file": "Map865.rvdata2", "path": "$.@events{10}.@pages[0].@list[96].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#63", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[6].@parameters[0]", "jp": "【ミュスカ】（好感度：\\V[3804]）", "cn": "【缪丝卡】（好感度：\\V[3804]）"}
+{"id": "Map865.rvdata2#64", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[7].@parameters[0]", "jp": "はーい。これ、お礼にあげるね。", "cn": "好—的。这个，作为谢礼给你。"}
+{"id": "Map865.rvdata2#65", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[8].@parameters[0]", "jp": "え？　どこで手に入れたって？　ヒミツ～♡", "cn": "诶？　在哪里得到的？　秘密～♡"}
+{"id": "Map865.rvdata2#66", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[19].@parameters[0]", "jp": "【ミュスカ】（好感度：\\V[3804]）", "cn": "【缪丝卡】（好感度：\\V[3804]）"}
+{"id": "Map865.rvdata2#67", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[20].@parameters[0]", "jp": "はーい。これ、お礼にあげるね。", "cn": "好—的。这个，作为谢礼给你。"}
+{"id": "Map865.rvdata2#68", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[21].@parameters[0]", "jp": "え？　どこで手に入れたって？　ヒミツ～♡", "cn": "诶？　在哪里得到的？　秘密～♡"}
+{"id": "Map865.rvdata2#69", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[32].@parameters[0]", "jp": "【ミュスカ】（好感度：\\V[3804]）", "cn": "【缪丝卡】（好感度：\\V[3804]）"}
+{"id": "Map865.rvdata2#70", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[33].@parameters[0]", "jp": "はーい。これ、お礼にあげるね。", "cn": "好—的。这个，作为谢礼给你。"}
+{"id": "Map865.rvdata2#71", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[34].@parameters[0]", "jp": "え？　どこで手に入れたって？　ヒミツ～♡", "cn": "诶？　在哪里得到的？　秘密～♡"}
+{"id": "Map865.rvdata2#72", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[45].@parameters[0]", "jp": "【ミュスカ】（好感度：\\V[3804]）", "cn": "【缪丝卡】（好感度：\\V[3804]）"}
+{"id": "Map865.rvdata2#73", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[46].@parameters[0]", "jp": "はーい。これ、お礼にあげるね。", "cn": "好—的。这个，作为谢礼给你。"}
+{"id": "Map865.rvdata2#74", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[47].@parameters[0]", "jp": "え？　どこで手に入れたって？　ヒミツ～♡", "cn": "诶？　在哪里得到的？　秘密～♡"}
+{"id": "Map865.rvdata2#75", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[56].@parameters[0]", "jp": "【ミュスカ】（好感度：\\V[3804]）", "cn": "【缪丝卡】（好感度：\\V[3804]）"}
+{"id": "Map865.rvdata2#76", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[57].@parameters[0]", "jp": "ねー、あたし暇なんだけどー。", "cn": "呐——，我很闲啊——。"}
+{"id": "Map865.rvdata2#77", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[58].@parameters[0]", "jp": "暇すぎて、お腹減ってきちゃったなぁ～……", "cn": "闲得肚子都饿了～……"}
+{"id": "Map865.rvdata2#78", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#79", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[60].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#80", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[62].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#81", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[63].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#82", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[64].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#83", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[65].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#84", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[78].@parameters[0]", "jp": "好感度 500:弓矢の書", "cn": "好感度 500:弓箭之书"}
+{"id": "Map865.rvdata2#85", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[79].@parameters[0]", "jp": "好感度2000:技巧の首飾り", "cn": "好感度2000:技艺项链"}
+{"id": "Map865.rvdata2#86", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[80].@parameters[0]", "jp": "好感度4000:レンジャーリュック", "cn": "好感度4000:游侠背包"}
+{"id": "Map865.rvdata2#87", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[81].@parameters[0]", "jp": "好感度6000:狩人の悟り", "cn": "好感度6000:猎人的领悟"}
+{"id": "Map865.rvdata2#88", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[87].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3804]）", "cn": "你想要什么？（好感度：\\V[3804]）"}
+{"id": "Map865.rvdata2#89", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[88].@parameters[0][0]", "jp": "騎乗吸精（好感度:10）", "cn": "骑乘吸精（好感度:10）"}
+{"id": "Map865.rvdata2#90", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[88].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#91", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[89].@parameters[1]", "jp": "騎乗吸精（好感度:10）", "cn": "骑乘吸精（好感度:10）"}
+{"id": "Map865.rvdata2#92", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[96].@parameters[0]", "jp": "【ミュスカ】（好感度：\\V[3804]）", "cn": "【缪丝卡】（好感度：\\V[3804]）"}
+{"id": "Map865.rvdata2#93", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[97].@parameters[0]", "jp": "もうちょっと、美味しくなってからかなぁ……？", "cn": "再变得好吃一点之后吧……？"}
+{"id": "Map865.rvdata2#94", "file": "Map865.rvdata2", "path": "$.@events{11}.@pages[0].@list[101].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#95", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[6].@parameters[0]", "jp": "【ネメア】（好感度：\\V[3805]）", "cn": "【涅梅雅】（好感度：\\V[3805]）"}
+{"id": "Map865.rvdata2#96", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[7].@parameters[0]", "jp": "はい♪　これ、ルカくんにプレゼントよ。", "cn": "好♪　这个，送给鲁卡君。"}
+{"id": "Map865.rvdata2#97", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[8].@parameters[0]", "jp": "大切に使ってくれると嬉しいわ……♡", "cn": "如果能好好使用我会很高兴的……♡"}
+{"id": "Map865.rvdata2#98", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[19].@parameters[0]", "jp": "【ネメア】（好感度：\\V[3805]）", "cn": "【涅梅雅】（好感度：\\V[3805]）"}
+{"id": "Map865.rvdata2#99", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[20].@parameters[0]", "jp": "はい♪　これ、ルカくんにプレゼントよ。", "cn": "好♪　这个，送给鲁卡君。"}
+{"id": "Map865.rvdata2#100", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[21].@parameters[0]", "jp": "大切に使ってくれると嬉しいわ……♡", "cn": "如果能好好使用我会很高兴的……♡"}
+{"id": "Map865.rvdata2#101", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[32].@parameters[0]", "jp": "【ネメア】（好感度：\\V[3805]）", "cn": "【涅梅雅】（好感度：\\V[3805]）"}
+{"id": "Map865.rvdata2#102", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[33].@parameters[0]", "jp": "はい♪　これ、ルカくんにプレゼントよ。", "cn": "好♪　这个，送给鲁卡君。"}
+{"id": "Map865.rvdata2#103", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[34].@parameters[0]", "jp": "大切に使ってくれると嬉しいわ……♡", "cn": "如果能好好使用我会很高兴的……♡"}
+{"id": "Map865.rvdata2#104", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[45].@parameters[0]", "jp": "【ネメア】（好感度：\\V[3805]）", "cn": "【涅梅雅】（好感度：\\V[3805]）"}
+{"id": "Map865.rvdata2#105", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[46].@parameters[0]", "jp": "はい♪　これ、ルカくんにプレゼントよ。", "cn": "好♪　这个，送给鲁卡君。"}
+{"id": "Map865.rvdata2#106", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[47].@parameters[0]", "jp": "大切に使ってくれると嬉しいわ……♡", "cn": "如果能好好使用我会很高兴的……♡"}
+{"id": "Map865.rvdata2#107", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[56].@parameters[0]", "jp": "【ネメア】（好感度：\\V[3805]）", "cn": "【涅梅雅】（好感度：\\V[3805]）"}
+{"id": "Map865.rvdata2#108", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[57].@parameters[0]", "jp": "あらあら、ルカくん。", "cn": "哎呀哎呀，鲁卡君。"}
+{"id": "Map865.rvdata2#109", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[58].@parameters[0]", "jp": "お姉さんに会いに来てくれたの？　嬉しい……♡", "cn": "是来看姐姐的吗？　真高兴……♡"}
+{"id": "Map865.rvdata2#110", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#111", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[60].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#112", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[62].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#113", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[63].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#114", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[64].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#115", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[65].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#116", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[78].@parameters[0]", "jp": "好感度 500:ロッドの書", "cn": "好感度 500:法杖之书"}
+{"id": "Map865.rvdata2#117", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[79].@parameters[0]", "jp": "好感度2000:不思議のイヤリング", "cn": "好感度2000:不可思议耳环"}
+{"id": "Map865.rvdata2#118", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[80].@parameters[0]", "jp": "好感度4000:吸精の薔薇", "cn": "好感度4000:吸精玫瑰"}
+{"id": "Map865.rvdata2#119", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[81].@parameters[0]", "jp": "好感度6000:吸魔の薔薇", "cn": "好感度6000:吸魔玫瑰"}
+{"id": "Map865.rvdata2#120", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[87].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3805]）", "cn": "你想要什么？（好感度：\\V[3805]）"}
+{"id": "Map865.rvdata2#121", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[88].@parameters[0][0]", "jp": "騎乗位吸精（好感度:10）", "cn": "骑乘位吸精（好感度:10）"}
+{"id": "Map865.rvdata2#122", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[88].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#123", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[89].@parameters[1]", "jp": "騎乗位吸精（好感度:10）", "cn": "骑乘位吸精（好感度:10）"}
+{"id": "Map865.rvdata2#124", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[96].@parameters[0]", "jp": "【ネメア】（好感度：\\V[3805]）", "cn": "【涅梅雅】（好感度：\\V[3805]）"}
+{"id": "Map865.rvdata2#125", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[97].@parameters[0]", "jp": "うふふっ、また後でね……", "cn": "呵呵，待会儿见……"}
+{"id": "Map865.rvdata2#126", "file": "Map865.rvdata2", "path": "$.@events{12}.@pages[0].@list[101].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#127", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[6].@parameters[0]", "jp": "【ヴィヌム】（好感度：\\V[3806]）", "cn": "【薇诺姆】（好感度：\\V[3806]）"}
+{"id": "Map865.rvdata2#128", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[7].@parameters[0]", "jp": "ほれ……これでも取っておけ。", "cn": "拿去……这个也收下吧。"}
+{"id": "Map865.rvdata2#129", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[8].@parameters[0]", "jp": "この世界の理を知る為に作った実験作じゃ。", "cn": "为了了解这个世界的真理而制作的实验品。"}
+{"id": "Map865.rvdata2#130", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[19].@parameters[0]", "jp": "【ヴィヌム】（好感度：\\V[3806]）", "cn": "【薇诺姆】（好感度：\\V[3806]）"}
+{"id": "Map865.rvdata2#131", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[20].@parameters[0]", "jp": "ほれ……これでも取っておけ。", "cn": "拿去……这个也收下吧。"}
+{"id": "Map865.rvdata2#132", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[21].@parameters[0]", "jp": "この世界の理を知る為に作った実験作じゃ。", "cn": "为了了解这个世界的真理而制作的实验品。"}
+{"id": "Map865.rvdata2#133", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[32].@parameters[0]", "jp": "【ヴィヌム】（好感度：\\V[3806]）", "cn": "【薇诺姆】（好感度：\\V[3806]）"}
+{"id": "Map865.rvdata2#134", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[33].@parameters[0]", "jp": "ほれ……これでも取っておけ。", "cn": "拿去……这个也收下吧。"}
+{"id": "Map865.rvdata2#135", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[34].@parameters[0]", "jp": "この世界の理を知る為に作った実験作じゃ。", "cn": "为了了解这个世界的真理而制作的实验品。"}
+{"id": "Map865.rvdata2#136", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[45].@parameters[0]", "jp": "【ヴィヌム】（好感度：\\V[3806]）", "cn": "【薇诺姆】（好感度：\\V[3806]）"}
+{"id": "Map865.rvdata2#137", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[46].@parameters[0]", "jp": "ほれ……これでも取っておけ。", "cn": "拿去……这个也收下吧。"}
+{"id": "Map865.rvdata2#138", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[47].@parameters[0]", "jp": "この世界の理を知る為に作った実験作じゃ。", "cn": "为了了解这个世界的真理而制作的实验品。"}
+{"id": "Map865.rvdata2#139", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[56].@parameters[0]", "jp": "【ヴィヌム】（好感度：\\V[3806]）", "cn": "【薇诺姆】（好感度：\\V[3806]）"}
+{"id": "Map865.rvdata2#140", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[57].@parameters[0]", "jp": "……なんじゃ。", "cn": "……什么啊。"}
+{"id": "Map865.rvdata2#141", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[58].@parameters[0]", "jp": "儂の興味を引けそうな物でも見つけたかや。", "cn": "是找到了能引起吾兴趣的东西吗。"}
+{"id": "Map865.rvdata2#142", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#143", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[60].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#144", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[62].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#145", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[63].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#146", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[64].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#147", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[65].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#148", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[78].@parameters[0]", "jp": "好感度 500:技法の勾玉", "cn": "好感度 500:技法的勾玉"}
+{"id": "Map865.rvdata2#149", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[79].@parameters[0]", "jp": "好感度2000:鉄拳の数珠", "cn": "好感度2000:铁拳念珠"}
+{"id": "Map865.rvdata2#150", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[80].@parameters[0]", "jp": "好感度4000:痛恨の形代", "cn": "好感度4000:痛恨的替身"}
+{"id": "Map865.rvdata2#151", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[81].@parameters[0]", "jp": "好感度6000:攻撃の極意書", "cn": "好感度6000:攻击之极意书"}
+{"id": "Map865.rvdata2#152", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[87].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3806]）", "cn": "你想要什么？（好感度：\\V[3806]）"}
+{"id": "Map865.rvdata2#153", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[88].@parameters[0][0]", "jp": "騎乗位吸精（好感度:10）", "cn": "骑乘位吸精（好感度:10）"}
+{"id": "Map865.rvdata2#154", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[88].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#155", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[89].@parameters[1]", "jp": "騎乗位吸精（好感度:10）", "cn": "骑乘位吸精（好感度:10）"}
+{"id": "Map865.rvdata2#156", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[96].@parameters[0]", "jp": "【ヴィヌム】（好感度：\\V[3806]）", "cn": "【薇诺姆】（好感度：\\V[3806]）"}
+{"id": "Map865.rvdata2#157", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[99].@parameters[0]", "jp": "完全に無視された。", "cn": "完全被无视了。"}
+{"id": "Map865.rvdata2#158", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[100].@parameters[0]", "jp": "読書中のようだ……", "cn": "好像在读书……"}
+{"id": "Map865.rvdata2#159", "file": "Map865.rvdata2", "path": "$.@events{13}.@pages[0].@list[104].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#160", "file": "Map865.rvdata2", "path": "$.@events{14}.@pages[0].@list[6].@parameters[0]", "jp": "【ロウラット】（好感度：\\V[3807]）", "cn": "【罗拉特】（好感度：\\V[3807]）"}
+{"id": "Map865.rvdata2#161", "file": "Map865.rvdata2", "path": "$.@events{14}.@pages[0].@list[18].@parameters[0]", "jp": "【ロウラット】（好感度：\\V[3807]）", "cn": "【罗拉特】（好感度：\\V[3807]）"}
+{"id": "Map865.rvdata2#162", "file": "Map865.rvdata2", "path": "$.@events{14}.@pages[0].@list[30].@parameters[0]", "jp": "【ロウラット】（好感度：\\V[3807]）", "cn": "【罗拉特】（好感度：\\V[3807]）"}
+{"id": "Map865.rvdata2#163", "file": "Map865.rvdata2", "path": "$.@events{14}.@pages[0].@list[42].@parameters[0]", "jp": "【ロウラット】（好感度：\\V[3807]）", "cn": "【罗拉特】（好感度：\\V[3807]）"}
+{"id": "Map865.rvdata2#164", "file": "Map865.rvdata2", "path": "$.@events{14}.@pages[0].@list[52].@parameters[0]", "jp": "【ロウラット】（好感度：\\V[3807]）", "cn": "【罗拉特】（好感度：\\V[3807]）"}
+{"id": "Map865.rvdata2#165", "file": "Map865.rvdata2", "path": "$.@events{14}.@pages[0].@list[54].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#166", "file": "Map865.rvdata2", "path": "$.@events{14}.@pages[0].@list[55].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#167", "file": "Map865.rvdata2", "path": "$.@events{14}.@pages[0].@list[57].@parameters[0]", "jp": "unlimited_choices(11, [\"パーティに加える\",", "cn": "unlimited_choices(11, [\"加入队伍\","}
+{"id": "Map865.rvdata2#168", "file": "Map865.rvdata2", "path": "$.@events{14}.@pages[0].@list[58].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"やめる\"])", "cn": "\"查看礼物列表\",\"放弃\"])"}
+{"id": "Map865.rvdata2#169", "file": "Map865.rvdata2", "path": "$.@events{14}.@pages[0].@list[67].@parameters[0]", "jp": "好感度 500:コンバートリング", "cn": "好感度 500:转换戒指"}
+{"id": "Map865.rvdata2#170", "file": "Map865.rvdata2", "path": "$.@events{14}.@pages[0].@list[68].@parameters[0]", "jp": "好感度2000:理力のリング", "cn": "好感度2000:理力之戒"}
+{"id": "Map865.rvdata2#171", "file": "Map865.rvdata2", "path": "$.@events{14}.@pages[0].@list[69].@parameters[0]", "jp": "好感度4000:ロッドの秘伝書", "cn": "好感度4000:法杖之秘传书"}
+{"id": "Map865.rvdata2#172", "file": "Map865.rvdata2", "path": "$.@events{14}.@pages[0].@list[70].@parameters[0]", "jp": "好感度6000:魔鏡のリング", "cn": "好感度6000:魔镜之戒"}
+{"id": "Map865.rvdata2#173", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[6].@parameters[0]", "jp": "【リジェオ】（好感度：\\V[3808]）", "cn": "【莉洁奥】（好感度：\\V[3808]）"}
+{"id": "Map865.rvdata2#174", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[7].@parameters[0]", "jp": "これ、アンタにあげる。", "cn": "这个，给你。"}
+{"id": "Map865.rvdata2#175", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[8].@parameters[0]", "jp": "使えるものだったらいいんだけど……", "cn": "如果能用得上就好了……"}
+{"id": "Map865.rvdata2#176", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[19].@parameters[0]", "jp": "【リジェオ】（好感度：\\V[3808]）", "cn": "【莉洁奥】（好感度：\\V[3808]）"}
+{"id": "Map865.rvdata2#177", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[20].@parameters[0]", "jp": "これ、アンタにあげる。", "cn": "这个，给你。"}
+{"id": "Map865.rvdata2#178", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[21].@parameters[0]", "jp": "使えるものだったらいいんだけど……", "cn": "如果能用得上就好了……"}
+{"id": "Map865.rvdata2#179", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[32].@parameters[0]", "jp": "【リジェオ】（好感度：\\V[3808]）", "cn": "【莉洁奥】（好感度：\\V[3808]）"}
+{"id": "Map865.rvdata2#180", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[33].@parameters[0]", "jp": "これ、アンタにあげる。", "cn": "这个，给你。"}
+{"id": "Map865.rvdata2#181", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[34].@parameters[0]", "jp": "使えるものだったらいいんだけど……", "cn": "如果能用得上就好了……"}
+{"id": "Map865.rvdata2#182", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[45].@parameters[0]", "jp": "【リジェオ】（好感度：\\V[3808]）", "cn": "【莉洁奥】（好感度：\\V[3808]）"}
+{"id": "Map865.rvdata2#183", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[46].@parameters[0]", "jp": "これ、アンタにあげる。", "cn": "这个，给你。"}
+{"id": "Map865.rvdata2#184", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[47].@parameters[0]", "jp": "使えるものだったらいいんだけど……", "cn": "如果能用得上就好了……"}
+{"id": "Map865.rvdata2#185", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[56].@parameters[0]", "jp": "【リジェオ】（好感度：\\V[3808]）", "cn": "【莉洁奥】（好感度：\\V[3808]）"}
+{"id": "Map865.rvdata2#186", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[57].@parameters[0]", "jp": "私も一緒に行った方が良い？", "cn": "我也一起去比较好吗？"}
+{"id": "Map865.rvdata2#187", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[58].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#188", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#189", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[61].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#190", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[62].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#191", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[63].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"やめる\"])", "cn": "\"查看礼物列表\",\"放弃\"])"}
+{"id": "Map865.rvdata2#192", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[76].@parameters[0]", "jp": "好感度 500:金の腕輪", "cn": "好感度 500:金制手镯"}
+{"id": "Map865.rvdata2#193", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[77].@parameters[0]", "jp": "好感度2000:絶無のシール", "cn": "好感度2000:绝无的贴纸"}
+{"id": "Map865.rvdata2#194", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[78].@parameters[0]", "jp": "好感度4000:エルメスの腕輪", "cn": "好感度4000:赫尔墨斯手镯"}
+{"id": "Map865.rvdata2#195", "file": "Map865.rvdata2", "path": "$.@events{15}.@pages[0].@list[79].@parameters[0]", "jp": "好感度6000:奇跡の宝玉", "cn": "好感度6000:奇迹之宝玉"}
+{"id": "Map865.rvdata2#196", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[6].@parameters[0]", "jp": "【フルビュア】（好感度：\\V[3809]）", "cn": "【芙尔维娅】（好感度：\\V[3809]）"}
+{"id": "Map865.rvdata2#197", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[7].@parameters[0]", "jp": "これはこの私からの褒美よ。", "cn": "这是本小姐给你的奖励哦。"}
+{"id": "Map865.rvdata2#198", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[8].@parameters[0]", "jp": "私だと思って大事にすることね♡", "cn": "要像对待我一样珍惜哦♡"}
+{"id": "Map865.rvdata2#199", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[19].@parameters[0]", "jp": "【フルビュア】（好感度：\\V[3809]）", "cn": "【芙尔维娅】（好感度：\\V[3809]）"}
+{"id": "Map865.rvdata2#200", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[20].@parameters[0]", "jp": "これはこの私からの褒美よ。", "cn": "这是本小姐给你的奖励哦。"}
+{"id": "Map865.rvdata2#201", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[21].@parameters[0]", "jp": "私だと思って大事にすることね♡", "cn": "要像对待我一样珍惜哦♡"}
+{"id": "Map865.rvdata2#202", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[32].@parameters[0]", "jp": "【フルビュア】（好感度：\\V[3809]）", "cn": "【芙尔维娅】（好感度：\\V[3809]）"}
+{"id": "Map865.rvdata2#203", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[33].@parameters[0]", "jp": "これはこの私からの褒美よ。", "cn": "这是本小姐给你的奖励哦。"}
+{"id": "Map865.rvdata2#204", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[34].@parameters[0]", "jp": "私だと思って大事にすることね♡", "cn": "要像对待我一样珍惜哦♡"}
+{"id": "Map865.rvdata2#205", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[45].@parameters[0]", "jp": "【フルビュア】（好感度：\\V[3809]）", "cn": "【芙尔维娅】（好感度：\\V[3809]）"}
+{"id": "Map865.rvdata2#206", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[46].@parameters[0]", "jp": "これはこの私からの褒美よ。", "cn": "这是本小姐给你的奖励哦。"}
+{"id": "Map865.rvdata2#207", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[47].@parameters[0]", "jp": "私だと思って大事にすることね♡", "cn": "要像对待我一样珍惜哦♡"}
+{"id": "Map865.rvdata2#208", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[56].@parameters[0]", "jp": "【フルビュア】（好感度：\\V[3809]）", "cn": "【芙尔维娅】（好感度：\\V[3809]）"}
+{"id": "Map865.rvdata2#209", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[57].@parameters[0]", "jp": "ふふ、この私の寵愛を受けたいようね？", "cn": "呵呵，你似乎想要得到本小姐的宠爱呢？"}
+{"id": "Map865.rvdata2#210", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[58].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#211", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#212", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[61].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#213", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[62].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#214", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[63].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#215", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[64].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#216", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[77].@parameters[0]", "jp": "好感度 500:魔法の髪飾り", "cn": "好感度 500:魔法的发饰"}
+{"id": "Map865.rvdata2#217", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[78].@parameters[0]", "jp": "好感度2000:幸せの靴", "cn": "好感度2000:幸运的鞋子"}
+{"id": "Map865.rvdata2#218", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[79].@parameters[0]", "jp": "好感度4000:イリュージョンピアス", "cn": "好感度4000:幻象耳环"}
+{"id": "Map865.rvdata2#219", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[80].@parameters[0]", "jp": "好感度6000:魅了のチケット", "cn": "好感度6000:魅惑券"}
+{"id": "Map865.rvdata2#220", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[86].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3809]）", "cn": "你想要什么？（好感度：\\V[3809]）"}
+{"id": "Map865.rvdata2#221", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[87].@parameters[0][0]", "jp": "騎乗位吸精（好感度:10）", "cn": "骑乘位吸精（好感度:10）"}
+{"id": "Map865.rvdata2#222", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[87].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#223", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[88].@parameters[1]", "jp": "騎乗位吸精（好感度:10）", "cn": "骑乘位吸精（好感度:10）"}
+{"id": "Map865.rvdata2#224", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[95].@parameters[0]", "jp": "【フルビュア】（好感度：\\V[3809]）", "cn": "【芙尔维娅】（好感度：\\V[3809]）"}
+{"id": "Map865.rvdata2#225", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[96].@parameters[0]", "jp": "もう少し……焦らしてあげるわ。", "cn": "再稍微……让你等一等吧。"}
+{"id": "Map865.rvdata2#226", "file": "Map865.rvdata2", "path": "$.@events{16}.@pages[0].@list[100].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#227", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[6].@parameters[0]", "jp": "【ギルゴーン】（好感度：\\V[3810]）", "cn": "【吉尔贡】（好感度：\\V[3810]）"}
+{"id": "Map865.rvdata2#228", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[7].@parameters[0]", "jp": "これを貴様にやろう。", "cn": "这个就给你吧。"}
+{"id": "Map865.rvdata2#229", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[8].@parameters[0]", "jp": "褒賞を与えるのも魔王の役目だからな。", "cn": "给予奖励也是魔王的职责。"}
+{"id": "Map865.rvdata2#230", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[19].@parameters[0]", "jp": "【ギルゴーン】（好感度：\\V[3810]）", "cn": "【吉尔贡】（好感度：\\V[3810]）"}
+{"id": "Map865.rvdata2#231", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[20].@parameters[0]", "jp": "これを貴様にやろう。", "cn": "这个就给你吧。"}
+{"id": "Map865.rvdata2#232", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[21].@parameters[0]", "jp": "褒賞を与えるのも魔王の役目だからな。", "cn": "给予奖励也是魔王的职责。"}
+{"id": "Map865.rvdata2#233", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[32].@parameters[0]", "jp": "【ギルゴーン】（好感度：\\V[3810]）", "cn": "【吉尔贡】（好感度：\\V[3810]）"}
+{"id": "Map865.rvdata2#234", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[33].@parameters[0]", "jp": "これを貴様にやろう。", "cn": "这个就给你吧。"}
+{"id": "Map865.rvdata2#235", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[34].@parameters[0]", "jp": "褒賞を与えるのも魔王の役目だからな。", "cn": "给予奖励也是魔王的职责。"}
+{"id": "Map865.rvdata2#236", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[45].@parameters[0]", "jp": "【ギルゴーン】（好感度：\\V[3810]）", "cn": "【吉尔贡】（好感度：\\V[3810]）"}
+{"id": "Map865.rvdata2#237", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[46].@parameters[0]", "jp": "これを貴様にやろう。", "cn": "这个就给你吧。"}
+{"id": "Map865.rvdata2#238", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[47].@parameters[0]", "jp": "褒賞を与えるのも魔王の役目だからな。", "cn": "给予奖励也是魔王的职责。"}
+{"id": "Map865.rvdata2#239", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[56].@parameters[0]", "jp": "【ギルゴーン】（好感度：\\V[3810]）", "cn": "【吉尔贡】（好感度：\\V[3810]）"}
+{"id": "Map865.rvdata2#240", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[57].@parameters[0]", "jp": "今は一刻を争う時だ。", "cn": "现在是争分夺秒的时刻。"}
+{"id": "Map865.rvdata2#241", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[58].@parameters[0]", "jp": "我の力が必要なら同行しよう。", "cn": "如果需要我的力量，我会同行。"}
+{"id": "Map865.rvdata2#242", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#243", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[60].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#244", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[62].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#245", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[63].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#246", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[64].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#247", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[65].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#248", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[78].@parameters[0]", "jp": "好感度 500:闇の書", "cn": "好感度 500:暗之书"}
+{"id": "Map865.rvdata2#249", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[79].@parameters[0]", "jp": "好感度2000:暗黒の指輪", "cn": "好感度2000:暗黑之戒"}
+{"id": "Map865.rvdata2#250", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[80].@parameters[0]", "jp": "好感度4000:闇の契約書", "cn": "好感度4000:暗之契约书"}
+{"id": "Map865.rvdata2#251", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[81].@parameters[0]", "jp": "好感度6000:魔王の指輪", "cn": "好感度6000:魔王之戒"}
+{"id": "Map865.rvdata2#252", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[87].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3810]）", "cn": "你想要什么？（好感度：\\V[3810]）"}
+{"id": "Map865.rvdata2#253", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[88].@parameters[0][0]", "jp": "自信回復逆レイプ（好感度:10）", "cn": "自信恢复逆强奸（好感度:10）"}
+{"id": "Map865.rvdata2#254", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[88].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#255", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[89].@parameters[1]", "jp": "自信回復逆レイプ（好感度:10）", "cn": "自信恢复逆强奸（好感度:10）"}
+{"id": "Map865.rvdata2#256", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[96].@parameters[0]", "jp": "【ギルゴーン】（好感度：\\V[3810]）", "cn": "【吉尔贡】（好感度：\\V[3810]）"}
+{"id": "Map865.rvdata2#257", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[97].@parameters[0]", "jp": "む、無理だ……！　他を当たれ！", "cn": "呜，不行……！　去找别人吧！"}
+{"id": "Map865.rvdata2#258", "file": "Map865.rvdata2", "path": "$.@events{17}.@pages[0].@list[101].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#260", "file": "Map865.rvdata2", "path": "$.@events{18}.@pages[0].@list[7].@parameters[0]", "jp": "これ、使って下さい！", "cn": "这个，请用！"}
+{"id": "Map865.rvdata2#262", "file": "Map865.rvdata2", "path": "$.@events{18}.@pages[0].@list[19].@parameters[0]", "jp": "これ、使って下さい！", "cn": "这个，请用！"}
+{"id": "Map865.rvdata2#264", "file": "Map865.rvdata2", "path": "$.@events{18}.@pages[0].@list[31].@parameters[0]", "jp": "これ、使って下さい！", "cn": "这个，请用！"}
+{"id": "Map865.rvdata2#266", "file": "Map865.rvdata2", "path": "$.@events{18}.@pages[0].@list[43].@parameters[0]", "jp": "これ、使って下さい！", "cn": "这个，请用！"}
+{"id": "Map865.rvdata2#268", "file": "Map865.rvdata2", "path": "$.@events{18}.@pages[0].@list[53].@parameters[0]", "jp": "出発ですか？", "cn": "要出发了吗？"}
+{"id": "Map865.rvdata2#269", "file": "Map865.rvdata2", "path": "$.@events{18}.@pages[0].@list[54].@parameters[0]", "jp": "ならば走って行きましょう！", "cn": "那就跑着去吧！"}
+{"id": "Map865.rvdata2#270", "file": "Map865.rvdata2", "path": "$.@events{18}.@pages[0].@list[55].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#271", "file": "Map865.rvdata2", "path": "$.@events{18}.@pages[0].@list[56].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#272", "file": "Map865.rvdata2", "path": "$.@events{18}.@pages[0].@list[58].@parameters[0]", "jp": "unlimited_choices(11, [\"パーティに加える\",", "cn": "unlimited_choices(11, [\"加入队伍\","}
+{"id": "Map865.rvdata2#273", "file": "Map865.rvdata2", "path": "$.@events{18}.@pages[0].@list[59].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"やめる\"])", "cn": "\"查看礼物列表\",\"放弃\"])"}
+{"id": "Map865.rvdata2#274", "file": "Map865.rvdata2", "path": "$.@events{18}.@pages[0].@list[68].@parameters[0]", "jp": "好感度 500:回復の書", "cn": "好感度 500:恢复之书"}
+{"id": "Map865.rvdata2#276", "file": "Map865.rvdata2", "path": "$.@events{18}.@pages[0].@list[70].@parameters[0]", "jp": "好感度4000:気合いのリング", "cn": "好感度4000:气势戒指"}
+{"id": "Map865.rvdata2#277", "file": "Map865.rvdata2", "path": "$.@events{18}.@pages[0].@list[71].@parameters[0]", "jp": "好感度6000:燃えろ魂", "cn": "好感度6000:燃烧吧灵魂"}
+{"id": "Map865.rvdata2#278", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[6].@parameters[0]", "jp": "【マガツ】（好感度：\\V[3812]）", "cn": "【玛格兹】（好感度：\\V[3812]）"}
+{"id": "Map865.rvdata2#279", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[7].@parameters[0]", "jp": "頑張っておる若者には、褒美をやらねばな。", "cn": "对于努力工作的年轻人，必须给予奖励。"}
+{"id": "Map865.rvdata2#280", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[18].@parameters[0]", "jp": "【マガツ】（好感度：\\V[3812]）", "cn": "【玛格兹】（好感度：\\V[3812]）"}
+{"id": "Map865.rvdata2#281", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[19].@parameters[0]", "jp": "頑張っておる若者には、褒美をやらねばな。", "cn": "对于努力工作的年轻人，必须给予奖励。"}
+{"id": "Map865.rvdata2#282", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[30].@parameters[0]", "jp": "【マガツ】（好感度：\\V[3812]）", "cn": "【玛格兹】（好感度：\\V[3812]）"}
+{"id": "Map865.rvdata2#283", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[31].@parameters[0]", "jp": "頑張っておる若者には、褒美をやらねばな。", "cn": "对于努力工作的年轻人，必须给予奖励。"}
+{"id": "Map865.rvdata2#284", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[42].@parameters[0]", "jp": "【マガツ】（好感度：\\V[3812]）", "cn": "【玛格兹】（好感度：\\V[3812]）"}
+{"id": "Map865.rvdata2#285", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[43].@parameters[0]", "jp": "頑張っておる若者には、褒美をやらねばな。", "cn": "对于努力工作的年轻人，必须给予奖励。"}
+{"id": "Map865.rvdata2#286", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[52].@parameters[0]", "jp": "【マガツ】（好感度：\\V[3812]）", "cn": "【玛格兹】（好感度：\\V[3812]）"}
+{"id": "Map865.rvdata2#287", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[53].@parameters[0]", "jp": "ふむ、よろしい。", "cn": "嗯，很好。"}
+{"id": "Map865.rvdata2#288", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[54].@parameters[0]", "jp": "たまには身体を動かさねばな。", "cn": "偶尔也要活动一下身体。"}
+{"id": "Map865.rvdata2#289", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[55].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#290", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[56].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#291", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[58].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#292", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[59].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#293", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[60].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#294", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[61].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#295", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[74].@parameters[0]", "jp": "好感度 500:魔技の書", "cn": "好感度 500:魔技之书"}
+{"id": "Map865.rvdata2#296", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[75].@parameters[0]", "jp": "好感度2000:魔法のかんざし", "cn": "好感度2000:魔法发簪"}
+{"id": "Map865.rvdata2#297", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[76].@parameters[0]", "jp": "好感度4000:魔技の秘伝書", "cn": "好感度4000:魔技之秘传书"}
+{"id": "Map865.rvdata2#298", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[77].@parameters[0]", "jp": "好感度6000:天下無双の黒帯", "cn": "好感度6000:天下无双的黑带"}
+{"id": "Map865.rvdata2#299", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[83].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3812]）", "cn": "你想要什么？（好感度：\\V[3812]）"}
+{"id": "Map865.rvdata2#300", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[84].@parameters[0][0]", "jp": "サービス見抜き（好感度:10）", "cn": "自慰福利（好感度:10）"}
+{"id": "Map865.rvdata2#301", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[84].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#302", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[85].@parameters[1]", "jp": "サービス見抜き（好感度:10）", "cn": "自慰福利（好感度:10）"}
+{"id": "Map865.rvdata2#303", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[92].@parameters[0]", "jp": "【マガツ】（好感度：\\V[3812]）", "cn": "【玛格兹】（好感度：\\V[3812]）"}
+{"id": "Map865.rvdata2#304", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[93].@parameters[0]", "jp": "弟子の手前もあってな……", "cn": "毕竟还有弟子的面子……"}
+{"id": "Map865.rvdata2#305", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[94].@parameters[0]", "jp": "悪いが、応えられん。", "cn": "抱歉，我无法回应。"}
+{"id": "Map865.rvdata2#306", "file": "Map865.rvdata2", "path": "$.@events{19}.@pages[0].@list[98].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#307", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[6].@parameters[0]", "jp": "【夢狐】（好感度：\\V[3813]）", "cn": "【梦狐】（好感度：\\V[3813]）"}
+{"id": "Map865.rvdata2#308", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[7].@parameters[0]", "jp": "これをあげよう……", "cn": "这个给你……"}
+{"id": "Map865.rvdata2#309", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[8].@parameters[0]", "jp": "財布に入れておけば、ご利益があるぞ。", "cn": "把这放进钱包里，会有好运的哦。"}
+{"id": "Map865.rvdata2#310", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[19].@parameters[0]", "jp": "【夢狐】（好感度：\\V[3813]）", "cn": "【梦狐】（好感度：\\V[3813]）"}
+{"id": "Map865.rvdata2#311", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[20].@parameters[0]", "jp": "これをあげよう……", "cn": "这个给你……"}
+{"id": "Map865.rvdata2#312", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[21].@parameters[0]", "jp": "財布に入れておけば、ご利益があるぞ。", "cn": "把这放进钱包里，会有好运的哦。"}
+{"id": "Map865.rvdata2#313", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[32].@parameters[0]", "jp": "【夢狐】（好感度：\\V[3813]）", "cn": "【梦狐】（好感度：\\V[3813]）"}
+{"id": "Map865.rvdata2#314", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[33].@parameters[0]", "jp": "これをあげよう……", "cn": "这个给你……"}
+{"id": "Map865.rvdata2#315", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[34].@parameters[0]", "jp": "財布に入れておけば、ご利益があるぞ。", "cn": "把这放进钱包里，会有好运的哦。"}
+{"id": "Map865.rvdata2#316", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[45].@parameters[0]", "jp": "【夢狐】（好感度：\\V[3813]）", "cn": "【梦狐】（好感度：\\V[3813]）"}
+{"id": "Map865.rvdata2#317", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[46].@parameters[0]", "jp": "これをあげよう……", "cn": "这个给你……"}
+{"id": "Map865.rvdata2#318", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[47].@parameters[0]", "jp": "財布に入れておけば、ご利益があるぞ。", "cn": "把这放进钱包里，会有好运的哦。"}
+{"id": "Map865.rvdata2#319", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[56].@parameters[0]", "jp": "【夢狐】（好感度：\\V[3813]）", "cn": "【梦狐】（好感度：\\V[3813]）"}
+{"id": "Map865.rvdata2#320", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[57].@parameters[0]", "jp": "ウチを活躍させてくれるのか？", "cn": "要让咱大显身手吗？"}
+{"id": "Map865.rvdata2#321", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[58].@parameters[0]", "jp": "このウチを？", "cn": "让咱来吗？"}
+{"id": "Map865.rvdata2#322", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#323", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[60].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#324", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[62].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#325", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[63].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#326", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[64].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#327", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[65].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#328", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[78].@parameters[0]", "jp": "好感度  10:石コロ", "cn": "好感度  10:石头"}
+{"id": "Map865.rvdata2#329", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[79].@parameters[0]", "jp": "好感度 100:魚の骨", "cn": "好感度 100:鱼骨"}
+{"id": "Map865.rvdata2#330", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[80].@parameters[0]", "jp": "好感度 500:どんぐり", "cn": "好感度 500:橡果"}
+{"id": "Map865.rvdata2#331", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[81].@parameters[0]", "jp": "好感度2000:みかん", "cn": "好感度2000:橘子"}
+{"id": "Map865.rvdata2#332", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[87].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3813]）", "cn": "你想要什么？（好感度：\\V[3813]）"}
+{"id": "Map865.rvdata2#333", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[88].@parameters[0][0]", "jp": "騎乗位（好感度:10）", "cn": "骑乘位（好感度:10）"}
+{"id": "Map865.rvdata2#334", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[88].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#335", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[89].@parameters[1]", "jp": "騎乗位（好感度:10）", "cn": "骑乘位（好感度:10）"}
+{"id": "Map865.rvdata2#336", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[96].@parameters[0]", "jp": "【夢狐】（好感度：\\V[3813]）", "cn": "【梦狐】（好感度：\\V[3813]）"}
+{"id": "Map865.rvdata2#337", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[97].@parameters[0]", "jp": "う～ん、チェンジで！", "cn": "嗯～换一个吧！"}
+{"id": "Map865.rvdata2#338", "file": "Map865.rvdata2", "path": "$.@events{20}.@pages[0].@list[101].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#340", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[7].@parameters[0]", "jp": "ひっひっひ……", "cn": "嘻嘻嘻……"}
+{"id": "Map865.rvdata2#341", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[8].@parameters[0]", "jp": "これを取っておけ……他の奴には言うなよ？", "cn": "把这个收好……别告诉其他人哦？"}
+{"id": "Map865.rvdata2#343", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[20].@parameters[0]", "jp": "ひっひっひ……", "cn": "嘻嘻嘻……"}
+{"id": "Map865.rvdata2#344", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[21].@parameters[0]", "jp": "これを取っておけ……他の奴には言うなよ？", "cn": "把这个收好……别告诉其他人哦？"}
+{"id": "Map865.rvdata2#346", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[33].@parameters[0]", "jp": "ひっひっひ……", "cn": "嘻嘻嘻……"}
+{"id": "Map865.rvdata2#347", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[34].@parameters[0]", "jp": "これを取っておけ……他の奴には言うなよ？", "cn": "把这个收好……别告诉其他人哦？"}
+{"id": "Map865.rvdata2#349", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[46].@parameters[0]", "jp": "ひっひっひ……", "cn": "嘻嘻嘻……"}
+{"id": "Map865.rvdata2#350", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[47].@parameters[0]", "jp": "これを取っておけ……他の奴には言うなよ？", "cn": "把这个收好……别告诉其他人哦？"}
+{"id": "Map865.rvdata2#352", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[57].@parameters[0]", "jp": "タダ働きはしない主義だが……", "cn": "我可是不做白工的主义……"}
+{"id": "Map865.rvdata2#353", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[58].@parameters[0]", "jp": "ふん、良いだろう。", "cn": "哼，好吧。"}
+{"id": "Map865.rvdata2#354", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#355", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[60].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#356", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[62].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#357", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[63].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#358", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[64].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#359", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[65].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#360", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[78].@parameters[0]", "jp": "好感度 500:無明の眼帯", "cn": "好感度 500:无明眼带"}
+{"id": "Map865.rvdata2#361", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[79].@parameters[0]", "jp": "好感度2000:ヘビィリング", "cn": "好感度2000:重戒"}
+{"id": "Map865.rvdata2#362", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[80].@parameters[0]", "jp": "好感度4000:妖魔破りの呪符", "cn": "好感度4000:妖魔破除的咒符"}
+{"id": "Map865.rvdata2#363", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[81].@parameters[0]", "jp": "好感度6000:虹の勾玉", "cn": "好感度6000:虹制勾玉"}
+{"id": "Map865.rvdata2#364", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[87].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3814]）", "cn": "你想要什么？（好感度：\\V[3814]）"}
+{"id": "Map865.rvdata2#365", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[88].@parameters[0][0]", "jp": "騎乗位（好感度:10）", "cn": "骑乘位（好感度:10）"}
+{"id": "Map865.rvdata2#366", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[88].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#367", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[89].@parameters[1]", "jp": "騎乗位（好感度:10）", "cn": "骑乘位（好感度:10）"}
+{"id": "Map865.rvdata2#369", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[97].@parameters[0]", "jp": "もう少し……お預け、出来るよな？", "cn": "再稍微……等等，可以吧？"}
+{"id": "Map865.rvdata2#370", "file": "Map865.rvdata2", "path": "$.@events{21}.@pages[0].@list[101].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#371", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[6].@parameters[0]", "jp": "【カズヤ】（好感度：\\V[3815]）", "cn": "【和也】（好感度：\\V[3815]）"}
+{"id": "Map865.rvdata2#372", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[7].@parameters[0]", "jp": "これが役に立てばいいんだけど……", "cn": "如果这能派上用场就好了……"}
+{"id": "Map865.rvdata2#373", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[18].@parameters[0]", "jp": "【カズヤ】（好感度：\\V[3815]）", "cn": "【和也】（好感度：\\V[3815]）"}
+{"id": "Map865.rvdata2#374", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[19].@parameters[0]", "jp": "これが役に立てばいいんだけど……", "cn": "如果这能派上用场就好了……"}
+{"id": "Map865.rvdata2#375", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[30].@parameters[0]", "jp": "【カズヤ】（好感度：\\V[3815]）", "cn": "【和也】（好感度：\\V[3815]）"}
+{"id": "Map865.rvdata2#376", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[31].@parameters[0]", "jp": "これが役に立てばいいんだけど……", "cn": "如果这能派上用场就好了……"}
+{"id": "Map865.rvdata2#377", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[42].@parameters[0]", "jp": "【カズヤ】（好感度：\\V[3815]）", "cn": "【和也】（好感度：\\V[3815]）"}
+{"id": "Map865.rvdata2#378", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[43].@parameters[0]", "jp": "これが役に立てばいいんだけど……", "cn": "如果这能派上用场就好了……"}
+{"id": "Map865.rvdata2#379", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[52].@parameters[0]", "jp": "【カズヤ】（好感度：\\V[3815]）", "cn": "【和也】（好感度：\\V[3815]）"}
+{"id": "Map865.rvdata2#380", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[53].@parameters[0]", "jp": "良かったら、僕も連れて行ってもらえないかな？", "cn": "如果可以的话，能带我一起去吗？"}
+{"id": "Map865.rvdata2#381", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[54].@parameters[0]", "jp": "この世界のこと、もっと見て回りたいんだ。", "cn": "我想多看看这个世界。"}
+{"id": "Map865.rvdata2#382", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[55].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#383", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[56].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#384", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[58].@parameters[0]", "jp": "unlimited_choices(11, [\"パーティに加える\",", "cn": "unlimited_choices(11, [\"加入队伍\","}
+{"id": "Map865.rvdata2#385", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[59].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"やめる\"])", "cn": "\"查看礼物列表\",\"放弃\"])"}
+{"id": "Map865.rvdata2#386", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[68].@parameters[0]", "jp": "好感度 500:銃の書", "cn": "好感度 500:铳之书"}
+{"id": "Map865.rvdata2#387", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[69].@parameters[0]", "jp": "好感度2000:頑丈な肩パッド", "cn": "好感度2000:坚固的肩垫"}
+{"id": "Map865.rvdata2#388", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[70].@parameters[0]", "jp": "好感度4000:暗黒念", "cn": "好感度4000:黑暗念"}
+{"id": "Map865.rvdata2#389", "file": "Map865.rvdata2", "path": "$.@events{22}.@pages[0].@list[71].@parameters[0]", "jp": "好感度6000:皆伝の証", "cn": "好感度6000:皆传之证"}
+{"id": "Map865.rvdata2#390", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[6].@parameters[0]", "jp": "【ランパス】（好感度：\\V[3816]）", "cn": "【兰帕丝】（好感度：\\V[3816]）"}
+{"id": "Map865.rvdata2#391", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[7].@parameters[0]", "jp": "これ、あげるね♡", "cn": "这个，给你♡"}
+{"id": "Map865.rvdata2#392", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[18].@parameters[0]", "jp": "【ランパス】（好感度：\\V[3816]）", "cn": "【兰帕丝】（好感度：\\V[3816]）"}
+{"id": "Map865.rvdata2#393", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[19].@parameters[0]", "jp": "これ、あげるね♡", "cn": "这个，给你♡"}
+{"id": "Map865.rvdata2#394", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[30].@parameters[0]", "jp": "【ランパス】（好感度：\\V[3816]）", "cn": "【兰帕丝】（好感度：\\V[3816]）"}
+{"id": "Map865.rvdata2#395", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[31].@parameters[0]", "jp": "これ、あげるね♡", "cn": "这个，给你♡"}
+{"id": "Map865.rvdata2#396", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[42].@parameters[0]", "jp": "【ランパス】（好感度：\\V[3816]）", "cn": "【兰帕丝】（好感度：\\V[3816]）"}
+{"id": "Map865.rvdata2#397", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[43].@parameters[0]", "jp": "これをプレゼントとして渡すのは親好の証……♡", "cn": "把这个作为礼物送给你，是亲好的证明……♡"}
+{"id": "Map865.rvdata2#398", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[44].@parameters[0]", "jp": "一個だけだからね？　よく味わって舐めて♪", "cn": "只有一个哦？　好好品味，舔舔看♪"}
+{"id": "Map865.rvdata2#399", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[53].@parameters[0]", "jp": "【ランパス】（好感度：\\V[3816]）", "cn": "【兰帕丝】（好感度：\\V[3816]）"}
+{"id": "Map865.rvdata2#400", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[54].@parameters[0]", "jp": "アハハッ♪　私を連れて行ってくれるのぉ？", "cn": "啊哈哈♪　你要带我去吗？"}
+{"id": "Map865.rvdata2#401", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[55].@parameters[0]", "jp": "絡みついて離さないんだから♡", "cn": "我会缠着你不放的♡"}
+{"id": "Map865.rvdata2#402", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[56].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#403", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[57].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#404", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[59].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#405", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[60].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#406", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[61].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#407", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[62].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#408", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[75].@parameters[0]", "jp": "好感度 500:ランパスドロップ", "cn": "好感度 500:兰帕丝蜜糖"}
+{"id": "Map865.rvdata2#409", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[76].@parameters[0]", "jp": "好感度2000:ランパスドロップ×2", "cn": "好感度2000:兰帕丝蜜糖×2"}
+{"id": "Map865.rvdata2#410", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[77].@parameters[0]", "jp": "好感度4000:ランパスドロップ×3", "cn": "好感度4000:兰帕丝蜜糖×3"}
+{"id": "Map865.rvdata2#411", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[78].@parameters[0]", "jp": "好感度6000:ランパスドロップ×4", "cn": "好感度6000:兰帕丝蜜糖×4"}
+{"id": "Map865.rvdata2#412", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[84].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3816]）", "cn": "你想要什么？（好感度：\\V[3816]）"}
+{"id": "Map865.rvdata2#413", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[85].@parameters[0][0]", "jp": "包み搾精（好感度:10）", "cn": "包裹榨精（好感度:10）"}
+{"id": "Map865.rvdata2#414", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[85].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#415", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[86].@parameters[1]", "jp": "包み搾精（好感度:10）", "cn": "包裹榨精（好感度:10）"}
+{"id": "Map865.rvdata2#416", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[93].@parameters[0]", "jp": "【ランパス】（好感度：\\V[3816]）", "cn": "【兰帕丝】（好感度：\\V[3816]）"}
+{"id": "Map865.rvdata2#417", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[94].@parameters[0]", "jp": "う～ん、また今度ね。", "cn": "嗯～下次再说吧。"}
+{"id": "Map865.rvdata2#418", "file": "Map865.rvdata2", "path": "$.@events{23}.@pages[0].@list[98].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#420", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[7].@parameters[0]", "jp": "これを持って行け……", "cn": "把这个拿去吧……"}
+{"id": "Map865.rvdata2#422", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[19].@parameters[0]", "jp": "これを持って行け……", "cn": "把这个拿去吧……"}
+{"id": "Map865.rvdata2#424", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[31].@parameters[0]", "jp": "これを持って行け……", "cn": "把这个拿去吧……"}
+{"id": "Map865.rvdata2#426", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[43].@parameters[0]", "jp": "親好の証にこれを渡すのは、お前が二人目だ……", "cn": "把这个作为友好的证明送给的人里，你是第二个……"}
+{"id": "Map865.rvdata2#427", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[44].@parameters[0]", "jp": "……元々二個あったからな、なぜかは知らんが。", "cn": "……原本有两个，不知为何。"}
+{"id": "Map865.rvdata2#429", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[54].@parameters[0]", "jp": "この世界は、とても興味深いものばかりだ……", "cn": "这个世界，充满了令人感兴趣的东西……"}
+{"id": "Map865.rvdata2#430", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[55].@parameters[0]", "jp": "私の世界と近しいようで、全く異なる……", "cn": "虽然与我的世界相似，却又完全不同……"}
+{"id": "Map865.rvdata2#431", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[56].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#432", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[57].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#433", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[59].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#434", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[60].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#435", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[61].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#436", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[62].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#437", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[75].@parameters[0]", "jp": "好感度 500:崖っぷちの鉢巻き", "cn": "好感度 500:悬崖边的头带"}
+{"id": "Map865.rvdata2#438", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[76].@parameters[0]", "jp": "好感度2000:窮地のかんざし", "cn": "好感度2000:困境之簪"}
+{"id": "Map865.rvdata2#439", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[77].@parameters[0]", "jp": "好感度4000:身代わり型代", "cn": "好感度4000:替身型代"}
+{"id": "Map865.rvdata2#440", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[78].@parameters[0]", "jp": "好感度6000:鎮魂玉", "cn": "好感度6000:镇魂玉"}
+{"id": "Map865.rvdata2#441", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[84].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3817]）", "cn": "你想要什么？（好感度：\\V[3817]）"}
+{"id": "Map865.rvdata2#442", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[85].@parameters[0][0]", "jp": "抱え込み搾精（好感度:10）", "cn": "抱紧榨精（好感度:10）"}
+{"id": "Map865.rvdata2#443", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[85].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#444", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[86].@parameters[1]", "jp": "抱え込み搾精（好感度:10）", "cn": "抱紧榨精（好感度:10）"}
+{"id": "Map865.rvdata2#446", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[94].@parameters[0]", "jp": "後にしてくれないか……？", "cn": "能稍后再说吗……？"}
+{"id": "Map865.rvdata2#447", "file": "Map865.rvdata2", "path": "$.@events{24}.@pages[0].@list[98].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#449", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[7].@parameters[0]", "jp": "ホホホ、妾に尽くそうとするその意気や良し。", "cn": "呵呵呵，你侍奉妾身的干劲真是不错。"}
+{"id": "Map865.rvdata2#450", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[8].@parameters[0]", "jp": "褒美として、これを授けてやろう……", "cn": "作为奖励，我就赐予你这个吧……"}
+{"id": "Map865.rvdata2#452", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[20].@parameters[0]", "jp": "ホホホ、妾に尽くそうとするその意気や良し。", "cn": "呵呵呵，你侍奉妾身的干劲真是不错。"}
+{"id": "Map865.rvdata2#453", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[21].@parameters[0]", "jp": "褒美として、これを授けてやろう……", "cn": "作为奖励，我就赐予你这个吧……"}
+{"id": "Map865.rvdata2#455", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[33].@parameters[0]", "jp": "ホホホ、妾に尽くそうとするその意気や良し。", "cn": "呵呵呵，你侍奉妾身的干劲真是不错。"}
+{"id": "Map865.rvdata2#456", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[34].@parameters[0]", "jp": "褒美として、これを授けてやろう……", "cn": "作为奖励，我就赐予你这个吧……"}
+{"id": "Map865.rvdata2#458", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[46].@parameters[0]", "jp": "ホホホ、妾に尽くそうとするその意気や良し。", "cn": "呵呵呵，你侍奉妾身的干劲真是不错。"}
+{"id": "Map865.rvdata2#459", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[47].@parameters[0]", "jp": "褒美として、妾の扇を授けてやろう……", "cn": "作为奖励，妾身就赐予你妾身的扇吧……"}
+{"id": "Map865.rvdata2#461", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[57].@parameters[0]", "jp": "用があるならば、遠慮無く呼ぶがよい", "cn": "如果有事，尽管呼唤我便是"}
+{"id": "Map865.rvdata2#462", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[58].@parameters[0]", "jp": "妾が力を貸してやろう、色々な場面でな……♡", "cn": "妾身会助你一臂之力，在各种场合下……♡"}
+{"id": "Map865.rvdata2#463", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#464", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[60].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#465", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[62].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#466", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[63].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#467", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[64].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#468", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[65].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#469", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[78].@parameters[0]", "jp": "好感度 500:危機の狐面", "cn": "好感度 500:危机之狐面"}
+{"id": "Map865.rvdata2#470", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[79].@parameters[0]", "jp": "好感度2000:抵抗の鉢巻き", "cn": "好感度2000:抵抗的头带"}
+{"id": "Map865.rvdata2#471", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[80].@parameters[0]", "jp": "好感度4000:暗黒念", "cn": "好感度4000:黑暗念"}
+{"id": "Map865.rvdata2#472", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[81].@parameters[0]", "jp": "好感度6000:魔浄扇", "cn": "好感度6000:魔净扇"}
+{"id": "Map865.rvdata2#473", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[87].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3818]）", "cn": "你想要什么？（好感度：\\V[3818]）"}
+{"id": "Map865.rvdata2#474", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[88].@parameters[0][0]", "jp": "抱え込み搾精（好感度:10）", "cn": "抱紧榨精（好感度:10）"}
+{"id": "Map865.rvdata2#475", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[88].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#476", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[89].@parameters[1]", "jp": "抱え込み搾精（好感度:10）", "cn": "抱紧榨精（好感度:10）"}
+{"id": "Map865.rvdata2#478", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[97].@parameters[0]", "jp": "お手軽に快楽を味わいたいなど……", "cn": "想要轻松享受快乐什么的……"}
+{"id": "Map865.rvdata2#479", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[98].@parameters[0]", "jp": "その期待、身を持ち崩すぞ。", "cn": "你的期待，会让你欲罢不能。"}
+{"id": "Map865.rvdata2#480", "file": "Map865.rvdata2", "path": "$.@events{25}.@pages[0].@list[102].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#481", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[6].@parameters[0]", "jp": "【レスト】（好感度：\\V[3819]）", "cn": "【雷斯特】（好感度：\\V[3819]）"}
+{"id": "Map865.rvdata2#482", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[7].@parameters[0]", "jp": "これを……よかったら君に使ってほしいんだ。", "cn": "这个……如果你愿意的话，希望你能用它。"}
+{"id": "Map865.rvdata2#483", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[18].@parameters[0]", "jp": "【レスト】（好感度：\\V[3819]）", "cn": "【雷斯特】（好感度：\\V[3819]）"}
+{"id": "Map865.rvdata2#484", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[19].@parameters[0]", "jp": "これを……よかったら君に使ってほしいんだ。", "cn": "这个……如果你愿意的话，希望你能用它。"}
+{"id": "Map865.rvdata2#485", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[30].@parameters[0]", "jp": "【レスト】（好感度：\\V[3819]）", "cn": "【雷斯特】（好感度：\\V[3819]）"}
+{"id": "Map865.rvdata2#486", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[31].@parameters[0]", "jp": "これを……よかったら君に使ってほしいんだ。", "cn": "这个……如果你愿意的话，希望你能用它。"}
+{"id": "Map865.rvdata2#487", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[42].@parameters[0]", "jp": "【レスト】（好感度：\\V[3819]）", "cn": "【雷斯特】（好感度：\\V[3819]）"}
+{"id": "Map865.rvdata2#488", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[43].@parameters[0]", "jp": "これを……よかったら君に使ってほしいんだ。", "cn": "这个……如果你愿意的话，希望你能用它。"}
+{"id": "Map865.rvdata2#489", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[52].@parameters[0]", "jp": "【レスト】（好感度：\\V[3819]）", "cn": "【雷斯特】（好感度：\\V[3819]）"}
+{"id": "Map865.rvdata2#490", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[54].@parameters[0]", "jp": "……あ、ごめん！　武器の手入れをしてたんだ。", "cn": "……啊，对不起！　我刚才在保养武器。"}
+{"id": "Map865.rvdata2#491", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[55].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#492", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[56].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#493", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[58].@parameters[0]", "jp": "unlimited_choices(11, [\"パーティに加える\",", "cn": "unlimited_choices(11, [\"加入队伍\","}
+{"id": "Map865.rvdata2#494", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[59].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"やめる\"])", "cn": "\"查看礼物列表\",\"放弃\"])"}
+{"id": "Map865.rvdata2#495", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[68].@parameters[0]", "jp": "好感度 500:ハッスルベルト", "cn": "好感度 500:活力腰带"}
+{"id": "Map865.rvdata2#496", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[69].@parameters[0]", "jp": "好感度2000:オンリー魂", "cn": "好感度2000:唯一灵魂"}
+{"id": "Map865.rvdata2#497", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[70].@parameters[0]", "jp": "好感度4000:チャンピオンリスト", "cn": "好感度4000:冠军护腕"}
+{"id": "Map865.rvdata2#498", "file": "Map865.rvdata2", "path": "$.@events{26}.@pages[0].@list[71].@parameters[0]", "jp": "好感度6000:英雄の手甲", "cn": "好感度6000:英雄护手"}
+{"id": "Map865.rvdata2#499", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[6].@parameters[0]", "jp": "【ベル】（好感度：\\V[3820]）", "cn": "【贝尔】（好感度：\\V[3820]）"}
+{"id": "Map865.rvdata2#500", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[7].@parameters[0]", "jp": "こ、これあげる……", "cn": "这、这个给你……"}
+{"id": "Map865.rvdata2#501", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[8].@parameters[0]", "jp": "いらなかったら捨てちゃっていいから。", "cn": "如果不需要的话，扔掉也没关系。"}
+{"id": "Map865.rvdata2#502", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[19].@parameters[0]", "jp": "【ベル】（好感度：\\V[3820]）", "cn": "【贝尔】（好感度：\\V[3820]）"}
+{"id": "Map865.rvdata2#503", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[20].@parameters[0]", "jp": "こ、これあげる……", "cn": "这、这个给你……"}
+{"id": "Map865.rvdata2#504", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[21].@parameters[0]", "jp": "いらなかったら捨てちゃっていいから。", "cn": "如果不需要的话，扔掉也没关系。"}
+{"id": "Map865.rvdata2#505", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[32].@parameters[0]", "jp": "【ベル】（好感度：\\V[3820]）", "cn": "【贝尔】（好感度：\\V[3820]）"}
+{"id": "Map865.rvdata2#506", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[33].@parameters[0]", "jp": "こ、これあげる……", "cn": "这、这个给你……"}
+{"id": "Map865.rvdata2#507", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[34].@parameters[0]", "jp": "いらなかったら捨てちゃっていいから。", "cn": "如果不需要的话，扔掉也没关系。"}
+{"id": "Map865.rvdata2#508", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[45].@parameters[0]", "jp": "【ベル】（好感度：\\V[3820]）", "cn": "【贝尔】（好感度：\\V[3820]）"}
+{"id": "Map865.rvdata2#509", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[46].@parameters[0]", "jp": "こ、これあげる……", "cn": "这、这个给你……"}
+{"id": "Map865.rvdata2#510", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[47].@parameters[0]", "jp": "いらなかったら捨てちゃっていいから。", "cn": "如果不需要的话，扔掉也没关系。"}
+{"id": "Map865.rvdata2#511", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[56].@parameters[0]", "jp": "【ベル】（好感度：\\V[3820]）", "cn": "【贝尔】（好感度：\\V[3820]）"}
+{"id": "Map865.rvdata2#512", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[57].@parameters[0]", "jp": "出かけるの？　リラは一緒？", "cn": "要出门吗？　莉拉也一起去吗？"}
+{"id": "Map865.rvdata2#513", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[58].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#514", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#515", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[61].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#516", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[62].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#517", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[63].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#518", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[64].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#519", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[77].@parameters[0]", "jp": "好感度 500:土の書", "cn": "好感度 500:土之书"}
+{"id": "Map865.rvdata2#520", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[78].@parameters[0]", "jp": "好感度2000:敏感の印", "cn": "好感度2000:敏感之印"}
+{"id": "Map865.rvdata2#521", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[79].@parameters[0]", "jp": "好感度4000:エクスタスガード", "cn": "好感度4000:绝顶防护"}
+{"id": "Map865.rvdata2#522", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[80].@parameters[0]", "jp": "好感度6000:ナノバリア", "cn": "好感度6000:纳米屏障"}
+{"id": "Map865.rvdata2#523", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[86].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3820]）", "cn": "你想要什么？（好感度：\\V[3820]）"}
+{"id": "Map865.rvdata2#524", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[87].@parameters[0][0]", "jp": "尻コキ（好感度:10）", "cn": "屁股手淫（好感度:10）"}
+{"id": "Map865.rvdata2#525", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[87].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#526", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[88].@parameters[1]", "jp": "尻コキ（好感度:10）", "cn": "屁股手淫（好感度:10）"}
+{"id": "Map865.rvdata2#527", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[95].@parameters[0]", "jp": "【ベル】（好感度：\\V[3820]）", "cn": "【贝尔】（好感度：\\V[3820]）"}
+{"id": "Map865.rvdata2#528", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[96].@parameters[0]", "jp": "今はイヤ……また今度ね。", "cn": "现在不行……下次吧。"}
+{"id": "Map865.rvdata2#529", "file": "Map865.rvdata2", "path": "$.@events{27}.@pages[0].@list[100].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#530", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[6].@parameters[0]", "jp": "【リラ】（好感度：\\V[3821]）", "cn": "【莉拉】（好感度：\\V[3821]）"}
+{"id": "Map865.rvdata2#531", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[7].@parameters[0]", "jp": "へへ、日頃の感謝の印だよ！", "cn": "嘿嘿，这是平日的感谢之礼哦！"}
+{"id": "Map865.rvdata2#532", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[18].@parameters[0]", "jp": "【リラ】（好感度：\\V[3821]）", "cn": "【莉拉】（好感度：\\V[3821]）"}
+{"id": "Map865.rvdata2#533", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[19].@parameters[0]", "jp": "へへ、日頃の感謝の印だよ！", "cn": "嘿嘿，这是平日的感谢之礼哦！"}
+{"id": "Map865.rvdata2#534", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[30].@parameters[0]", "jp": "【リラ】（好感度：\\V[3821]）", "cn": "【莉拉】（好感度：\\V[3821]）"}
+{"id": "Map865.rvdata2#535", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[31].@parameters[0]", "jp": "へへ、日頃の感謝の印だよ！", "cn": "嘿嘿，这是平日的感谢之礼哦！"}
+{"id": "Map865.rvdata2#536", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[42].@parameters[0]", "jp": "【リラ】（好感度：\\V[3821]）", "cn": "【莉拉】（好感度：\\V[3821]）"}
+{"id": "Map865.rvdata2#537", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[43].@parameters[0]", "jp": "へへ、日頃の感謝の印だよ！", "cn": "嘿嘿，这是平日的感谢之礼哦！"}
+{"id": "Map865.rvdata2#538", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[52].@parameters[0]", "jp": "【リラ】（好感度：\\V[3821]）", "cn": "【莉拉】（好感度：\\V[3821]）"}
+{"id": "Map865.rvdata2#539", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[53].@parameters[0]", "jp": "あーあ、たいくつー。", "cn": "啊——啊，真无聊——。"}
+{"id": "Map865.rvdata2#540", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[54].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#541", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[55].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#542", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[57].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#543", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[58].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#544", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[59].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#545", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[60].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#546", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[73].@parameters[0]", "jp": "好感度 500:水の書", "cn": "好感度 500:水之书"}
+{"id": "Map865.rvdata2#547", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[74].@parameters[0]", "jp": "好感度2000:恍惚の印", "cn": "好感度2000:恍惚之印"}
+{"id": "Map865.rvdata2#548", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[75].@parameters[0]", "jp": "好感度4000:テンプガード", "cn": "好感度4000:诱惑防护"}
+{"id": "Map865.rvdata2#549", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[76].@parameters[0]", "jp": "好感度6000:フィールドビット", "cn": "好感度6000:领域比特"}
+{"id": "Map865.rvdata2#550", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[82].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3821]）", "cn": "你想要什么？（好感度：\\V[3821]）"}
+{"id": "Map865.rvdata2#551", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[83].@parameters[0][0]", "jp": "尻コキ（好感度:10）", "cn": "屁股手淫（好感度:10）"}
+{"id": "Map865.rvdata2#552", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[83].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#553", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[84].@parameters[1]", "jp": "尻コキ（好感度:10）", "cn": "屁股手淫（好感度:10）"}
+{"id": "Map865.rvdata2#554", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[91].@parameters[0]", "jp": "【リラ】（好感度：\\V[3821]）", "cn": "【莉拉】（好感度：\\V[3821]）"}
+{"id": "Map865.rvdata2#555", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[92].@parameters[0]", "jp": "ねぇ、後にしてよ……", "cn": "呐，下次再说吧……"}
+{"id": "Map865.rvdata2#556", "file": "Map865.rvdata2", "path": "$.@events{28}.@pages[0].@list[96].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#557", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[6].@parameters[0]", "jp": "【ミュゼット】（好感度：\\V[3822]）", "cn": "【缪泽特】（好感度：\\V[3822]）"}
+{"id": "Map865.rvdata2#558", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[7].@parameters[0]", "jp": "これをあげる。", "cn": "这个给你。"}
+{"id": "Map865.rvdata2#559", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[8].@parameters[0]", "jp": "ありがたく思いなさいな。", "cn": "要心存感激哦。"}
+{"id": "Map865.rvdata2#560", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[19].@parameters[0]", "jp": "【ミュゼット】（好感度：\\V[3822]）", "cn": "【缪泽特】（好感度：\\V[3822]）"}
+{"id": "Map865.rvdata2#561", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[20].@parameters[0]", "jp": "これをあげる。", "cn": "这个给你。"}
+{"id": "Map865.rvdata2#562", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[21].@parameters[0]", "jp": "ありがたく思いなさいな。", "cn": "要心存感激哦。"}
+{"id": "Map865.rvdata2#563", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[32].@parameters[0]", "jp": "【ミュゼット】（好感度：\\V[3822]）", "cn": "【缪泽特】（好感度：\\V[3822]）"}
+{"id": "Map865.rvdata2#564", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[33].@parameters[0]", "jp": "これをあげる。", "cn": "这个给你。"}
+{"id": "Map865.rvdata2#565", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[34].@parameters[0]", "jp": "ありがたく思いなさいな。", "cn": "要心存感激哦。"}
+{"id": "Map865.rvdata2#566", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[45].@parameters[0]", "jp": "【ミュゼット】（好感度：\\V[3822]）", "cn": "【缪泽特】（好感度：\\V[3822]）"}
+{"id": "Map865.rvdata2#567", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[46].@parameters[0]", "jp": "これをあげる。", "cn": "这个给你。"}
+{"id": "Map865.rvdata2#568", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[47].@parameters[0]", "jp": "ありがたく思いなさいな。", "cn": "要心存感激哦。"}
+{"id": "Map865.rvdata2#569", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[56].@parameters[0]", "jp": "【ミュゼット】（好感度：\\V[3822]）", "cn": "【缪泽特】（好感度：\\V[3822]）"}
+{"id": "Map865.rvdata2#570", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[57].@parameters[0]", "jp": "私の力が必要なのかしら？", "cn": "需要我的力量吗？"}
+{"id": "Map865.rvdata2#571", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[58].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#572", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#573", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[61].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#574", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[62].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#575", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[63].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#576", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[64].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#577", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[77].@parameters[0]", "jp": "好感度 500:テンプチェック", "cn": "好感度 500:诱惑抵抗"}
+{"id": "Map865.rvdata2#578", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[78].@parameters[0]", "jp": "好感度2000:エナジーロザリオ", "cn": "好感度2000:能量念珠"}
+{"id": "Map865.rvdata2#579", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[79].@parameters[0]", "jp": "好感度4000:ミニリボン", "cn": "好感度4000:小缎带"}
+{"id": "Map865.rvdata2#580", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[80].@parameters[0]", "jp": "好感度6000:精霊の遺産", "cn": "好感度6000:精灵的遗产"}
+{"id": "Map865.rvdata2#581", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[86].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3822]）", "cn": "你想要什么？（好感度：\\V[3822]）"}
+{"id": "Map865.rvdata2#582", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[87].@parameters[0][0]", "jp": "騎乗位（好感度:10）", "cn": "骑乘位（好感度:10）"}
+{"id": "Map865.rvdata2#583", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[87].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#584", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[88].@parameters[1]", "jp": "騎乗位（好感度:10）", "cn": "骑乘位（好感度:10）"}
+{"id": "Map865.rvdata2#585", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[95].@parameters[0]", "jp": "【ミュゼット】（好感度：\\V[3822]）", "cn": "【缪泽特】（好感度：\\V[3822]）"}
+{"id": "Map865.rvdata2#586", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[96].@parameters[0]", "jp": "ずいぶん気安いわね……", "cn": "你真是随便呢……"}
+{"id": "Map865.rvdata2#587", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[97].@parameters[0]", "jp": "ご褒美が欲しいなら、もっと私に尽くしなさい。", "cn": "如果想要奖励，就更加为我效力吧。"}
+{"id": "Map865.rvdata2#588", "file": "Map865.rvdata2", "path": "$.@events{29}.@pages[0].@list[101].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#589", "file": "Map865.rvdata2", "path": "$.@events{30}.@pages[0].@list[6].@parameters[0]", "jp": "【ノビッサ】（好感度：\\V[3823]）", "cn": "【洛彼沙】（好感度：\\V[3823]）"}
+{"id": "Map865.rvdata2#590", "file": "Map865.rvdata2", "path": "$.@events{30}.@pages[0].@list[18].@parameters[0]", "jp": "【ノビッサ】（好感度：\\V[3823]）", "cn": "【洛彼沙】（好感度：\\V[3823]）"}
+{"id": "Map865.rvdata2#591", "file": "Map865.rvdata2", "path": "$.@events{30}.@pages[0].@list[30].@parameters[0]", "jp": "【ノビッサ】（好感度：\\V[3823]）", "cn": "【洛彼沙】（好感度：\\V[3823]）"}
+{"id": "Map865.rvdata2#592", "file": "Map865.rvdata2", "path": "$.@events{30}.@pages[0].@list[42].@parameters[0]", "jp": "【ノビッサ】（好感度：\\V[3823]）", "cn": "【洛彼沙】（好感度：\\V[3823]）"}
+{"id": "Map865.rvdata2#593", "file": "Map865.rvdata2", "path": "$.@events{30}.@pages[0].@list[52].@parameters[0]", "jp": "【ノビッサ】（好感度：\\V[3823]）", "cn": "【洛彼沙】（好感度：\\V[3823]）"}
+{"id": "Map865.rvdata2#594", "file": "Map865.rvdata2", "path": "$.@events{30}.@pages[0].@list[54].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#595", "file": "Map865.rvdata2", "path": "$.@events{30}.@pages[0].@list[55].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#596", "file": "Map865.rvdata2", "path": "$.@events{30}.@pages[0].@list[57].@parameters[0]", "jp": "unlimited_choices(11, [\"パーティに加える\",", "cn": "unlimited_choices(11, [\"加入队伍\","}
+{"id": "Map865.rvdata2#597", "file": "Map865.rvdata2", "path": "$.@events{30}.@pages[0].@list[58].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"やめる\"])", "cn": "\"查看礼物列表\",\"放弃\"])"}
+{"id": "Map865.rvdata2#598", "file": "Map865.rvdata2", "path": "$.@events{30}.@pages[0].@list[67].@parameters[0]", "jp": "好感度 500:暴走の仮面", "cn": "好感度 500:狂暴面具"}
+{"id": "Map865.rvdata2#599", "file": "Map865.rvdata2", "path": "$.@events{30}.@pages[0].@list[68].@parameters[0]", "jp": "好感度2000:攻撃の書", "cn": "好感度2000:攻击之书"}
+{"id": "Map865.rvdata2#600", "file": "Map865.rvdata2", "path": "$.@events{30}.@pages[0].@list[69].@parameters[0]", "jp": "好感度4000:源氏の小手", "cn": "好感度4000:源氏护手"}
+{"id": "Map865.rvdata2#601", "file": "Map865.rvdata2", "path": "$.@events{30}.@pages[0].@list[70].@parameters[0]", "jp": "好感度6000:魔剣士の魂", "cn": "好感度6000:魔剑士的灵魂"}
+{"id": "Map865.rvdata2#602", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[6].@parameters[0]", "jp": "【ターサ】（好感度：\\V[3824]）", "cn": "【塔莎】（好感度：\\V[3824]）"}
+{"id": "Map865.rvdata2#603", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[7].@parameters[0]", "jp": "これ……", "cn": "这个……"}
+{"id": "Map865.rvdata2#604", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[8].@parameters[0]", "jp": "役に立つかわからないけど、よかったら使って！", "cn": "虽然不知道有没有用，但如果你愿意的话就用吧！"}
+{"id": "Map865.rvdata2#605", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[19].@parameters[0]", "jp": "【ターサ】（好感度：\\V[3824]）", "cn": "【塔莎】（好感度：\\V[3824]）"}
+{"id": "Map865.rvdata2#606", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[20].@parameters[0]", "jp": "これ……", "cn": "这个……"}
+{"id": "Map865.rvdata2#607", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[21].@parameters[0]", "jp": "役に立つかわからないけど、よかったら使って！", "cn": "虽然不知道有没有用，但如果你愿意的话就用吧！"}
+{"id": "Map865.rvdata2#608", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[32].@parameters[0]", "jp": "【ターサ】（好感度：\\V[3824]）", "cn": "【塔莎】（好感度：\\V[3824]）"}
+{"id": "Map865.rvdata2#609", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[33].@parameters[0]", "jp": "これ……", "cn": "这个……"}
+{"id": "Map865.rvdata2#610", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[34].@parameters[0]", "jp": "役に立つかわからないけど、よかったら使って！", "cn": "虽然不知道有没有用，但如果你愿意的话就用吧！"}
+{"id": "Map865.rvdata2#611", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[45].@parameters[0]", "jp": "【ターサ】（好感度：\\V[3824]）", "cn": "【塔莎】（好感度：\\V[3824]）"}
+{"id": "Map865.rvdata2#612", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[46].@parameters[0]", "jp": "これ……", "cn": "这个……"}
+{"id": "Map865.rvdata2#613", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[47].@parameters[0]", "jp": "役に立つかわからないけど、よかったら使って！", "cn": "虽然不知道有没有用，但如果你愿意的话就用吧！"}
+{"id": "Map865.rvdata2#614", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[56].@parameters[0]", "jp": "【ターサ】（好感度：\\V[3824]）", "cn": "【塔莎】（好感度：\\V[3824]）"}
+{"id": "Map865.rvdata2#615", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[57].@parameters[0]", "jp": "コモドの皆……心配してるだろうなあ。", "cn": "科莫多的大家……一定很担心吧。"}
+{"id": "Map865.rvdata2#616", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[58].@parameters[0]", "jp": "あ、もしかしてお手伝いしてほしいの？", "cn": "啊，难道是需要帮忙吗？"}
+{"id": "Map865.rvdata2#617", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#618", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[60].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#619", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[62].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#620", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[63].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#621", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[64].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"形態変化させる\",", "cn": "\"查看礼物列表\",\"进行形态变化\","}
+{"id": "Map865.rvdata2#622", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[65].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#623", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[78].@parameters[0]", "jp": "好感度 500:扇の書", "cn": "好感度 500:扇之书"}
+{"id": "Map865.rvdata2#625", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[80].@parameters[0]", "jp": "好感度4000:ローブの勲章", "cn": "好感度4000:长袍之勋章"}
+{"id": "Map865.rvdata2#626", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[81].@parameters[0]", "jp": "好感度6000:エレメンタルアミュレット", "cn": "好感度6000:元素护符"}
+{"id": "Map865.rvdata2#627", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[86].@parameters[0]", "jp": "どの形態に変化させますか？", "cn": "要变成哪种形态？"}
+{"id": "Map865.rvdata2#628", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[87].@parameters[0][0]", "jp": "ターサ（人間）", "cn": "塔莎（人类）"}
+{"id": "Map865.rvdata2#629", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[87].@parameters[0][1]", "jp": "ターサ（淫魔）", "cn": "塔莎（淫魔）"}
+{"id": "Map865.rvdata2#630", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[88].@parameters[1]", "jp": "ターサ（人間）", "cn": "塔莎（人类）"}
+{"id": "Map865.rvdata2#631", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[0].@list[92].@parameters[1]", "jp": "ターサ（淫魔）", "cn": "塔莎（淫魔）"}
+{"id": "Map865.rvdata2#632", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[6].@parameters[0]", "jp": "【ターサ】（好感度：\\V[3824]）", "cn": "【塔莎】（好感度：\\V[3824]）"}
+{"id": "Map865.rvdata2#633", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[7].@parameters[0]", "jp": "ほら、胸の間に挟んであるコレ……", "cn": "看，夹在胸口间的这个……"}
+{"id": "Map865.rvdata2#634", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[8].@parameters[0]", "jp": "キミの為に用意したんだよ。", "cn": "这是为你准备的哦。"}
+{"id": "Map865.rvdata2#635", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[19].@parameters[0]", "jp": "【ターサ】（好感度：\\V[3824]）", "cn": "【塔莎】（好感度：\\V[3824]）"}
+{"id": "Map865.rvdata2#636", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[20].@parameters[0]", "jp": "ほら、胸の間に挟んであるコレ……", "cn": "看，夹在胸口间的这个……"}
+{"id": "Map865.rvdata2#637", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[21].@parameters[0]", "jp": "キミの為に用意したんだよ。", "cn": "这是为你准备的哦。"}
+{"id": "Map865.rvdata2#638", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[32].@parameters[0]", "jp": "【ターサ】（好感度：\\V[3824]）", "cn": "【塔莎】（好感度：\\V[3824]）"}
+{"id": "Map865.rvdata2#639", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[33].@parameters[0]", "jp": "ほら、胸の間に挟んであるコレ……", "cn": "看，夹在胸口间的这个……"}
+{"id": "Map865.rvdata2#640", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[34].@parameters[0]", "jp": "キミの為に用意したんだよ。", "cn": "这是为你准备的哦。"}
+{"id": "Map865.rvdata2#641", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[45].@parameters[0]", "jp": "【ターサ】（好感度：\\V[3824]）", "cn": "【塔莎】（好感度：\\V[3824]）"}
+{"id": "Map865.rvdata2#642", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[46].@parameters[0]", "jp": "ほら、胸の間に挟んであるコレ……", "cn": "看，夹在胸口间的这个……"}
+{"id": "Map865.rvdata2#643", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[47].@parameters[0]", "jp": "キミの為に用意したんだよ。", "cn": "这是为你准备的哦。"}
+{"id": "Map865.rvdata2#644", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[56].@parameters[0]", "jp": "【ターサ】（好感度：\\V[3825]）", "cn": "【塔莎】（好感度：\\V[3825]）"}
+{"id": "Map865.rvdata2#645", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[57].@parameters[0]", "jp": "ここで待つのも飽きちゃった……", "cn": "在这里等着也无聊透了……"}
+{"id": "Map865.rvdata2#646", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[58].@parameters[0]", "jp": "ねぇ、いいところに連れてってよ！", "cn": "呐，带我去个好地方吧！"}
+{"id": "Map865.rvdata2#647", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#648", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[60].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#649", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[62].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#650", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[63].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#651", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[64].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#652", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[65].@parameters[0]", "jp": "\"形態変化させる\",\"やめる\"])", "cn": "\"进行形态变化\",\"放弃\"])"}
+{"id": "Map865.rvdata2#653", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[78].@parameters[0]", "jp": "好感度 500:扇の書", "cn": "好感度 500:扇之书"}
+{"id": "Map865.rvdata2#655", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[80].@parameters[0]", "jp": "好感度4000:ローブの勲章", "cn": "好感度4000:长袍之勋章"}
+{"id": "Map865.rvdata2#656", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[81].@parameters[0]", "jp": "好感度6000:エレメンタルアミュレット", "cn": "好感度6000:元素护符"}
+{"id": "Map865.rvdata2#657", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[87].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3825]）", "cn": "你想要什么？（好感度：\\V[3825]）"}
+{"id": "Map865.rvdata2#658", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[88].@parameters[0][0]", "jp": "逆レイプ吸精（好感度:10）", "cn": "逆强奸吸精（好感度:10）"}
+{"id": "Map865.rvdata2#659", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[88].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#660", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[89].@parameters[1]", "jp": "逆レイプ吸精（好感度:10）", "cn": "逆强奸吸精（好感度:10）"}
+{"id": "Map865.rvdata2#661", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[96].@parameters[0]", "jp": "【ターサ】（好感度：\\V[3825]）", "cn": "【塔莎】（好感度：\\V[3825]）"}
+{"id": "Map865.rvdata2#662", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[97].@parameters[0]", "jp": "ま～だ、ダメ～♡", "cn": "还～不行～♡"}
+{"id": "Map865.rvdata2#663", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[101].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#664", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[108].@parameters[0]", "jp": "どの形態に変化させますか？", "cn": "要变成哪种形态？"}
+{"id": "Map865.rvdata2#665", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[109].@parameters[0][0]", "jp": "ターサ（人間）", "cn": "塔莎（人类）"}
+{"id": "Map865.rvdata2#666", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[109].@parameters[0][1]", "jp": "ターサ（淫魔）", "cn": "塔莎（淫魔）"}
+{"id": "Map865.rvdata2#667", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[110].@parameters[1]", "jp": "ターサ（人間）", "cn": "塔莎（人类）"}
+{"id": "Map865.rvdata2#668", "file": "Map865.rvdata2", "path": "$.@events{31}.@pages[1].@list[115].@parameters[1]", "jp": "ターサ（淫魔）", "cn": "塔莎（淫魔）"}
+{"id": "Map865.rvdata2#669", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[6].@parameters[0]", "jp": "【エクスキューショナー】（好感度：\\V[3826]）", "cn": "【艾斯丘雪娜】（好感度：\\V[3826]）"}
+{"id": "Map865.rvdata2#670", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[7].@parameters[0]", "jp": "は～い、手ぇ出して！", "cn": "哈～咿，把手伸出来！"}
+{"id": "Map865.rvdata2#671", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[8].@parameters[0]", "jp": "いいものア・ゲ・ル！", "cn": "好东西要送给你！"}
+{"id": "Map865.rvdata2#672", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[19].@parameters[0]", "jp": "【エクスキューショナー】（好感度：\\V[3826]）", "cn": "【艾斯丘雪娜】（好感度：\\V[3826]）"}
+{"id": "Map865.rvdata2#673", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[20].@parameters[0]", "jp": "は～い、手ぇ出して！", "cn": "哈～咿，把手伸出来！"}
+{"id": "Map865.rvdata2#674", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[21].@parameters[0]", "jp": "いいものア・ゲ・ル！", "cn": "好东西要送给你！"}
+{"id": "Map865.rvdata2#675", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[32].@parameters[0]", "jp": "【エクスキューショナー】（好感度：\\V[3826]）", "cn": "【艾斯丘雪娜】（好感度：\\V[3826]）"}
+{"id": "Map865.rvdata2#676", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[33].@parameters[0]", "jp": "は～い、手ぇ出して！", "cn": "哈～咿，把手伸出来！"}
+{"id": "Map865.rvdata2#677", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[34].@parameters[0]", "jp": "いいものア・ゲ・ル！", "cn": "好东西要送给你！"}
+{"id": "Map865.rvdata2#678", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[45].@parameters[0]", "jp": "【エクスキューショナー】（好感度：\\V[3826]）", "cn": "【艾斯丘雪娜】（好感度：\\V[3826]）"}
+{"id": "Map865.rvdata2#679", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[46].@parameters[0]", "jp": "は～い、手ぇ出して！", "cn": "哈～咿，把手伸出来！"}
+{"id": "Map865.rvdata2#680", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[47].@parameters[0]", "jp": "いいものア・ゲ・ル！", "cn": "好东西要送给你！"}
+{"id": "Map865.rvdata2#681", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[56].@parameters[0]", "jp": "【エクスキューショナー】（好感度：\\V[3826]）", "cn": "【艾斯丘雪娜】（好感度：\\V[3826]）"}
+{"id": "Map865.rvdata2#682", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[57].@parameters[0]", "jp": "ひ～ま～！　お外に連れてってよ！", "cn": "好～无聊～！　带我出去玩吧！"}
+{"id": "Map865.rvdata2#683", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[58].@parameters[0]", "jp": "じゃないと勝手に外出しちゃうよ！", "cn": "不然我可要自己跑出去了哦！"}
+{"id": "Map865.rvdata2#684", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#685", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[60].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#686", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[62].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#687", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[63].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#688", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[64].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#689", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[65].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#690", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[78].@parameters[0]", "jp": "好感度 500:鎌の書", "cn": "好感度 500:镰之书"}
+{"id": "Map865.rvdata2#691", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[79].@parameters[0]", "jp": "好感度2000:即死の印", "cn": "好感度2000:即死之印"}
+{"id": "Map865.rvdata2#692", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[80].@parameters[0]", "jp": "好感度4000:鎌の勲章", "cn": "好感度4000:镰之勋章"}
+{"id": "Map865.rvdata2#693", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[81].@parameters[0]", "jp": "好感度6000:星降る腕輪", "cn": "好感度6000:星降手镯"}
+{"id": "Map865.rvdata2#694", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[87].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3826]）", "cn": "你想要什么？（好感度：\\V[3826]）"}
+{"id": "Map865.rvdata2#695", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[88].@parameters[0][0]", "jp": "逆レイプ吸精（好感度:10）", "cn": "逆强奸吸精（好感度:10）"}
+{"id": "Map865.rvdata2#696", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[88].@parameters[0][1]", "jp": "裸逆レイプ吸精（好感度:100）", "cn": "裸体逆强奸吸精（好感度:100）"}
+{"id": "Map865.rvdata2#697", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[88].@parameters[0][2]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#698", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[89].@parameters[1]", "jp": "逆レイプ吸精（好感度:10）", "cn": "逆强奸吸精（好感度:10）"}
+{"id": "Map865.rvdata2#699", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[96].@parameters[0]", "jp": "【エクスキューショナー】（好感度：\\V[3826]）", "cn": "【艾斯丘雪娜】（好感度：\\V[3826]）"}
+{"id": "Map865.rvdata2#700", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[97].@parameters[0]", "jp": "今は忙しいから、今度にしてよ！", "cn": "现在很忙，下次再说吧！"}
+{"id": "Map865.rvdata2#701", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[101].@parameters[1]", "jp": "裸逆レイプ吸精（好感度:100）", "cn": "裸体逆强奸吸精（好感度:100）"}
+{"id": "Map865.rvdata2#702", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[108].@parameters[0]", "jp": "【エクスキューショナー】（好感度：\\V[3826]）", "cn": "【艾斯丘雪娜】（好感度：\\V[3826]）"}
+{"id": "Map865.rvdata2#703", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[109].@parameters[0]", "jp": "今は忙しいから、今度にしてよ！", "cn": "现在很忙，下次再说吧！"}
+{"id": "Map865.rvdata2#704", "file": "Map865.rvdata2", "path": "$.@events{33}.@pages[0].@list[113].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#705", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[6].@parameters[0]", "jp": "【オーガトゥース】（好感度：\\V[3827]）", "cn": "【奥伽图丝】（好感度：\\V[3827]）"}
+{"id": "Map865.rvdata2#706", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[7].@parameters[0]", "jp": "ほらよ！　受け取れや。", "cn": "拿去吧！　收下。"}
+{"id": "Map865.rvdata2#707", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[18].@parameters[0]", "jp": "【オーガトゥース】（好感度：\\V[3827]）", "cn": "【奥伽图丝】（好感度：\\V[3827]）"}
+{"id": "Map865.rvdata2#708", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[19].@parameters[0]", "jp": "ほらよ！　受け取れや。", "cn": "拿去吧！　收下。"}
+{"id": "Map865.rvdata2#709", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[30].@parameters[0]", "jp": "【オーガトゥース】（好感度：\\V[3827]）", "cn": "【奥伽图丝】（好感度：\\V[3827]）"}
+{"id": "Map865.rvdata2#710", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[31].@parameters[0]", "jp": "ほらよ！　受け取れや。", "cn": "拿去吧！　收下。"}
+{"id": "Map865.rvdata2#711", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[42].@parameters[0]", "jp": "【オーガトゥース】（好感度：\\V[3827]）", "cn": "【奥伽图丝】（好感度：\\V[3827]）"}
+{"id": "Map865.rvdata2#712", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[43].@parameters[0]", "jp": "ほらよ！　受け取れや。", "cn": "拿去吧！　收下。"}
+{"id": "Map865.rvdata2#713", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[52].@parameters[0]", "jp": "【オーガトゥース】（好感度：\\V[3827]）", "cn": "【奥伽图丝】（好感度：\\V[3827]）"}
+{"id": "Map865.rvdata2#714", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[53].@parameters[0]", "jp": "戦いに行くんだろ？", "cn": "你要去战斗吧？"}
+{"id": "Map865.rvdata2#715", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[54].@parameters[0]", "jp": "だったら俺も連れてけよ。", "cn": "那也带上我吧。"}
+{"id": "Map865.rvdata2#716", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[55].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#717", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[56].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#718", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[58].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#719", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[59].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#720", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[60].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#721", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[61].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#722", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[74].@parameters[0]", "jp": "好感度 500:反撃の手甲", "cn": "好感度 500:反击的手甲"}
+{"id": "Map865.rvdata2#723", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[75].@parameters[0]", "jp": "好感度2000:混乱の印", "cn": "好感度2000:混乱之印"}
+{"id": "Map865.rvdata2#724", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[76].@parameters[0]", "jp": "好感度4000:拳の勲章", "cn": "好感度4000:拳之勋章"}
+{"id": "Map865.rvdata2#725", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[77].@parameters[0]", "jp": "好感度6000:剛拳の数珠", "cn": "好感度6000:刚拳念珠"}
+{"id": "Map865.rvdata2#726", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[83].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3827]）", "cn": "你想要什么？（好感度：\\V[3827]）"}
+{"id": "Map865.rvdata2#727", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[84].@parameters[0][0]", "jp": "逆レイプ吸精（好感度:10）", "cn": "逆强奸吸精（好感度:10）"}
+{"id": "Map865.rvdata2#728", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[84].@parameters[0][1]", "jp": "裸逆レイプ吸精（好感度:100）", "cn": "裸体逆强奸吸精（好感度:100）"}
+{"id": "Map865.rvdata2#729", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[84].@parameters[0][2]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#730", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[85].@parameters[1]", "jp": "逆レイプ吸精（好感度:10）", "cn": "逆强奸吸精（好感度:10）"}
+{"id": "Map865.rvdata2#731", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[92].@parameters[0]", "jp": "【オーガトゥース】（好感度：\\V[3827]）", "cn": "【奥伽图丝】（好感度：\\V[3827]）"}
+{"id": "Map865.rvdata2#732", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[93].@parameters[0]", "jp": "はぁ！？　ふざけんじゃねぇぞ！！", "cn": "哈啊！？　别开玩笑了！！"}
+{"id": "Map865.rvdata2#733", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[97].@parameters[1]", "jp": "裸逆レイプ吸精（好感度:100）", "cn": "裸体逆强奸吸精（好感度:100）"}
+{"id": "Map865.rvdata2#734", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[104].@parameters[0]", "jp": "【オーガトゥース】（好感度：\\V[3827]）", "cn": "【奥伽图丝】（好感度：\\V[3827]）"}
+{"id": "Map865.rvdata2#735", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[105].@parameters[0]", "jp": "はぁ！？　ふざけんじゃねぇぞ！！", "cn": "哈啊！？　别开玩笑了！！"}
+{"id": "Map865.rvdata2#736", "file": "Map865.rvdata2", "path": "$.@events{34}.@pages[0].@list[109].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#737", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[6].@parameters[0]", "jp": "【ミステルテイン】（好感度：\\V[3828]）", "cn": "【米斯特汀】（好感度：\\V[3828]）"}
+{"id": "Map865.rvdata2#738", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[7].@parameters[0]", "jp": "一宿一飯の恩です……", "cn": "一宿一饭的恩情……"}
+{"id": "Map865.rvdata2#739", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[18].@parameters[0]", "jp": "【ミステルテイン】（好感度：\\V[3828]）", "cn": "【米斯特汀】（好感度：\\V[3828]）"}
+{"id": "Map865.rvdata2#740", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[19].@parameters[0]", "jp": "一宿一飯の恩です……", "cn": "一宿一饭的恩情……"}
+{"id": "Map865.rvdata2#741", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[30].@parameters[0]", "jp": "【ミステルテイン】（好感度：\\V[3828]）", "cn": "【米斯特汀】（好感度：\\V[3828]）"}
+{"id": "Map865.rvdata2#742", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[31].@parameters[0]", "jp": "一宿一飯の恩です……", "cn": "一宿一饭的恩情……"}
+{"id": "Map865.rvdata2#743", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[42].@parameters[0]", "jp": "【ミステルテイン】（好感度：\\V[3828]）", "cn": "【米斯特汀】（好感度：\\V[3828]）"}
+{"id": "Map865.rvdata2#744", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[43].@parameters[0]", "jp": "一宿一飯の恩です……", "cn": "一宿一饭的恩情……"}
+{"id": "Map865.rvdata2#745", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[52].@parameters[0]", "jp": "【ミステルテイン】（好感度：\\V[3828]）", "cn": "【米斯特汀】（好感度：\\V[3828]）"}
+{"id": "Map865.rvdata2#746", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[53].@parameters[0]", "jp": "ここで我々を飼い殺すおつもりですか？", "cn": "您打算在这里把我们养着不放吗？"}
+{"id": "Map865.rvdata2#747", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[54].@parameters[0]", "jp": "それならそれでも構いませんが……ふふ。", "cn": "那样的话也没关系……呵呵。"}
+{"id": "Map865.rvdata2#748", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[55].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#749", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[56].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#750", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[58].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#751", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[59].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#752", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[60].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#753", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[61].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#754", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[74].@parameters[0]", "jp": "好感度 500:剣の書", "cn": "好感度 500:剑之书"}
+{"id": "Map865.rvdata2#755", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[75].@parameters[0]", "jp": "好感度2000:石化の印", "cn": "好感度2000:石化之印"}
+{"id": "Map865.rvdata2#756", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[76].@parameters[0]", "jp": "好感度4000:剣の勲章", "cn": "好感度4000:剑之勋章"}
+{"id": "Map865.rvdata2#757", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[77].@parameters[0]", "jp": "好感度6000:冥土の懐中時計", "cn": "好感度6000:冥土怀表"}
+{"id": "Map865.rvdata2#758", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[83].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3828]）", "cn": "你想要什么？（好感度：\\V[3828]）"}
+{"id": "Map865.rvdata2#759", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[84].@parameters[0][0]", "jp": "逆レイプ吸精（好感度:10）", "cn": "逆强奸吸精（好感度:10）"}
+{"id": "Map865.rvdata2#760", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[84].@parameters[0][1]", "jp": "裸逆レイプ吸精（好感度:100）", "cn": "裸体逆强奸吸精（好感度:100）"}
+{"id": "Map865.rvdata2#761", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[84].@parameters[0][2]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#762", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[85].@parameters[1]", "jp": "逆レイプ吸精（好感度:10）", "cn": "逆强奸吸精（好感度:10）"}
+{"id": "Map865.rvdata2#763", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[92].@parameters[0]", "jp": "【ミステルテイン】（好感度：\\V[3828]）", "cn": "【米斯特汀】（好感度：\\V[3828]）"}
+{"id": "Map865.rvdata2#764", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[93].@parameters[0]", "jp": "それは、また別の機会に……", "cn": "那就，下次有机会再说吧……"}
+{"id": "Map865.rvdata2#765", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[97].@parameters[1]", "jp": "裸逆レイプ吸精（好感度:100）", "cn": "裸体逆强奸吸精（好感度:100）"}
+{"id": "Map865.rvdata2#766", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[104].@parameters[0]", "jp": "【ミステルテイン】（好感度：\\V[3828]）", "cn": "【米斯特汀】（好感度：\\V[3828]）"}
+{"id": "Map865.rvdata2#767", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[105].@parameters[0]", "jp": "それは、また別の機会に……", "cn": "那就，下次有机会再说吧……"}
+{"id": "Map865.rvdata2#768", "file": "Map865.rvdata2", "path": "$.@events{35}.@pages[0].@list[109].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#769", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[6].@parameters[0]", "jp": "【リリン】（好感度：\\V[3829]）", "cn": "【莉莉恩】（好感度：\\V[3829]）"}
+{"id": "Map865.rvdata2#770", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[7].@parameters[0]", "jp": "これ……あげる♡", "cn": "这个……给你♡"}
+{"id": "Map865.rvdata2#771", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[18].@parameters[0]", "jp": "【リリン】（好感度：\\V[3829]）", "cn": "【莉莉恩】（好感度：\\V[3829]）"}
+{"id": "Map865.rvdata2#772", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[19].@parameters[0]", "jp": "これ……あげる♡", "cn": "这个……给你♡"}
+{"id": "Map865.rvdata2#773", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[30].@parameters[0]", "jp": "【リリン】（好感度：\\V[3829]）", "cn": "【莉莉恩】（好感度：\\V[3829]）"}
+{"id": "Map865.rvdata2#774", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[31].@parameters[0]", "jp": "これ……あげる♡", "cn": "这个……给你♡"}
+{"id": "Map865.rvdata2#775", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[42].@parameters[0]", "jp": "【リリン】（好感度：\\V[3829]）", "cn": "【莉莉恩】（好感度：\\V[3829]）"}
+{"id": "Map865.rvdata2#776", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[43].@parameters[0]", "jp": "これ……あげる♡", "cn": "这个……给你♡"}
+{"id": "Map865.rvdata2#777", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[52].@parameters[0]", "jp": "【リリン】（好感度：\\V[3829]）", "cn": "【莉莉恩】（好感度：\\V[3829]）"}
+{"id": "Map865.rvdata2#778", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[53].@parameters[0]", "jp": "ねぇ、おねがい……", "cn": "呐，拜托了……"}
+{"id": "Map865.rvdata2#779", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[54].@parameters[0]", "jp": "もっと私を愉しませて♡", "cn": "让我更愉快吧♡"}
+{"id": "Map865.rvdata2#780", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[55].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#781", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[56].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#782", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[58].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#783", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[59].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#784", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[60].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#785", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[61].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#786", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[74].@parameters[0]", "jp": "好感度 500:幸運のお守り", "cn": "好感度 500:幸运护符"}
+{"id": "Map865.rvdata2#787", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[75].@parameters[0]", "jp": "好感度2000:快楽のシンボル", "cn": "好感度2000:快乐之符号"}
+{"id": "Map865.rvdata2#788", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[76].@parameters[0]", "jp": "好感度4000:絶魔の腕輪", "cn": "好感度4000:绝魔手镯"}
+{"id": "Map865.rvdata2#789", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[77].@parameters[0]", "jp": "好感度6000:バステトの鈴", "cn": "好感度6000:芭丝特的铃铛"}
+{"id": "Map865.rvdata2#790", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[83].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3829]）", "cn": "你想要什么？（好感度：\\V[3829]）"}
+{"id": "Map865.rvdata2#791", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[84].@parameters[0][0]", "jp": "逆レイプ吸精（好感度:10）", "cn": "逆强奸吸精（好感度:10）"}
+{"id": "Map865.rvdata2#792", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[84].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#793", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[85].@parameters[1]", "jp": "逆レイプ吸精（好感度:10）", "cn": "逆强奸吸精（好感度:10）"}
+{"id": "Map865.rvdata2#794", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[92].@parameters[0]", "jp": "【リリン】（好感度：\\V[3829]）", "cn": "【莉莉恩】（好感度：\\V[3829]）"}
+{"id": "Map865.rvdata2#795", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[93].@parameters[0]", "jp": "まだダメよ、うふふっ……♡", "cn": "还不行哦，呵呵……♡"}
+{"id": "Map865.rvdata2#796", "file": "Map865.rvdata2", "path": "$.@events{36}.@pages[0].@list[97].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#797", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[6].@parameters[0]", "jp": "【メア】（好感度：\\V[3830]）", "cn": "【梅亚】（好感度：\\V[3830]）"}
+{"id": "Map865.rvdata2#798", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[7].@parameters[0]", "jp": "これ、使うと気持ちいいかも……♪", "cn": "这个，用起来可能会很舒服……♪"}
+{"id": "Map865.rvdata2#799", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[18].@parameters[0]", "jp": "【メア】（好感度：\\V[3830]）", "cn": "【梅亚】（好感度：\\V[3830]）"}
+{"id": "Map865.rvdata2#800", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[19].@parameters[0]", "jp": "これ、使うと気持ちいいかも……♪", "cn": "这个，用起来可能会很舒服……♪"}
+{"id": "Map865.rvdata2#801", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[30].@parameters[0]", "jp": "【メア】（好感度：\\V[3830]）", "cn": "【梅亚】（好感度：\\V[3830]）"}
+{"id": "Map865.rvdata2#802", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[31].@parameters[0]", "jp": "これ、使うと気持ちいいかも……♪", "cn": "这个，用起来可能会很舒服……♪"}
+{"id": "Map865.rvdata2#803", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[42].@parameters[0]", "jp": "【メア】（好感度：\\V[3830]）", "cn": "【梅亚】（好感度：\\V[3830]）"}
+{"id": "Map865.rvdata2#804", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[43].@parameters[0]", "jp": "これ、使うと気持ちいいかも……♪", "cn": "这个，用起来可能会很舒服……♪"}
+{"id": "Map865.rvdata2#805", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[52].@parameters[0]", "jp": "【メア】（好感度：\\V[3830]）", "cn": "【梅亚】（好感度：\\V[3830]）"}
+{"id": "Map865.rvdata2#806", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[53].@parameters[0]", "jp": "もっと愉しみたいわ……", "cn": "我还想更愉快……"}
+{"id": "Map865.rvdata2#807", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[54].@parameters[0]", "jp": "ねぇ、連れて行ってくれる？", "cn": "呐，带我一起去好吗？"}
+{"id": "Map865.rvdata2#808", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[55].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#809", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[56].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#810", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[58].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#811", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[59].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#812", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[60].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#813", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[61].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#814", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[74].@parameters[0]", "jp": "好感度 500:喜びの袋", "cn": "好感度 500:喜悦之袋"}
+{"id": "Map865.rvdata2#815", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[75].@parameters[0]", "jp": "好感度2000:快楽のシンボル", "cn": "好感度2000:快乐之符号"}
+{"id": "Map865.rvdata2#816", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[76].@parameters[0]", "jp": "好感度4000:還魔の腕輪", "cn": "好感度4000:还魔手镯"}
+{"id": "Map865.rvdata2#817", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[77].@parameters[0]", "jp": "好感度6000:肉球ハンド", "cn": "好感度6000:肉球手套"}
+{"id": "Map865.rvdata2#818", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[83].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3830]）", "cn": "你想要什么？（好感度：\\V[3830]）"}
+{"id": "Map865.rvdata2#819", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[84].@parameters[0][0]", "jp": "逆レイプ吸精（好感度:10）", "cn": "逆强奸吸精（好感度:10）"}
+{"id": "Map865.rvdata2#820", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[84].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#821", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[85].@parameters[1]", "jp": "逆レイプ吸精（好感度:10）", "cn": "逆强奸吸精（好感度:10）"}
+{"id": "Map865.rvdata2#822", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[92].@parameters[0]", "jp": "【メア】（好感度：\\V[3830]）", "cn": "【梅亚】（好感度：\\V[3830]）"}
+{"id": "Map865.rvdata2#823", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[93].@parameters[0]", "jp": "今はそんな気分じゃないから……", "cn": "现在不是那种心情……"}
+{"id": "Map865.rvdata2#824", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[94].@parameters[0]", "jp": "また、今度ね。", "cn": "下次再见。"}
+{"id": "Map865.rvdata2#825", "file": "Map865.rvdata2", "path": "$.@events{37}.@pages[0].@list[98].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#826", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[6].@parameters[0]", "jp": "【アヤネ】（好感度：\\V[3831]）", "cn": "【绫音】（好感度：\\V[3831]）"}
+{"id": "Map865.rvdata2#827", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[7].@parameters[0]", "jp": "これ、あげる……", "cn": "这个，给你……"}
+{"id": "Map865.rvdata2#828", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[8].@parameters[0]", "jp": "ヒミツだからね♪", "cn": "这是秘密哦♪"}
+{"id": "Map865.rvdata2#829", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[19].@parameters[0]", "jp": "【アヤネ】（好感度：\\V[3831]）", "cn": "【绫音】（好感度：\\V[3831]）"}
+{"id": "Map865.rvdata2#830", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[20].@parameters[0]", "jp": "これ、あげる……", "cn": "这个，给你……"}
+{"id": "Map865.rvdata2#831", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[21].@parameters[0]", "jp": "ヒミツだからね♪", "cn": "这是秘密哦♪"}
+{"id": "Map865.rvdata2#832", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[32].@parameters[0]", "jp": "【アヤネ】（好感度：\\V[3831]）", "cn": "【绫音】（好感度：\\V[3831]）"}
+{"id": "Map865.rvdata2#833", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[33].@parameters[0]", "jp": "これ、あげる……", "cn": "这个，给你……"}
+{"id": "Map865.rvdata2#834", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[34].@parameters[0]", "jp": "ヒミツだからね♪", "cn": "这是秘密哦♪"}
+{"id": "Map865.rvdata2#835", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[45].@parameters[0]", "jp": "【アヤネ】（好感度：\\V[3831]）", "cn": "【绫音】（好感度：\\V[3831]）"}
+{"id": "Map865.rvdata2#836", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[46].@parameters[0]", "jp": "これ、あげる……", "cn": "这个，给你……"}
+{"id": "Map865.rvdata2#837", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[47].@parameters[0]", "jp": "ヒミツだからね♪", "cn": "这是秘密哦♪"}
+{"id": "Map865.rvdata2#838", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[56].@parameters[0]", "jp": "【アヤネ】（好感度：\\V[3831]）", "cn": "【绫音】（好感度：\\V[3831]）"}
+{"id": "Map865.rvdata2#839", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[57].@parameters[0]", "jp": "ちょっとお腹空いたなぁ……", "cn": "肚子有点饿了……"}
+{"id": "Map865.rvdata2#840", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[58].@parameters[0]", "jp": "ねぇ、食事に連れてってよ♪", "cn": "呐，带我去吃饭吧♪"}
+{"id": "Map865.rvdata2#841", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[59].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#842", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[60].@parameters[0]", "jp": "メニュー", "cn": "菜单"}
+{"id": "Map865.rvdata2#843", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[62].@parameters[0]", "jp": "unlimited_choices(11, [\"プレゼントをあげる\",", "cn": "unlimited_choices(11, [\"赠送礼物\","}
+{"id": "Map865.rvdata2#844", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[63].@parameters[0]", "jp": "\"パーティに加える\",", "cn": "\"加入队伍\","}
+{"id": "Map865.rvdata2#845", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[64].@parameters[0]", "jp": "\"プレゼントリストを見る\",\"おねだりする\",", "cn": "\"查看礼物列表\",\"撒娇\","}
+{"id": "Map865.rvdata2#846", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[65].@parameters[0]", "jp": "\"やめる\"])", "cn": "\"放弃\"])"}
+{"id": "Map865.rvdata2#847", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[78].@parameters[0]", "jp": "好感度 500:センシブチェック", "cn": "好感度 500:敏感抵抗"}
+{"id": "Map865.rvdata2#848", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[79].@parameters[0]", "jp": "好感度2000:技巧の首飾り", "cn": "好感度2000:技艺项链"}
+{"id": "Map865.rvdata2#849", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[80].@parameters[0]", "jp": "好感度4000:快楽の書", "cn": "好感度4000:快乐之书"}
+{"id": "Map865.rvdata2#850", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[81].@parameters[0]", "jp": "好感度6000:吸魔の薔薇", "cn": "好感度6000:吸魔玫瑰"}
+{"id": "Map865.rvdata2#851", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[87].@parameters[0]", "jp": "何をおねだりしますか？（好感度：\\V[3831]）", "cn": "你想要什么？（好感度：\\V[3831]）"}
+{"id": "Map865.rvdata2#852", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[88].@parameters[0][0]", "jp": "逆レイプ吸精（好感度:10）", "cn": "逆强奸吸精（好感度:10）"}
+{"id": "Map865.rvdata2#853", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[88].@parameters[0][1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#854", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[89].@parameters[1]", "jp": "逆レイプ吸精（好感度:10）", "cn": "逆强奸吸精（好感度:10）"}
+{"id": "Map865.rvdata2#855", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[96].@parameters[0]", "jp": "【アヤネ】（好感度：\\V[3831]）", "cn": "【绫音】（好感度：\\V[3831]）"}
+{"id": "Map865.rvdata2#856", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[97].@parameters[0]", "jp": "おあずけ……あははっ♪", "cn": "先等等……啊哈哈♪"}
+{"id": "Map865.rvdata2#857", "file": "Map865.rvdata2", "path": "$.@events{32}.@pages[0].@list[101].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map865.rvdata2#858", "file": "Map865.rvdata2", "path": "$.@display_name", "jp": "ポケット魔王城 コラボルーム", "cn": "口袋魔王城 合作室"}

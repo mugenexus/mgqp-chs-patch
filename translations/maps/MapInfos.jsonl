@@ -1,0 +1,771 @@
+{"id": "MapInfos.rvdata2#0", "file": "MapInfos.rvdata2", "path": "${2}.@name", "jp": "フィールド", "cn": "野外"}
+{"id": "MapInfos.rvdata2#1", "file": "MapInfos.rvdata2", "path": "${7}.@name", "jp": "イリアスヴィル", "cn": "伊莉娅丝村"}
+{"id": "MapInfos.rvdata2#2", "file": "MapInfos.rvdata2", "path": "${8}.@name", "jp": "イリアス神殿", "cn": "伊莉娅丝神殿"}
+{"id": "MapInfos.rvdata2#3", "file": "MapInfos.rvdata2", "path": "${5}.@name", "jp": "イリアス神殿1F", "cn": "伊莉娅丝神殿1F"}
+{"id": "MapInfos.rvdata2#4", "file": "MapInfos.rvdata2", "path": "${6}.@name", "jp": "イリアスヴィル屋内", "cn": "伊莉娅丝村室内"}
+{"id": "MapInfos.rvdata2#5", "file": "MapInfos.rvdata2", "path": "${3}.@name", "jp": "秘密のテント", "cn": "秘密帐篷"}
+{"id": "MapInfos.rvdata2#6", "file": "MapInfos.rvdata2", "path": "${12}.@name", "jp": "イリアスヴィルの裏山", "cn": "伊莉娅丝村后山"}
+{"id": "MapInfos.rvdata2#7", "file": "MapInfos.rvdata2", "path": "${4}.@name", "jp": "町・村", "cn": "城镇・村庄"}
+{"id": "MapInfos.rvdata2#8", "file": "MapInfos.rvdata2", "path": "${9}.@name", "jp": "ダンジョン", "cn": "迷宫"}
+{"id": "MapInfos.rvdata2#9", "file": "MapInfos.rvdata2", "path": "${10}.@name", "jp": "自然ダンジョン", "cn": "自然迷宫"}
+{"id": "MapInfos.rvdata2#10", "file": "MapInfos.rvdata2", "path": "${20}.@name", "jp": "建物・施設", "cn": "建筑物・设施"}
+{"id": "MapInfos.rvdata2#11", "file": "MapInfos.rvdata2", "path": "${21}.@name", "jp": "グランドノア", "cn": "格兰德诺亚"}
+{"id": "MapInfos.rvdata2#12", "file": "MapInfos.rvdata2", "path": "${22}.@name", "jp": "グランドノア屋内", "cn": "格兰德诺亚室内"}
+{"id": "MapInfos.rvdata2#13", "file": "MapInfos.rvdata2", "path": "${23}.@name", "jp": "貴婦人の村", "cn": "贵妇人村"}
+{"id": "MapInfos.rvdata2#14", "file": "MapInfos.rvdata2", "path": "${24}.@name", "jp": "貴婦人の村屋内", "cn": "贵妇人村室内"}
+{"id": "MapInfos.rvdata2#15", "file": "MapInfos.rvdata2", "path": "${25}.@name", "jp": "フィノア", "cn": "菲诺亚"}
+{"id": "MapInfos.rvdata2#16", "file": "MapInfos.rvdata2", "path": "${26}.@name", "jp": "フィノア屋内", "cn": "菲诺亚室内"}
+{"id": "MapInfos.rvdata2#17", "file": "MapInfos.rvdata2", "path": "${27}.@name", "jp": "サン・イリア", "cn": "圣・伊莉娅"}
+{"id": "MapInfos.rvdata2#18", "file": "MapInfos.rvdata2", "path": "${28}.@name", "jp": "サン・イリア屋内", "cn": "圣・伊莉娅室内"}
+{"id": "MapInfos.rvdata2#19", "file": "MapInfos.rvdata2", "path": "${29}.@name", "jp": "イリアスベルク", "cn": "伊莉娅丝堡"}
+{"id": "MapInfos.rvdata2#20", "file": "MapInfos.rvdata2", "path": "${30}.@name", "jp": "イリアスベルク屋内", "cn": "伊莉娅丝堡室内"}
+{"id": "MapInfos.rvdata2#21", "file": "MapInfos.rvdata2", "path": "${31}.@name", "jp": "ミダス村", "cn": "米达斯村"}
+{"id": "MapInfos.rvdata2#22", "file": "MapInfos.rvdata2", "path": "${32}.@name", "jp": "ミダス村屋内", "cn": "米达斯村室内"}
+{"id": "MapInfos.rvdata2#23", "file": "MapInfos.rvdata2", "path": "${33}.@name", "jp": "エスタ", "cn": "埃斯塔"}
+{"id": "MapInfos.rvdata2#24", "file": "MapInfos.rvdata2", "path": "${34}.@name", "jp": "エスタ屋内", "cn": "埃斯塔室内"}
+{"id": "MapInfos.rvdata2#25", "file": "MapInfos.rvdata2", "path": "${35}.@name", "jp": "エンリカ", "cn": "恩里卡"}
+{"id": "MapInfos.rvdata2#26", "file": "MapInfos.rvdata2", "path": "${36}.@name", "jp": "エンリカ屋内", "cn": "恩里卡室内"}
+{"id": "MapInfos.rvdata2#27", "file": "MapInfos.rvdata2", "path": "${37}.@name", "jp": "グランゴルド", "cn": "格兰戈尔德"}
+{"id": "MapInfos.rvdata2#28", "file": "MapInfos.rvdata2", "path": "${38}.@name", "jp": "グランゴルド屋内", "cn": "格兰戈尔德室内"}
+{"id": "MapInfos.rvdata2#29", "file": "MapInfos.rvdata2", "path": "${39}.@name", "jp": "マールポート", "cn": "马尔港"}
+{"id": "MapInfos.rvdata2#30", "file": "MapInfos.rvdata2", "path": "${40}.@name", "jp": "マールポート屋内", "cn": "马尔港室内"}
+{"id": "MapInfos.rvdata2#31", "file": "MapInfos.rvdata2", "path": "${41}.@name", "jp": "スノウヘブン", "cn": "雪之天堂"}
+{"id": "MapInfos.rvdata2#32", "file": "MapInfos.rvdata2", "path": "${42}.@name", "jp": "スノウヘブン屋内", "cn": "雪之天堂室内"}
+{"id": "MapInfos.rvdata2#33", "file": "MapInfos.rvdata2", "path": "${43}.@name", "jp": "サルーン", "cn": "萨伦"}
+{"id": "MapInfos.rvdata2#34", "file": "MapInfos.rvdata2", "path": "${44}.@name", "jp": "サルーン屋内", "cn": "萨伦室内"}
+{"id": "MapInfos.rvdata2#35", "file": "MapInfos.rvdata2", "path": "${45}.@name", "jp": "サキュバスの村", "cn": "魅魔村"}
+{"id": "MapInfos.rvdata2#36", "file": "MapInfos.rvdata2", "path": "${46}.@name", "jp": "サキュバスの村屋内", "cn": "魅魔村室内"}
+{"id": "MapInfos.rvdata2#37", "file": "MapInfos.rvdata2", "path": "${47}.@name", "jp": "ルビアナ", "cn": "鲁比亚纳"}
+{"id": "MapInfos.rvdata2#38", "file": "MapInfos.rvdata2", "path": "${48}.@name", "jp": "ルビアナ屋内", "cn": "鲁比亚纳室内"}
+{"id": "MapInfos.rvdata2#39", "file": "MapInfos.rvdata2", "path": "${49}.@name", "jp": "ゴッダール", "cn": "戈达尔"}
+{"id": "MapInfos.rvdata2#40", "file": "MapInfos.rvdata2", "path": "${50}.@name", "jp": "ゴッダール屋内", "cn": "戈达尔室内"}
+{"id": "MapInfos.rvdata2#41", "file": "MapInfos.rvdata2", "path": "${51}.@name", "jp": "ポルノフ", "cn": "波尔诺夫"}
+{"id": "MapInfos.rvdata2#42", "file": "MapInfos.rvdata2", "path": "${52}.@name", "jp": "ポルノフ屋内", "cn": "波尔诺夫室内"}
+{"id": "MapInfos.rvdata2#43", "file": "MapInfos.rvdata2", "path": "${53}.@name", "jp": "ヤマタイ村", "cn": "邪马台村"}
+{"id": "MapInfos.rvdata2#44", "file": "MapInfos.rvdata2", "path": "${54}.@name", "jp": "ヤマタイ村屋内", "cn": "邪马台村室内"}
+{"id": "MapInfos.rvdata2#45", "file": "MapInfos.rvdata2", "path": "${55}.@name", "jp": "リマ村廃墟", "cn": "利马村废墟"}
+{"id": "MapInfos.rvdata2#46", "file": "MapInfos.rvdata2", "path": "${56}.@name", "jp": "リマ村廃墟屋内", "cn": "利马村废墟室内"}
+{"id": "MapInfos.rvdata2#47", "file": "MapInfos.rvdata2", "path": "${57}.@name", "jp": "ロストルム村", "cn": "洛斯托鲁姆村"}
+{"id": "MapInfos.rvdata2#48", "file": "MapInfos.rvdata2", "path": "${58}.@name", "jp": "ロストルム村屋内", "cn": "洛斯托鲁姆村室内"}
+{"id": "MapInfos.rvdata2#49", "file": "MapInfos.rvdata2", "path": "${60}.@name", "jp": "メダル女王の城", "cn": "奖章女王的城堡"}
+{"id": "MapInfos.rvdata2#50", "file": "MapInfos.rvdata2", "path": "${61}.@name", "jp": "北イリアス修道院", "cn": "北伊莉娅丝修道院"}
+{"id": "MapInfos.rvdata2#51", "file": "MapInfos.rvdata2", "path": "${62}.@name", "jp": "試しの洞窟 B1F", "cn": "试炼洞窟 B1F"}
+{"id": "MapInfos.rvdata2#52", "file": "MapInfos.rvdata2", "path": "${63}.@name", "jp": "試しの洞窟 B2F", "cn": "试炼洞窟 B2F"}
+{"id": "MapInfos.rvdata2#53", "file": "MapInfos.rvdata2", "path": "${64}.@name", "jp": "求道者の洞窟 1F", "cn": "求道者洞窟 1F"}
+{"id": "MapInfos.rvdata2#54", "file": "MapInfos.rvdata2", "path": "${65}.@name", "jp": "求道者の洞窟 B1F", "cn": "求道者洞窟 B1F"}
+{"id": "MapInfos.rvdata2#55", "file": "MapInfos.rvdata2", "path": "${66}.@name", "jp": "求道者の洞窟 B2F", "cn": "求道者洞窟 B2F"}
+{"id": "MapInfos.rvdata2#56", "file": "MapInfos.rvdata2", "path": "${67}.@name", "jp": "求道者の洞窟 B3F", "cn": "求道者洞窟 B3F"}
+{"id": "MapInfos.rvdata2#57", "file": "MapInfos.rvdata2", "path": "${68}.@name", "jp": "迷宮への洞窟", "cn": "迷宫之洞窟"}
+{"id": "MapInfos.rvdata2#58", "file": "MapInfos.rvdata2", "path": "${69}.@name", "jp": "秘宝の洞窟 1F", "cn": "秘宝洞窟 1F"}
+{"id": "MapInfos.rvdata2#59", "file": "MapInfos.rvdata2", "path": "${70}.@name", "jp": "秘宝の洞窟 B1F", "cn": "秘宝洞窟 B1F"}
+{"id": "MapInfos.rvdata2#60", "file": "MapInfos.rvdata2", "path": "${71}.@name", "jp": "マール大回廊", "cn": "马尔大回廊"}
+{"id": "MapInfos.rvdata2#61", "file": "MapInfos.rvdata2", "path": "${72}.@name", "jp": "ライラの大滝 B1F", "cn": "莱拉大瀑布 B1F"}
+{"id": "MapInfos.rvdata2#62", "file": "MapInfos.rvdata2", "path": "${73}.@name", "jp": "ライラの大滝 B2F", "cn": "莱拉大瀑布 B2F"}
+{"id": "MapInfos.rvdata2#63", "file": "MapInfos.rvdata2", "path": "${74}.@name", "jp": "ライラの大滝 B3F", "cn": "莱拉大瀑布 B3F"}
+{"id": "MapInfos.rvdata2#64", "file": "MapInfos.rvdata2", "path": "${79}.@name", "jp": "化石鉱山 1F", "cn": "化石矿山 1F"}
+{"id": "MapInfos.rvdata2#65", "file": "MapInfos.rvdata2", "path": "${80}.@name", "jp": "化石鉱山 B1F", "cn": "化石矿山 B1F"}
+{"id": "MapInfos.rvdata2#66", "file": "MapInfos.rvdata2", "path": "${81}.@name", "jp": "イリナ山地南の洞窟 1F", "cn": "伊莉娜山地南洞窟 1F"}
+{"id": "MapInfos.rvdata2#67", "file": "MapInfos.rvdata2", "path": "${86}.@name", "jp": "ハーピーの塔 1F", "cn": "哈比之塔 1F"}
+{"id": "MapInfos.rvdata2#68", "file": "MapInfos.rvdata2", "path": "${87}.@name", "jp": "ハーピーの塔 2F", "cn": "哈比之塔 2F"}
+{"id": "MapInfos.rvdata2#69", "file": "MapInfos.rvdata2", "path": "${88}.@name", "jp": "ハーピーの塔 3F", "cn": "哈比之塔 3F"}
+{"id": "MapInfos.rvdata2#70", "file": "MapInfos.rvdata2", "path": "${98}.@name", "jp": "ナメクジタワー 1F", "cn": "蛞蝓塔 1F"}
+{"id": "MapInfos.rvdata2#71", "file": "MapInfos.rvdata2", "path": "${99}.@name", "jp": "ナメクジタワー 2F", "cn": "蛞蝓塔 2F"}
+{"id": "MapInfos.rvdata2#72", "file": "MapInfos.rvdata2", "path": "${100}.@name", "jp": "ナメクジタワー 3F", "cn": "蛞蝓塔 3F"}
+{"id": "MapInfos.rvdata2#73", "file": "MapInfos.rvdata2", "path": "${101}.@name", "jp": "人形遣いの塔 1F", "cn": "操偶师之塔 1F"}
+{"id": "MapInfos.rvdata2#74", "file": "MapInfos.rvdata2", "path": "${105}.@name", "jp": "魔導の塔 1F", "cn": "魔导之塔 1F"}
+{"id": "MapInfos.rvdata2#75", "file": "MapInfos.rvdata2", "path": "${106}.@name", "jp": "魔導の塔 2F", "cn": "魔导之塔 2F"}
+{"id": "MapInfos.rvdata2#76", "file": "MapInfos.rvdata2", "path": "${107}.@name", "jp": "魔導の塔 3F", "cn": "魔导之塔 3F"}
+{"id": "MapInfos.rvdata2#77", "file": "MapInfos.rvdata2", "path": "${108}.@name", "jp": "魔導の塔 4F", "cn": "魔导之塔 4F"}
+{"id": "MapInfos.rvdata2#78", "file": "MapInfos.rvdata2", "path": "${109}.@name", "jp": "魔導の塔 5F", "cn": "魔导之塔 5F"}
+{"id": "MapInfos.rvdata2#79", "file": "MapInfos.rvdata2", "path": "${110}.@name", "jp": "古代神殿跡 1F", "cn": "古代神殿遗迹 1F"}
+{"id": "MapInfos.rvdata2#80", "file": "MapInfos.rvdata2", "path": "${111}.@name", "jp": "古代神殿跡 3F", "cn": "古代神殿遗迹 3F"}
+{"id": "MapInfos.rvdata2#81", "file": "MapInfos.rvdata2", "path": "${112}.@name", "jp": "古代神殿跡 B1F", "cn": "古代神殿遗迹 B1F"}
+{"id": "MapInfos.rvdata2#82", "file": "MapInfos.rvdata2", "path": "${113}.@name", "jp": "古代神殿跡 2F", "cn": "古代神殿遗迹 2F"}
+{"id": "MapInfos.rvdata2#83", "file": "MapInfos.rvdata2", "path": "${114}.@name", "jp": "ピラミッド 1F", "cn": "金字塔 1F"}
+{"id": "MapInfos.rvdata2#84", "file": "MapInfos.rvdata2", "path": "${115}.@name", "jp": "ピラミッド 2F", "cn": "金字塔 2F"}
+{"id": "MapInfos.rvdata2#85", "file": "MapInfos.rvdata2", "path": "${116}.@name", "jp": "ピラミッド 3F", "cn": "金字塔 3F"}
+{"id": "MapInfos.rvdata2#86", "file": "MapInfos.rvdata2", "path": "${117}.@name", "jp": "ピラミッド 4F", "cn": "金字塔 4F"}
+{"id": "MapInfos.rvdata2#87", "file": "MapInfos.rvdata2", "path": "${123}.@name", "jp": "タラスの丘", "cn": "塔拉斯之丘"}
+{"id": "MapInfos.rvdata2#88", "file": "MapInfos.rvdata2", "path": "${124}.@name", "jp": "ゴルド海岸", "cn": "戈尔德海岸"}
+{"id": "MapInfos.rvdata2#89", "file": "MapInfos.rvdata2", "path": "${125}.@name", "jp": "迷いの森", "cn": "迷途森林"}
+{"id": "MapInfos.rvdata2#90", "file": "MapInfos.rvdata2", "path": "${127}.@name", "jp": "レムズ海岸", "cn": "雷姆兹海岸"}
+{"id": "MapInfos.rvdata2#91", "file": "MapInfos.rvdata2", "path": "${128}.@name", "jp": "精霊の森", "cn": "精灵之森"}
+{"id": "MapInfos.rvdata2#92", "file": "MapInfos.rvdata2", "path": "${129}.@name", "jp": "サルーンの丘", "cn": "萨伦之丘"}
+{"id": "MapInfos.rvdata2#93", "file": "MapInfos.rvdata2", "path": "${130}.@name", "jp": "風光明媚の山", "cn": "风景秀丽的山"}
+{"id": "MapInfos.rvdata2#94", "file": "MapInfos.rvdata2", "path": "${131}.@name", "jp": "ナタリア海岸", "cn": "娜塔莉亚海岸"}
+{"id": "MapInfos.rvdata2#95", "file": "MapInfos.rvdata2", "path": "${132}.@name", "jp": "プランセクト村", "cn": "普兰塞克特村"}
+{"id": "MapInfos.rvdata2#96", "file": "MapInfos.rvdata2", "path": "${133}.@name", "jp": "カルロスの丘", "cn": "卡尔洛斯之丘"}
+{"id": "MapInfos.rvdata2#97", "file": "MapInfos.rvdata2", "path": "${134}.@name", "jp": "レド山", "cn": "雷德山"}
+{"id": "MapInfos.rvdata2#99", "file": "MapInfos.rvdata2", "path": "${136}.@name", "jp": "イリアス神殿跡 第1層", "cn": "伊莉娅丝神殿遗迹 第1层"}
+{"id": "MapInfos.rvdata2#100", "file": "MapInfos.rvdata2", "path": "${137}.@name", "jp": "イリアス神殿跡 第2層", "cn": "伊莉娅丝神殿遗迹 第2层"}
+{"id": "MapInfos.rvdata2#101", "file": "MapInfos.rvdata2", "path": "${138}.@name", "jp": "イリアス神殿跡 第3層", "cn": "伊莉娅丝神殿遗迹 第3层"}
+{"id": "MapInfos.rvdata2#107", "file": "MapInfos.rvdata2", "path": "${139}.@name", "jp": "イリアスポート", "cn": "伊莉娅丝港"}
+{"id": "MapInfos.rvdata2#108", "file": "MapInfos.rvdata2", "path": "${140}.@name", "jp": "イリアスポート屋内", "cn": "伊莉娅丝港室内"}
+{"id": "MapInfos.rvdata2#109", "file": "MapInfos.rvdata2", "path": "${141}.@name", "jp": "ナタリアポート", "cn": "娜塔莉亚港"}
+{"id": "MapInfos.rvdata2#110", "file": "MapInfos.rvdata2", "path": "${142}.@name", "jp": "ナタリアポート屋内", "cn": "娜塔莉亚港室内"}
+{"id": "MapInfos.rvdata2#111", "file": "MapInfos.rvdata2", "path": "${143}.@name", "jp": "ゴルドポート", "cn": "戈尔德港"}
+{"id": "MapInfos.rvdata2#112", "file": "MapInfos.rvdata2", "path": "${144}.@name", "jp": "ゴルドポート屋内", "cn": "戈尔德港室内"}
+{"id": "MapInfos.rvdata2#113", "file": "MapInfos.rvdata2", "path": "${145}.@name", "jp": "南の海底神殿", "cn": "南方的海底神殿"}
+{"id": "MapInfos.rvdata2#114", "file": "MapInfos.rvdata2", "path": "${146}.@name", "jp": "北の海底神殿 1F", "cn": "北方的海底神殿 1F"}
+{"id": "MapInfos.rvdata2#115", "file": "MapInfos.rvdata2", "path": "${147}.@name", "jp": "北の海底神殿 1F", "cn": "北方的海底神殿 1F"}
+{"id": "MapInfos.rvdata2#116", "file": "MapInfos.rvdata2", "path": "${148}.@name", "jp": "北の海底神殿 B1F", "cn": "北方的海底神殿 B1F"}
+{"id": "MapInfos.rvdata2#117", "file": "MapInfos.rvdata2", "path": "${149}.@name", "jp": "北の海底神殿 B1F", "cn": "北方的海底神殿 B1F"}
+{"id": "MapInfos.rvdata2#118", "file": "MapInfos.rvdata2", "path": "${11}.@name", "jp": "ラダイト村", "cn": "卢德伊特村"}
+{"id": "MapInfos.rvdata2#119", "file": "MapInfos.rvdata2", "path": "${13}.@name", "jp": "モンテカルロ", "cn": "蒙特卡洛"}
+{"id": "MapInfos.rvdata2#120", "file": "MapInfos.rvdata2", "path": "${15}.@name", "jp": "転送のほこら", "cn": "传送圣坛"}
+{"id": "MapInfos.rvdata2#121", "file": "MapInfos.rvdata2", "path": "${16}.@name", "jp": "孤独の地", "cn": "孤独之地"}
+{"id": "MapInfos.rvdata2#122", "file": "MapInfos.rvdata2", "path": "${17}.@name", "jp": "サルーン廃鉱 1F", "cn": "萨伦废矿 1F"}
+{"id": "MapInfos.rvdata2#123", "file": "MapInfos.rvdata2", "path": "${19}.@name", "jp": "雪のほこら", "cn": "雪之祠堂"}
+{"id": "MapInfos.rvdata2#124", "file": "MapInfos.rvdata2", "path": "${150}.@name", "jp": "ヤマタイへの洞窟", "cn": "通往邪马台的洞窟"}
+{"id": "MapInfos.rvdata2#125", "file": "MapInfos.rvdata2", "path": "${151}.@name", "jp": "管理者の塔 1F", "cn": "管理者之塔 1F"}
+{"id": "MapInfos.rvdata2#126", "file": "MapInfos.rvdata2", "path": "${152}.@name", "jp": "滅びの地", "cn": "毁灭之地"}
+{"id": "MapInfos.rvdata2#127", "file": "MapInfos.rvdata2", "path": "${159}.@name", "jp": "ピラミッド", "cn": "金字塔"}
+{"id": "MapInfos.rvdata2#128", "file": "MapInfos.rvdata2", "path": "${176}.@name", "jp": "グランゴルド城 1F", "cn": "格兰戈尔德城 1F"}
+{"id": "MapInfos.rvdata2#129", "file": "MapInfos.rvdata2", "path": "${177}.@name", "jp": "グランゴルド城 2F", "cn": "格兰戈尔德城 2F"}
+{"id": "MapInfos.rvdata2#130", "file": "MapInfos.rvdata2", "path": "${18}.@name", "jp": "サルーン廃鉱 B1F", "cn": "萨伦废矿 B1F"}
+{"id": "MapInfos.rvdata2#131", "file": "MapInfos.rvdata2", "path": "${192}.@name", "jp": "サルーン廃鉱 B1F", "cn": "萨伦废矿 B1F"}
+{"id": "MapInfos.rvdata2#132", "file": "MapInfos.rvdata2", "path": "${198}.@name", "jp": "サルーン廃鉱 B2F", "cn": "萨伦废矿 B2F"}
+{"id": "MapInfos.rvdata2#133", "file": "MapInfos.rvdata2", "path": "${204}.@name", "jp": "ヤマタイへの洞窟", "cn": "通往邪马台的洞窟"}
+{"id": "MapInfos.rvdata2#134", "file": "MapInfos.rvdata2", "path": "${213}.@name", "jp": "転送のほこら屋内", "cn": "传送圣坛室内"}
+{"id": "MapInfos.rvdata2#135", "file": "MapInfos.rvdata2", "path": "${214}.@name", "jp": "孤独の地 B1F", "cn": "孤独之地 B1F"}
+{"id": "MapInfos.rvdata2#136", "file": "MapInfos.rvdata2", "path": "${216}.@name", "jp": "雪のほこら 1F", "cn": "雪之祠堂 1F"}
+{"id": "MapInfos.rvdata2#137", "file": "MapInfos.rvdata2", "path": "${219}.@name", "jp": "モンテカルロ屋内", "cn": "蒙特卡洛室内"}
+{"id": "MapInfos.rvdata2#138", "file": "MapInfos.rvdata2", "path": "${220}.@name", "jp": "ラダイト村はずれ", "cn": "卢德伊特村外"}
+{"id": "MapInfos.rvdata2#139", "file": "MapInfos.rvdata2", "path": "${221}.@name", "jp": "ラダイト村屋内", "cn": "卢德伊特村室内"}
+{"id": "MapInfos.rvdata2#140", "file": "MapInfos.rvdata2", "path": "${217}.@name", "jp": "滅びの地 廃墟3F", "cn": "毁灭之地 废墟3F"}
+{"id": "MapInfos.rvdata2#141", "file": "MapInfos.rvdata2", "path": "${224}.@name", "jp": "マギステア村", "cn": "玛吉斯提雅村"}
+{"id": "MapInfos.rvdata2#142", "file": "MapInfos.rvdata2", "path": "${226}.@name", "jp": "マギステア村屋内", "cn": "玛吉斯提雅村室内"}
+{"id": "MapInfos.rvdata2#143", "file": "MapInfos.rvdata2", "path": "${231}.@name", "jp": "大海賊の洞窟 1F（海軍ルート）", "cn": "大海贼的洞窟 1F（海军路线）"}
+{"id": "MapInfos.rvdata2#144", "file": "MapInfos.rvdata2", "path": "${232}.@name", "jp": "大海賊の洞窟 2F（海軍ルート）", "cn": "大海贼的洞窟 2F（海军路线）"}
+{"id": "MapInfos.rvdata2#145", "file": "MapInfos.rvdata2", "path": "${233}.@name", "jp": "内部（海軍ルート）", "cn": "内部（海军路线）"}
+{"id": "MapInfos.rvdata2#146", "file": "MapInfos.rvdata2", "path": "${234}.@name", "jp": "ポルノフ鉱山 1F", "cn": "波尔诺夫矿山 1F"}
+{"id": "MapInfos.rvdata2#147", "file": "MapInfos.rvdata2", "path": "${235}.@name", "jp": "名も無きスラム", "cn": "无名贫民窟"}
+{"id": "MapInfos.rvdata2#148", "file": "MapInfos.rvdata2", "path": "${237}.@name", "jp": "悪夢の荒野 第1層", "cn": "恶梦的荒野 第1层"}
+{"id": "MapInfos.rvdata2#149", "file": "MapInfos.rvdata2", "path": "${238}.@name", "jp": "進軍の丘 第1層", "cn": "进军之丘 第1层"}
+{"id": "MapInfos.rvdata2#150", "file": "MapInfos.rvdata2", "path": "${239}.@name", "jp": "進軍の丘 第2層", "cn": "进军之丘 第2层"}
+{"id": "MapInfos.rvdata2#151", "file": "MapInfos.rvdata2", "path": "${240}.@name", "jp": "進軍の丘 第4層", "cn": "进军之丘 第4层"}
+{"id": "MapInfos.rvdata2#152", "file": "MapInfos.rvdata2", "path": "${241}.@name", "jp": "進軍の丘 第5層", "cn": "进军之丘 第5层"}
+{"id": "MapInfos.rvdata2#153", "file": "MapInfos.rvdata2", "path": "${242}.@name", "jp": "進軍の丘 第6層", "cn": "进军之丘 第6层"}
+{"id": "MapInfos.rvdata2#154", "file": "MapInfos.rvdata2", "path": "${243}.@name", "jp": "進軍の丘 第7層", "cn": "进军之丘 第7层"}
+{"id": "MapInfos.rvdata2#155", "file": "MapInfos.rvdata2", "path": "${244}.@name", "jp": "進軍の丘 第8層", "cn": "进军之丘 第8层"}
+{"id": "MapInfos.rvdata2#156", "file": "MapInfos.rvdata2", "path": "${245}.@name", "jp": "進軍の丘 第9層", "cn": "进军之丘 第9层"}
+{"id": "MapInfos.rvdata2#157", "file": "MapInfos.rvdata2", "path": "${246}.@name", "jp": "進軍の丘 第10層", "cn": "进军之丘 第10层"}
+{"id": "MapInfos.rvdata2#158", "file": "MapInfos.rvdata2", "path": "${247}.@name", "jp": "進軍の丘 第11層", "cn": "进军之丘 第11层"}
+{"id": "MapInfos.rvdata2#159", "file": "MapInfos.rvdata2", "path": "${248}.@name", "jp": "進軍の丘 第12層", "cn": "进军之丘 第12层"}
+{"id": "MapInfos.rvdata2#160", "file": "MapInfos.rvdata2", "path": "${257}.@name", "jp": "ロストルム山地洞窟", "cn": "洛斯托鲁姆山地洞窟"}
+{"id": "MapInfos.rvdata2#161", "file": "MapInfos.rvdata2", "path": "${258}.@name", "jp": "ロストルム山地洞窟 1F", "cn": "洛斯托鲁姆山地洞窟 1F"}
+{"id": "MapInfos.rvdata2#162", "file": "MapInfos.rvdata2", "path": "${259}.@name", "jp": "ロストルム山地洞窟 2F", "cn": "洛斯托鲁姆山地洞窟 2F"}
+{"id": "MapInfos.rvdata2#163", "file": "MapInfos.rvdata2", "path": "${260}.@name", "jp": "ロストルム山地洞窟 3F", "cn": "洛斯托鲁姆山地洞窟 3F"}
+{"id": "MapInfos.rvdata2#164", "file": "MapInfos.rvdata2", "path": "${261}.@name", "jp": "ロストルム山地洞窟 4F", "cn": "洛斯托鲁姆山地洞窟 4F"}
+{"id": "MapInfos.rvdata2#165", "file": "MapInfos.rvdata2", "path": "${262}.@name", "jp": "ロストルム山地洞窟 3F", "cn": "洛斯托鲁姆山地洞窟 3F"}
+{"id": "MapInfos.rvdata2#166", "file": "MapInfos.rvdata2", "path": "${263}.@name", "jp": "ロストルム山地洞窟 2F", "cn": "洛斯托鲁姆山地洞窟 2F"}
+{"id": "MapInfos.rvdata2#167", "file": "MapInfos.rvdata2", "path": "${264}.@name", "jp": "ロストルム山地洞窟 1F", "cn": "洛斯托鲁姆山地洞窟 1F"}
+{"id": "MapInfos.rvdata2#168", "file": "MapInfos.rvdata2", "path": "${236}.@name", "jp": "ポルノフ鉱山 B1F", "cn": "波尔诺夫矿山 B1F"}
+{"id": "MapInfos.rvdata2#169", "file": "MapInfos.rvdata2", "path": "${265}.@name", "jp": "ポルノフ鉱山 B2F", "cn": "波尔诺夫矿山 B2F"}
+{"id": "MapInfos.rvdata2#170", "file": "MapInfos.rvdata2", "path": "${249}.@name", "jp": "悪夢の荒野 第2層", "cn": "恶梦的荒野 第2层"}
+{"id": "MapInfos.rvdata2#171", "file": "MapInfos.rvdata2", "path": "${250}.@name", "jp": "悪夢の荒野 第3層", "cn": "恶梦的荒野 第3层"}
+{"id": "MapInfos.rvdata2#172", "file": "MapInfos.rvdata2", "path": "${251}.@name", "jp": "イリアス神殿B1F", "cn": "伊莉娅丝神殿B1F"}
+{"id": "MapInfos.rvdata2#173", "file": "MapInfos.rvdata2", "path": "${252}.@name", "jp": "イリアス神殿2F", "cn": "伊莉娅丝神殿2F"}
+{"id": "MapInfos.rvdata2#174", "file": "MapInfos.rvdata2", "path": "${266}.@name", "jp": "溶岩鉱窟 1F", "cn": "熔岩矿窟 1F"}
+{"id": "MapInfos.rvdata2#175", "file": "MapInfos.rvdata2", "path": "${267}.@name", "jp": "溶岩鉱窟 B1F", "cn": "熔岩矿窟 B1F"}
+{"id": "MapInfos.rvdata2#176", "file": "MapInfos.rvdata2", "path": "${164}.@name", "jp": "地下図書館 第2層", "cn": "地下图书馆 第2层"}
+{"id": "MapInfos.rvdata2#177", "file": "MapInfos.rvdata2", "path": "${225}.@name", "jp": "地下図書館 第3層", "cn": "地下图书馆 第3层"}
+{"id": "MapInfos.rvdata2#178", "file": "MapInfos.rvdata2", "path": "${126}.@name", "jp": "ポケット魔王城 正門", "cn": "口袋魔王城 正门"}
+{"id": "MapInfos.rvdata2#179", "file": "MapInfos.rvdata2", "path": "${227}.@name", "jp": "ポケット魔王城 森", "cn": "口袋魔王城 森林"}
+{"id": "MapInfos.rvdata2#180", "file": "MapInfos.rvdata2", "path": "${228}.@name", "jp": "ポケット魔王城", "cn": "口袋魔王城"}
+{"id": "MapInfos.rvdata2#181", "file": "MapInfos.rvdata2", "path": "${229}.@name", "jp": "ポケット魔王城 1F北", "cn": "口袋魔王城 1F北"}
+{"id": "MapInfos.rvdata2#182", "file": "MapInfos.rvdata2", "path": "${230}.@name", "jp": "ポケット魔王城 中庭", "cn": "口袋魔王城 中庭"}
+{"id": "MapInfos.rvdata2#183", "file": "MapInfos.rvdata2", "path": "${268}.@name", "jp": "ポケット魔王城 雪の間", "cn": "口袋魔王城 雪之厅"}
+{"id": "MapInfos.rvdata2#184", "file": "MapInfos.rvdata2", "path": "${269}.@name", "jp": "ポケット魔王城 砂浜の間", "cn": "口袋魔王城 沙滩厅"}
+{"id": "MapInfos.rvdata2#185", "file": "MapInfos.rvdata2", "path": "${270}.@name", "jp": "ポケット魔王城 兵舎", "cn": "口袋魔王城 兵营"}
+{"id": "MapInfos.rvdata2#186", "file": "MapInfos.rvdata2", "path": "${271}.@name", "jp": "ポケット魔王城 大聖堂", "cn": "口袋魔王城 大教堂"}
+{"id": "MapInfos.rvdata2#187", "file": "MapInfos.rvdata2", "path": "${272}.@name", "jp": "ポケット魔王城 B1F", "cn": "口袋魔王城 B1F"}
+{"id": "MapInfos.rvdata2#188", "file": "MapInfos.rvdata2", "path": "${273}.@name", "jp": "ポケット魔王城 2F東", "cn": "口袋魔王城 2F东"}
+{"id": "MapInfos.rvdata2#189", "file": "MapInfos.rvdata2", "path": "${274}.@name", "jp": "ポケット魔王城 会議場", "cn": "口袋魔王城 会议场"}
+{"id": "MapInfos.rvdata2#190", "file": "MapInfos.rvdata2", "path": "${275}.@name", "jp": "ポケット魔王城 居間", "cn": "口袋魔王城 居室"}
+{"id": "MapInfos.rvdata2#191", "file": "MapInfos.rvdata2", "path": "${276}.@name", "jp": "ポケット魔王城 2F西", "cn": "口袋魔王城 2F西"}
+{"id": "MapInfos.rvdata2#192", "file": "MapInfos.rvdata2", "path": "${277}.@name", "jp": "ポケット魔王城 3F", "cn": "口袋魔王城 3F"}
+{"id": "MapInfos.rvdata2#193", "file": "MapInfos.rvdata2", "path": "${278}.@name", "jp": "ポケット魔王城 ロイヤルルーム", "cn": "口袋魔王城 皇家房间"}
+{"id": "MapInfos.rvdata2#194", "file": "MapInfos.rvdata2", "path": "${194}.@name", "jp": "異界4（8世時代）", "cn": "异界4（8世纪时代）"}
+{"id": "MapInfos.rvdata2#195", "file": "MapInfos.rvdata2", "path": "${195}.@name", "jp": "異界2（数十年前）", "cn": "异界2（数十年前）"}
+{"id": "MapInfos.rvdata2#196", "file": "MapInfos.rvdata2", "path": "${196}.@name", "jp": "異界1（滅びの世界）", "cn": "异界1（毁灭的世界）"}
+{"id": "MapInfos.rvdata2#197", "file": "MapInfos.rvdata2", "path": "${197}.@name", "jp": "異界3（消え行く世界）", "cn": "异界3（消逝的世界）"}
+{"id": "MapInfos.rvdata2#198", "file": "MapInfos.rvdata2", "path": "${279}.@name", "jp": "海軍本部", "cn": "海军本部"}
+{"id": "MapInfos.rvdata2#199", "file": "MapInfos.rvdata2", "path": "${280}.@name", "jp": "海軍本部屋内", "cn": "海军本部室内"}
+{"id": "MapInfos.rvdata2#200", "file": "MapInfos.rvdata2", "path": "${281}.@name", "jp": "魔導学園 1F", "cn": "魔导学园 1F"}
+{"id": "MapInfos.rvdata2#201", "file": "MapInfos.rvdata2", "path": "${282}.@name", "jp": "魔導学園 2F", "cn": "魔导学园 2F"}
+{"id": "MapInfos.rvdata2#202", "file": "MapInfos.rvdata2", "path": "${283}.@name", "jp": "ミノタウロスの迷宮 1F", "cn": "米诺陶洛斯的迷宫 1F"}
+{"id": "MapInfos.rvdata2#203", "file": "MapInfos.rvdata2", "path": "${284}.@name", "jp": "ミノタウロスの迷宮 2F", "cn": "米诺陶洛斯的迷宫 2F"}
+{"id": "MapInfos.rvdata2#204", "file": "MapInfos.rvdata2", "path": "${285}.@name", "jp": "ミノタウロスの迷宮 3F", "cn": "米诺陶洛斯的迷宫 3F"}
+{"id": "MapInfos.rvdata2#205", "file": "MapInfos.rvdata2", "path": "${286}.@name", "jp": "ミダス廃鉱 1F", "cn": "米达斯废矿 1F"}
+{"id": "MapInfos.rvdata2#206", "file": "MapInfos.rvdata2", "path": "${287}.@name", "jp": "ミダス廃鉱 B1F", "cn": "米达斯废矿 B1F"}
+{"id": "MapInfos.rvdata2#207", "file": "MapInfos.rvdata2", "path": "${288}.@name", "jp": "ミダス廃鉱 B1F", "cn": "米达斯废矿 B1F"}
+{"id": "MapInfos.rvdata2#208", "file": "MapInfos.rvdata2", "path": "${289}.@name", "jp": "イリナ山地北の洞窟 1F", "cn": "伊莉娜山地北洞窟 1F"}
+{"id": "MapInfos.rvdata2#209", "file": "MapInfos.rvdata2", "path": "${290}.@name", "jp": "イリナ山地北の洞窟 B1F", "cn": "伊莉娜山地北洞窟 B1F"}
+{"id": "MapInfos.rvdata2#210", "file": "MapInfos.rvdata2", "path": "${291}.@name", "jp": "ゴルド砦 1F", "cn": "戈尔德堡垒 1F"}
+{"id": "MapInfos.rvdata2#211", "file": "MapInfos.rvdata2", "path": "${292}.@name", "jp": "ゴルド砦 2F", "cn": "戈尔德堡垒 2F"}
+{"id": "MapInfos.rvdata2#212", "file": "MapInfos.rvdata2", "path": "${293}.@name", "jp": "吸血鬼の魔城 1F", "cn": "吸血鬼魔城 1F"}
+{"id": "MapInfos.rvdata2#213", "file": "MapInfos.rvdata2", "path": "${295}.@name", "jp": "吸血鬼の魔城 B1F", "cn": "吸血鬼魔城 B1F"}
+{"id": "MapInfos.rvdata2#214", "file": "MapInfos.rvdata2", "path": "${296}.@name", "jp": "創世の館 1F", "cn": "创世之馆 1F"}
+{"id": "MapInfos.rvdata2#215", "file": "MapInfos.rvdata2", "path": "${297}.@name", "jp": "創世の館 2F", "cn": "创世之馆 2F"}
+{"id": "MapInfos.rvdata2#216", "file": "MapInfos.rvdata2", "path": "${298}.@name", "jp": "創世の館 B1F", "cn": "创世之馆 B1F"}
+{"id": "MapInfos.rvdata2#217", "file": "MapInfos.rvdata2", "path": "${304}.@name", "jp": "世界樹 1F", "cn": "世界树 1F"}
+{"id": "MapInfos.rvdata2#218", "file": "MapInfos.rvdata2", "path": "${305}.@name", "jp": "世界樹 2F", "cn": "世界树 2F"}
+{"id": "MapInfos.rvdata2#219", "file": "MapInfos.rvdata2", "path": "${306}.@name", "jp": "世界樹 3F", "cn": "世界树 3F"}
+{"id": "MapInfos.rvdata2#220", "file": "MapInfos.rvdata2", "path": "${307}.@name", "jp": "恵みのオアシス", "cn": "恩惠之绿洲"}
+{"id": "MapInfos.rvdata2#221", "file": "MapInfos.rvdata2", "path": "${308}.@name", "jp": "ライラの大滝", "cn": "莱拉大瀑布"}
+{"id": "MapInfos.rvdata2#222", "file": "MapInfos.rvdata2", "path": "${309}.@name", "jp": "ゴルド東の大毒沼", "cn": "戈尔德东大毒沼"}
+{"id": "MapInfos.rvdata2#223", "file": "MapInfos.rvdata2", "path": "${310}.@name", "jp": "ロストルム村", "cn": "洛斯托鲁姆村"}
+{"id": "MapInfos.rvdata2#224", "file": "MapInfos.rvdata2", "path": "${311}.@name", "jp": "ロストルム村屋内", "cn": "洛斯托鲁姆村室内"}
+{"id": "MapInfos.rvdata2#225", "file": "MapInfos.rvdata2", "path": "${160}.@name", "jp": "ヘルゴンドの洞窟 1F", "cn": "赫尔贡多的洞窟 1F"}
+{"id": "MapInfos.rvdata2#226", "file": "MapInfos.rvdata2", "path": "${161}.@name", "jp": "ヘルゴンドの洞窟 1F", "cn": "赫尔贡多的洞窟 1F"}
+{"id": "MapInfos.rvdata2#227", "file": "MapInfos.rvdata2", "path": "${163}.@name", "jp": "ヘルゴンドの洞窟 B1F", "cn": "赫尔贡多的洞窟 B1F"}
+{"id": "MapInfos.rvdata2#228", "file": "MapInfos.rvdata2", "path": "${165}.@name", "jp": "ヘルゴンドの洞窟 2F", "cn": "赫尔贡多的洞窟 2F"}
+{"id": "MapInfos.rvdata2#229", "file": "MapInfos.rvdata2", "path": "${166}.@name", "jp": "ヘルゴンドの洞窟 1F", "cn": "赫尔贡多的洞窟 1F"}
+{"id": "MapInfos.rvdata2#230", "file": "MapInfos.rvdata2", "path": "${173}.@name", "jp": "管理者の塔 B1F", "cn": "管理者之塔 B1F"}
+{"id": "MapInfos.rvdata2#231", "file": "MapInfos.rvdata2", "path": "${167}.@name", "jp": "管理者の塔 1F", "cn": "管理者之塔 1F"}
+{"id": "MapInfos.rvdata2#232", "file": "MapInfos.rvdata2", "path": "${168}.@name", "jp": "管理者の塔 B1F", "cn": "管理者之塔 B1F"}
+{"id": "MapInfos.rvdata2#233", "file": "MapInfos.rvdata2", "path": "${169}.@name", "jp": "管理者の塔 1F", "cn": "管理者之塔 1F"}
+{"id": "MapInfos.rvdata2#234", "file": "MapInfos.rvdata2", "path": "${170}.@name", "jp": "管理者の塔 2F", "cn": "管理者之塔 2F"}
+{"id": "MapInfos.rvdata2#235", "file": "MapInfos.rvdata2", "path": "${171}.@name", "jp": "管理者の塔 2F", "cn": "管理者之塔 2F"}
+{"id": "MapInfos.rvdata2#236", "file": "MapInfos.rvdata2", "path": "${172}.@name", "jp": "管理者の塔 3F", "cn": "管理者之塔 3F"}
+{"id": "MapInfos.rvdata2#237", "file": "MapInfos.rvdata2", "path": "${174}.@name", "jp": "管理者の塔 4F", "cn": "管理者之塔 4F"}
+{"id": "MapInfos.rvdata2#238", "file": "MapInfos.rvdata2", "path": "${175}.@name", "jp": "進軍の丘 第3層", "cn": "进军之丘 第3层"}
+{"id": "MapInfos.rvdata2#239", "file": "MapInfos.rvdata2", "path": "${178}.@name", "jp": "滅びの地 廃墟1F", "cn": "毁灭之地 废墟1F"}
+{"id": "MapInfos.rvdata2#240", "file": "MapInfos.rvdata2", "path": "${179}.@name", "jp": "滅びの地 廃墟B1F", "cn": "毁灭之地 废墟B1F"}
+{"id": "MapInfos.rvdata2#241", "file": "MapInfos.rvdata2", "path": "${180}.@name", "jp": "滅びの地 廃墟2F", "cn": "毁灭之地 废墟2F"}
+{"id": "MapInfos.rvdata2#242", "file": "MapInfos.rvdata2", "path": "${181}.@name", "jp": "雪のほこら B1F", "cn": "雪之祠堂 B1F"}
+{"id": "MapInfos.rvdata2#243", "file": "MapInfos.rvdata2", "path": "${182}.@name", "jp": "ヘルゴンドのほこら", "cn": "赫尔贡多的圣殿"}
+{"id": "MapInfos.rvdata2#244", "file": "MapInfos.rvdata2", "path": "${184}.@name", "jp": "屋内", "cn": "室内"}
+{"id": "MapInfos.rvdata2#245", "file": "MapInfos.rvdata2", "path": "${185}.@name", "jp": "名も無きスラム屋内", "cn": "无名贫民窟室内"}
+{"id": "MapInfos.rvdata2#246", "file": "MapInfos.rvdata2", "path": "${328}.@name", "jp": "ゴルド火山洞窟", "cn": "戈尔德火山洞窟"}
+{"id": "MapInfos.rvdata2#247", "file": "MapInfos.rvdata2", "path": "${329}.@name", "jp": "ウンディーネの泉", "cn": "温蒂妮之泉"}
+{"id": "MapInfos.rvdata2#248", "file": "MapInfos.rvdata2", "path": "${330}.@name", "jp": "ウンディーネの泉 B1F", "cn": "温蒂妮之泉 B1F"}
+{"id": "MapInfos.rvdata2#249", "file": "MapInfos.rvdata2", "path": "${337}.@name", "jp": "グランドール", "cn": "格兰多尔"}
+{"id": "MapInfos.rvdata2#250", "file": "MapInfos.rvdata2", "path": "${338}.@name", "jp": "グランドール屋内", "cn": "格兰多尔室内"}
+{"id": "MapInfos.rvdata2#251", "file": "MapInfos.rvdata2", "path": "${183}.@name", "jp": "レミナ", "cn": "雷米娜"}
+{"id": "MapInfos.rvdata2#252", "file": "MapInfos.rvdata2", "path": "${186}.@name", "jp": "レミナ住宅街", "cn": "雷米娜住宅区"}
+{"id": "MapInfos.rvdata2#253", "file": "MapInfos.rvdata2", "path": "${187}.@name", "jp": "レミナ商業区", "cn": "雷米娜商业区"}
+{"id": "MapInfos.rvdata2#254", "file": "MapInfos.rvdata2", "path": "${188}.@name", "jp": "レミナ城前", "cn": "雷米娜城前"}
+{"id": "MapInfos.rvdata2#255", "file": "MapInfos.rvdata2", "path": "${222}.@name", "jp": "レミナ屋内", "cn": "雷米娜室内"}
+{"id": "MapInfos.rvdata2#256", "file": "MapInfos.rvdata2", "path": "${223}.@name", "jp": "ハーピーの集落", "cn": "哈比的聚落"}
+{"id": "MapInfos.rvdata2#257", "file": "MapInfos.rvdata2", "path": "${339}.@name", "jp": "ハーピーの集落裏", "cn": "哈比的聚落后方"}
+{"id": "MapInfos.rvdata2#258", "file": "MapInfos.rvdata2", "path": "${340}.@name", "jp": "ハーピーの集落屋内", "cn": "哈比的聚落室内"}
+{"id": "MapInfos.rvdata2#259", "file": "MapInfos.rvdata2", "path": "${341}.@name", "jp": "ハピネス村", "cn": "幸福村"}
+{"id": "MapInfos.rvdata2#260", "file": "MapInfos.rvdata2", "path": "${342}.@name", "jp": "ハピネス村屋内", "cn": "幸福村室内"}
+{"id": "MapInfos.rvdata2#261", "file": "MapInfos.rvdata2", "path": "${343}.@name", "jp": "北のお化け屋敷 1階", "cn": "北方的鬼屋 1楼"}
+{"id": "MapInfos.rvdata2#262", "file": "MapInfos.rvdata2", "path": "${344}.@name", "jp": "北のお化け屋敷 応接間", "cn": "北方的鬼屋 接待室"}
+{"id": "MapInfos.rvdata2#263", "file": "MapInfos.rvdata2", "path": "${345}.@name", "jp": "北のお化け屋敷 台所", "cn": "北方的鬼屋 厨房"}
+{"id": "MapInfos.rvdata2#264", "file": "MapInfos.rvdata2", "path": "${346}.@name", "jp": "北のお化け屋敷 2階廊下", "cn": "北方的鬼屋 2楼走廊"}
+{"id": "MapInfos.rvdata2#265", "file": "MapInfos.rvdata2", "path": "${347}.@name", "jp": "北のお化け屋敷 客間1", "cn": "北方的鬼屋 客厅1"}
+{"id": "MapInfos.rvdata2#266", "file": "MapInfos.rvdata2", "path": "${348}.@name", "jp": "北のお化け屋敷 客間2", "cn": "北方的鬼屋 客厅2"}
+{"id": "MapInfos.rvdata2#267", "file": "MapInfos.rvdata2", "path": "${349}.@name", "jp": "北のお化け屋敷 倉庫", "cn": "北方的鬼屋 仓库"}
+{"id": "MapInfos.rvdata2#268", "file": "MapInfos.rvdata2", "path": "${350}.@name", "jp": "北のお化け屋敷 食堂", "cn": "北方的鬼屋 食堂"}
+{"id": "MapInfos.rvdata2#269", "file": "MapInfos.rvdata2", "path": "${351}.@name", "jp": "北のお化け屋敷 地下室", "cn": "北方的鬼屋 地下室"}
+{"id": "MapInfos.rvdata2#270", "file": "MapInfos.rvdata2", "path": "${352}.@name", "jp": "北のお化け屋敷 3F廊下", "cn": "北方的鬼屋 3F走廊"}
+{"id": "MapInfos.rvdata2#271", "file": "MapInfos.rvdata2", "path": "${353}.@name", "jp": "北のお化け屋敷 クロムの部屋", "cn": "北方的鬼屋 库洛姆的房间"}
+{"id": "MapInfos.rvdata2#272", "file": "MapInfos.rvdata2", "path": "${354}.@name", "jp": "北のお化け屋敷 隠し部屋", "cn": "北方的鬼屋 隐藏房间"}
+{"id": "MapInfos.rvdata2#273", "file": "MapInfos.rvdata2", "path": "${355}.@name", "jp": "サン・イリア城", "cn": "圣・伊莉娅城"}
+{"id": "MapInfos.rvdata2#274", "file": "MapInfos.rvdata2", "path": "${356}.@name", "jp": "地下図書館 第1層", "cn": "地下图书馆 第1层"}
+{"id": "MapInfos.rvdata2#275", "file": "MapInfos.rvdata2", "path": "${357}.@name", "jp": "サン・イリア城 兵舎", "cn": "圣・伊莉娅城 兵营"}
+{"id": "MapInfos.rvdata2#276", "file": "MapInfos.rvdata2", "path": "${359}.@name", "jp": "領主の館 1F西", "cn": "领主馆 1F西"}
+{"id": "MapInfos.rvdata2#277", "file": "MapInfos.rvdata2", "path": "${360}.@name", "jp": "領主の館 1F東", "cn": "领主馆 1F东"}
+{"id": "MapInfos.rvdata2#278", "file": "MapInfos.rvdata2", "path": "${361}.@name", "jp": "領主の館 B1F", "cn": "领主馆 B1F"}
+{"id": "MapInfos.rvdata2#279", "file": "MapInfos.rvdata2", "path": "${362}.@name", "jp": "領主の館 リリィの部屋", "cn": "领主馆 莉莉的房间"}
+{"id": "MapInfos.rvdata2#280", "file": "MapInfos.rvdata2", "path": "${363}.@name", "jp": "領主の館 2F", "cn": "领主馆 2F"}
+{"id": "MapInfos.rvdata2#281", "file": "MapInfos.rvdata2", "path": "${364}.@name", "jp": "オロチの洞", "cn": "大蛇之洞"}
+{"id": "MapInfos.rvdata2#283", "file": "MapInfos.rvdata2", "path": "${366}.@name", "jp": "滝裏", "cn": "瀑布内部"}
+{"id": "MapInfos.rvdata2#284", "file": "MapInfos.rvdata2", "path": "${367}.@name", "jp": "奥の洞", "cn": "深处洞穴"}
+{"id": "MapInfos.rvdata2#285", "file": "MapInfos.rvdata2", "path": "${368}.@name", "jp": "隠し穴", "cn": "隐藏洞穴"}
+{"id": "MapInfos.rvdata2#286", "file": "MapInfos.rvdata2", "path": "${369}.@name", "jp": "幽霊船 甲板", "cn": "幽灵船 甲板"}
+{"id": "MapInfos.rvdata2#287", "file": "MapInfos.rvdata2", "path": "${370}.@name", "jp": "幽霊船 B1F", "cn": "幽灵船 B1F"}
+{"id": "MapInfos.rvdata2#288", "file": "MapInfos.rvdata2", "path": "${371}.@name", "jp": "幽霊船 B2F", "cn": "幽灵船 B2F"}
+{"id": "MapInfos.rvdata2#290", "file": "MapInfos.rvdata2", "path": "${373}.@name", "jp": "幽霊船 B3F", "cn": "幽灵船 B3F"}
+{"id": "MapInfos.rvdata2#291", "file": "MapInfos.rvdata2", "path": "${191}.@name", "jp": "イリアス大陸南の大穴", "cn": "伊莉娅丝大陆南之大洞"}
+{"id": "MapInfos.rvdata2#292", "file": "MapInfos.rvdata2", "path": "${215}.@name", "jp": "タルタロスI299387 第1層", "cn": "塔尔塔洛斯I299387 第1层"}
+{"id": "MapInfos.rvdata2#293", "file": "MapInfos.rvdata2", "path": "${218}.@name", "jp": "タルタロスI299387 第2層", "cn": "塔尔塔洛斯I299387 第2层"}
+{"id": "MapInfos.rvdata2#294", "file": "MapInfos.rvdata2", "path": "${255}.@name", "jp": "混沌の回廊", "cn": "混沌回廊"}
+{"id": "MapInfos.rvdata2#295", "file": "MapInfos.rvdata2", "path": "${256}.@name", "jp": "イリアス大陸南の大穴", "cn": "伊莉娅丝大陆南之大洞"}
+{"id": "MapInfos.rvdata2#296", "file": "MapInfos.rvdata2", "path": "${374}.@name", "jp": "イリアス大陸南の大穴", "cn": "伊莉娅丝大陆南之大洞"}
+{"id": "MapInfos.rvdata2#297", "file": "MapInfos.rvdata2", "path": "${377}.@name", "jp": "サバサ城1F", "cn": "撒巴萨城1F"}
+{"id": "MapInfos.rvdata2#298", "file": "MapInfos.rvdata2", "path": "${378}.@name", "jp": "サバサ城2F", "cn": "撒巴萨城2F"}
+{"id": "MapInfos.rvdata2#299", "file": "MapInfos.rvdata2", "path": "${379}.@name", "jp": "サファル砂漠遺跡 第1層", "cn": "萨法尔沙漠遗迹 第1层"}
+{"id": "MapInfos.rvdata2#300", "file": "MapInfos.rvdata2", "path": "${380}.@name", "jp": "サファル砂漠遺跡 第2層", "cn": "萨法尔沙漠遗迹 第2层"}
+{"id": "MapInfos.rvdata2#301", "file": "MapInfos.rvdata2", "path": "${381}.@name", "jp": "屋内", "cn": "室内"}
+{"id": "MapInfos.rvdata2#302", "file": "MapInfos.rvdata2", "path": "${382}.@name", "jp": "グランドノア城1F", "cn": "格兰德诺亚城1F"}
+{"id": "MapInfos.rvdata2#303", "file": "MapInfos.rvdata2", "path": "${383}.@name", "jp": "グランドノア城2F", "cn": "格兰德诺亚城2F"}
+{"id": "MapInfos.rvdata2#304", "file": "MapInfos.rvdata2", "path": "${390}.@name", "jp": "神鳥のほこら", "cn": "神鸟之祠"}
+{"id": "MapInfos.rvdata2#305", "file": "MapInfos.rvdata2", "path": "${394}.@name", "jp": "雪越えの洞窟", "cn": "雪越洞窟"}
+{"id": "MapInfos.rvdata2#306", "file": "MapInfos.rvdata2", "path": "${395}.@name", "jp": "雪越えの洞窟", "cn": "雪越洞窟"}
+{"id": "MapInfos.rvdata2#307", "file": "MapInfos.rvdata2", "path": "${396}.@name", "jp": "雪越えの洞窟 山頂", "cn": "雪越洞窟 山顶"}
+{"id": "MapInfos.rvdata2#308", "file": "MapInfos.rvdata2", "path": "${398}.@name", "jp": "雪越えの洞窟 第1層", "cn": "雪越洞窟 第1层"}
+{"id": "MapInfos.rvdata2#309", "file": "MapInfos.rvdata2", "path": "${399}.@name", "jp": "雪越えの洞窟 第2層", "cn": "雪越洞窟 第2层"}
+{"id": "MapInfos.rvdata2#310", "file": "MapInfos.rvdata2", "path": "${400}.@name", "jp": "雪越えの洞窟 第3層", "cn": "雪越洞窟 第3层"}
+{"id": "MapInfos.rvdata2#311", "file": "MapInfos.rvdata2", "path": "${401}.@name", "jp": "雪越えの洞窟 第4層", "cn": "雪越洞窟 第4层"}
+{"id": "MapInfos.rvdata2#312", "file": "MapInfos.rvdata2", "path": "${402}.@name", "jp": "雪越えの洞窟 第5層", "cn": "雪越洞窟 第5层"}
+{"id": "MapInfos.rvdata2#313", "file": "MapInfos.rvdata2", "path": "${403}.@name", "jp": "雪越えの洞窟 第6層", "cn": "雪越洞窟 第6层"}
+{"id": "MapInfos.rvdata2#314", "file": "MapInfos.rvdata2", "path": "${393}.@name", "jp": "サファル砂漠遺跡 第3層", "cn": "萨法尔沙漠遗迹 第3层"}
+{"id": "MapInfos.rvdata2#315", "file": "MapInfos.rvdata2", "path": "${397}.@name", "jp": "屋内2", "cn": "室内2"}
+{"id": "MapInfos.rvdata2#316", "file": "MapInfos.rvdata2", "path": "${414}.@name", "jp": "サファル砂漠遺跡 第4層", "cn": "萨法尔沙漠遗迹 第4层"}
+{"id": "MapInfos.rvdata2#317", "file": "MapInfos.rvdata2", "path": "${415}.@name", "jp": "妖精の島 南", "cn": "妖精之岛 南"}
+{"id": "MapInfos.rvdata2#318", "file": "MapInfos.rvdata2", "path": "${416}.@name", "jp": "妖精の島 北", "cn": "妖精之岛 北"}
+{"id": "MapInfos.rvdata2#319", "file": "MapInfos.rvdata2", "path": "${417}.@name", "jp": "妖精の島 中央", "cn": "妖精之岛 中央"}
+{"id": "MapInfos.rvdata2#320", "file": "MapInfos.rvdata2", "path": "${253}.@name", "jp": "イリアス大陸東の大穴", "cn": "伊莉娅丝大陆东的大洞"}
+{"id": "MapInfos.rvdata2#321", "file": "MapInfos.rvdata2", "path": "${254}.@name", "jp": "イリアス大陸東の大穴", "cn": "伊莉娅丝大陆东的大洞"}
+{"id": "MapInfos.rvdata2#322", "file": "MapInfos.rvdata2", "path": "${418}.@name", "jp": "タルタロスI372367 第1層", "cn": "塔尔塔洛斯I372367 第1层"}
+{"id": "MapInfos.rvdata2#323", "file": "MapInfos.rvdata2", "path": "${419}.@name", "jp": "タルタロスI372367 第2層", "cn": "塔尔塔洛斯I372367 第2层"}
+{"id": "MapInfos.rvdata2#324", "file": "MapInfos.rvdata2", "path": "${420}.@name", "jp": "混沌の回廊", "cn": "混沌回廊"}
+{"id": "MapInfos.rvdata2#325", "file": "MapInfos.rvdata2", "path": "${421}.@name", "jp": "イリアス大陸東の大穴", "cn": "伊莉娅丝大陆东的大洞"}
+{"id": "MapInfos.rvdata2#326", "file": "MapInfos.rvdata2", "path": "${199}.@name", "jp": "サバサ大陸北の大穴", "cn": "撒巴萨大陆北的大洞"}
+{"id": "MapInfos.rvdata2#327", "file": "MapInfos.rvdata2", "path": "${200}.@name", "jp": "タルタロスCW148240 第1層", "cn": "塔尔塔洛斯CW148240 第1层"}
+{"id": "MapInfos.rvdata2#328", "file": "MapInfos.rvdata2", "path": "${201}.@name", "jp": "タルタロスCW148240 第2層", "cn": "塔尔塔洛斯CW148240 第2层"}
+{"id": "MapInfos.rvdata2#329", "file": "MapInfos.rvdata2", "path": "${202}.@name", "jp": "タルタロスCW148240 第2層", "cn": "塔尔塔洛斯CW148240 第2层"}
+{"id": "MapInfos.rvdata2#330", "file": "MapInfos.rvdata2", "path": "${203}.@name", "jp": "混沌の回廊", "cn": "混沌回廊"}
+{"id": "MapInfos.rvdata2#331", "file": "MapInfos.rvdata2", "path": "${422}.@name", "jp": "サバサ大陸北の大穴", "cn": "撒巴萨大陆北的大洞"}
+{"id": "MapInfos.rvdata2#332", "file": "MapInfos.rvdata2", "path": "${423}.@name", "jp": "ゴルド大陸西の大穴", "cn": "戈尔德大陆西的大洞"}
+{"id": "MapInfos.rvdata2#333", "file": "MapInfos.rvdata2", "path": "${424}.@name", "jp": "タルタロスCW117136 第1層", "cn": "塔尔塔洛斯CW117136 第1层"}
+{"id": "MapInfos.rvdata2#334", "file": "MapInfos.rvdata2", "path": "${425}.@name", "jp": "混沌の回廊", "cn": "混沌回廊"}
+{"id": "MapInfos.rvdata2#335", "file": "MapInfos.rvdata2", "path": "${426}.@name", "jp": "ゴルド大陸西の大穴", "cn": "戈尔德大陆西的大洞"}
+{"id": "MapInfos.rvdata2#336", "file": "MapInfos.rvdata2", "path": "${427}.@name", "jp": "サバサ大陸北の大穴", "cn": "撒巴萨大陆北的大洞"}
+{"id": "MapInfos.rvdata2#337", "file": "MapInfos.rvdata2", "path": "${428}.@name", "jp": "ゴルド大陸西の大穴", "cn": "戈尔德大陆西的大洞"}
+{"id": "MapInfos.rvdata2#338", "file": "MapInfos.rvdata2", "path": "${459}.@name", "jp": "ミトラ封印城", "cn": "米特拉封印城"}
+{"id": "MapInfos.rvdata2#339", "file": "MapInfos.rvdata2", "path": "${460}.@name", "jp": "封印の間", "cn": "封印之间"}
+{"id": "MapInfos.rvdata2#340", "file": "MapInfos.rvdata2", "path": "${461}.@name", "jp": "イリアスヴィル", "cn": "伊莉娅丝村"}
+{"id": "MapInfos.rvdata2#341", "file": "MapInfos.rvdata2", "path": "${462}.@name", "jp": "タルタロスI299387 第3層", "cn": "塔尔塔洛斯I299387 第3层"}
+{"id": "MapInfos.rvdata2#342", "file": "MapInfos.rvdata2", "path": "${463}.@name", "jp": "タルタロスI299387 屋内", "cn": "塔尔塔洛斯I299387 室内"}
+{"id": "MapInfos.rvdata2#343", "file": "MapInfos.rvdata2", "path": "${464}.@name", "jp": "タルタロスI372367 第3層", "cn": "塔尔塔洛斯I372367 第3层"}
+{"id": "MapInfos.rvdata2#344", "file": "MapInfos.rvdata2", "path": "${465}.@name", "jp": "タルタロスI372367 屋内", "cn": "塔尔塔洛斯I372367 室内"}
+{"id": "MapInfos.rvdata2#345", "file": "MapInfos.rvdata2", "path": "${466}.@name", "jp": "タルタロスCW117136 第2層", "cn": "塔尔塔洛斯CW117136 第2层"}
+{"id": "MapInfos.rvdata2#346", "file": "MapInfos.rvdata2", "path": "${467}.@name", "jp": "タルタロスCW117136 屋内", "cn": "塔尔塔洛斯CW117136 室内"}
+{"id": "MapInfos.rvdata2#347", "file": "MapInfos.rvdata2", "path": "${476}.@name", "jp": "サバサ", "cn": "撒巴萨"}
+{"id": "MapInfos.rvdata2#348", "file": "MapInfos.rvdata2", "path": "${477}.@name", "jp": "サバサ屋内", "cn": "撒巴萨室内"}
+{"id": "MapInfos.rvdata2#349", "file": "MapInfos.rvdata2", "path": "${483}.@name", "jp": "闘技場", "cn": "斗技场"}
+{"id": "MapInfos.rvdata2#350", "file": "MapInfos.rvdata2", "path": "${484}.@name", "jp": "コロシアム1F", "cn": "角斗场1F"}
+{"id": "MapInfos.rvdata2#351", "file": "MapInfos.rvdata2", "path": "${376}.@name", "jp": "おさかな号 1F", "cn": "御鱼号 1F"}
+{"id": "MapInfos.rvdata2#352", "file": "MapInfos.rvdata2", "path": "${478}.@name", "jp": "おさかな号 B1F", "cn": "御鱼号 B1F"}
+{"id": "MapInfos.rvdata2#353", "file": "MapInfos.rvdata2", "path": "${479}.@name", "jp": "おさかな号 B2F", "cn": "御鱼号 B2F"}
+{"id": "MapInfos.rvdata2#354", "file": "MapInfos.rvdata2", "path": "${485}.@name", "jp": "神社坂", "cn": "神社坡"}
+{"id": "MapInfos.rvdata2#357", "file": "MapInfos.rvdata2", "path": "${506}.@name", "jp": "倉庫", "cn": "仓库"}
+{"id": "MapInfos.rvdata2#358", "file": "MapInfos.rvdata2", "path": "${507}.@name", "jp": "狐神社", "cn": "狐狸神社"}
+{"id": "MapInfos.rvdata2#364", "file": "MapInfos.rvdata2", "path": "${514}.@name", "jp": "サキュバスの村", "cn": "魅魔村"}
+{"id": "MapInfos.rvdata2#365", "file": "MapInfos.rvdata2", "path": "${515}.@name", "jp": "サキュバスの村屋内", "cn": "魅魔村室内"}
+{"id": "MapInfos.rvdata2#366", "file": "MapInfos.rvdata2", "path": "${645}.@name", "jp": "聖山アモス", "cn": "圣山阿莫斯"}
+{"id": "MapInfos.rvdata2#367", "file": "MapInfos.rvdata2", "path": "${472}.@name", "jp": "コロシアム", "cn": "角斗场"}
+{"id": "MapInfos.rvdata2#368", "file": "MapInfos.rvdata2", "path": "${544}.@name", "jp": "イベント", "cn": "事件"}
+{"id": "MapInfos.rvdata2#369", "file": "MapInfos.rvdata2", "path": "${545}.@name", "jp": "オープニング", "cn": "开场"}
+{"id": "MapInfos.rvdata2#370", "file": "MapInfos.rvdata2", "path": "${546}.@name", "jp": "タルタロス", "cn": "塔尔塔洛斯"}
+{"id": "MapInfos.rvdata2#371", "file": "MapInfos.rvdata2", "path": "${550}.@name", "jp": "ラダイト村洞窟", "cn": "卢德伊特村洞窟"}
+{"id": "MapInfos.rvdata2#372", "file": "MapInfos.rvdata2", "path": "${551}.@name", "jp": "レミナ城", "cn": "雷米娜城"}
+{"id": "MapInfos.rvdata2#373", "file": "MapInfos.rvdata2", "path": "${189}.@name", "jp": "テスト島", "cn": "测试岛"}
+{"id": "MapInfos.rvdata2#374", "file": "MapInfos.rvdata2", "path": "${154}.@name", "jp": "冥府（ゲームオーバー）", "cn": "冥府（游戏结束）"}
+{"id": "MapInfos.rvdata2#375", "file": "MapInfos.rvdata2", "path": "${406}.@name", "jp": "野営1", "cn": "野营1"}
+{"id": "MapInfos.rvdata2#376", "file": "MapInfos.rvdata2", "path": "${573}.@name", "jp": "イリアス裏山イベント", "cn": "伊莉娅丝后山事件"}
+{"id": "MapInfos.rvdata2#377", "file": "MapInfos.rvdata2", "path": "${574}.@name", "jp": "ソニア裏山イベント", "cn": "索尼娅后山事件"}
+{"id": "MapInfos.rvdata2#378", "file": "MapInfos.rvdata2", "path": "${575}.@name", "jp": "盗賊団お叱り", "cn": "盗贼团训斥"}
+{"id": "MapInfos.rvdata2#379", "file": "MapInfos.rvdata2", "path": "${576}.@name", "jp": "冥府（イリアス神殿）", "cn": "冥府（伊莉娅丝神殿）"}
+{"id": "MapInfos.rvdata2#380", "file": "MapInfos.rvdata2", "path": "${586}.@name", "jp": "作戦会議1", "cn": "作战会议1"}
+{"id": "MapInfos.rvdata2#381", "file": "MapInfos.rvdata2", "path": "${212}.@name", "jp": "ハーピーイベント", "cn": "哈比事件"}
+{"id": "MapInfos.rvdata2#382", "file": "MapInfos.rvdata2", "path": "${523}.@name", "jp": "野営2", "cn": "野营2"}
+{"id": "MapInfos.rvdata2#383", "file": "MapInfos.rvdata2", "path": "${587}.@name", "jp": "セントラ大陸への船", "cn": "前往圣特拉大陆的船"}
+{"id": "MapInfos.rvdata2#384", "file": "MapInfos.rvdata2", "path": "${588}.@name", "jp": "サン・イリア城 研究室", "cn": "圣・伊莉娅城 研究室"}
+{"id": "MapInfos.rvdata2#386", "file": "MapInfos.rvdata2", "path": "${602}.@name", "jp": "人形遣いの塔", "cn": "操偶师之塔"}
+{"id": "MapInfos.rvdata2#387", "file": "MapInfos.rvdata2", "path": "${604}.@name", "jp": "野営3", "cn": "野营3"}
+{"id": "MapInfos.rvdata2#388", "file": "MapInfos.rvdata2", "path": "${613}.@name", "jp": "ラダイト村1", "cn": "卢德伊特村1"}
+{"id": "MapInfos.rvdata2#389", "file": "MapInfos.rvdata2", "path": "${616}.@name", "jp": "ラダイト村2", "cn": "卢德伊特村2"}
+{"id": "MapInfos.rvdata2#390", "file": "MapInfos.rvdata2", "path": "${619}.@name", "jp": "管理者の塔 X1F", "cn": "管理者之塔 X1F"}
+{"id": "MapInfos.rvdata2#391", "file": "MapInfos.rvdata2", "path": "${621}.@name", "jp": "滅亡ラダイト村", "cn": "灭亡的卢德伊特村"}
+{"id": "MapInfos.rvdata2#392", "file": "MapInfos.rvdata2", "path": "${622}.@name", "jp": "滅亡ラダイト村屋内", "cn": "灭亡的卢德伊特村室内"}
+{"id": "MapInfos.rvdata2#393", "file": "MapInfos.rvdata2", "path": "${358}.@name", "jp": "ドン・ファーザー邸", "cn": "唐・法德尔邸"}
+{"id": "MapInfos.rvdata2#394", "file": "MapInfos.rvdata2", "path": "${624}.@name", "jp": "大劇場", "cn": "大剧场"}
+{"id": "MapInfos.rvdata2#395", "file": "MapInfos.rvdata2", "path": "${625}.@name", "jp": "カジノ", "cn": "赌场"}
+{"id": "MapInfos.rvdata2#396", "file": "MapInfos.rvdata2", "path": "${626}.@name", "jp": "エンリカ", "cn": "恩里卡"}
+{"id": "MapInfos.rvdata2#397", "file": "MapInfos.rvdata2", "path": "${628}.@name", "jp": "ポケット魔王城", "cn": "口袋魔王城"}
+{"id": "MapInfos.rvdata2#398", "file": "MapInfos.rvdata2", "path": "${629}.@name", "jp": "BF:バニィちゃん", "cn": "BF:芭妮酱"}
+{"id": "MapInfos.rvdata2#399", "file": "MapInfos.rvdata2", "path": "${630}.@name", "jp": "BF:ケイト", "cn": "BF:凯特"}
+{"id": "MapInfos.rvdata2#400", "file": "MapInfos.rvdata2", "path": "${634}.@name", "jp": "タルタロス脱出", "cn": "塔尔塔洛斯脱出"}
+{"id": "MapInfos.rvdata2#403", "file": "MapInfos.rvdata2", "path": "${639}.@name", "jp": "ステージ1～10", "cn": "舞台1～10"}
+{"id": "MapInfos.rvdata2#404", "file": "MapInfos.rvdata2", "path": "${638}.@name", "jp": "ステージ11～20", "cn": "舞台11～20"}
+{"id": "MapInfos.rvdata2#405", "file": "MapInfos.rvdata2", "path": "${640}.@name", "jp": "ステージ21～30", "cn": "舞台21～30"}
+{"id": "MapInfos.rvdata2#406", "file": "MapInfos.rvdata2", "path": "${641}.@name", "jp": "ステージ31～40", "cn": "舞台31～40"}
+{"id": "MapInfos.rvdata2#407", "file": "MapInfos.rvdata2", "path": "${642}.@name", "jp": "ステージ41～50", "cn": "舞台41～50"}
+{"id": "MapInfos.rvdata2#408", "file": "MapInfos.rvdata2", "path": "${637}.@name", "jp": "ステージ49", "cn": "舞台49"}
+{"id": "MapInfos.rvdata2#409", "file": "MapInfos.rvdata2", "path": "${644}.@name", "jp": "混沌の迷宮", "cn": "混沌迷宫"}
+{"id": "MapInfos.rvdata2#411", "file": "MapInfos.rvdata2", "path": "${647}.@name", "jp": "イリナ山地南の洞窟", "cn": "伊莉娜山地南洞窟"}
+{"id": "MapInfos.rvdata2#413", "file": "MapInfos.rvdata2", "path": "${659}.@name", "jp": "海", "cn": "海洋"}
+{"id": "MapInfos.rvdata2#414", "file": "MapInfos.rvdata2", "path": "${660}.@name", "jp": "カオス", "cn": "混沌"}
+{"id": "MapInfos.rvdata2#415", "file": "MapInfos.rvdata2", "path": "${662}.@name", "jp": "砂漠", "cn": "沙漠"}
+{"id": "MapInfos.rvdata2#416", "file": "MapInfos.rvdata2", "path": "${663}.@name", "jp": "魔導の塔", "cn": "魔导之塔"}
+{"id": "MapInfos.rvdata2#417", "file": "MapInfos.rvdata2", "path": "${664}.@name", "jp": "サルーン廃鉱", "cn": "萨伦废矿"}
+{"id": "MapInfos.rvdata2#418", "file": "MapInfos.rvdata2", "path": "${668}.@name", "jp": "森", "cn": "森林"}
+{"id": "MapInfos.rvdata2#419", "file": "MapInfos.rvdata2", "path": "${669}.@name", "jp": "丘", "cn": "山丘"}
+{"id": "MapInfos.rvdata2#420", "file": "MapInfos.rvdata2", "path": "${670}.@name", "jp": "迷いの森", "cn": "迷途森林"}
+{"id": "MapInfos.rvdata2#421", "file": "MapInfos.rvdata2", "path": "${671}.@name", "jp": "レムズ海岸", "cn": "雷姆兹海岸"}
+{"id": "MapInfos.rvdata2#422", "file": "MapInfos.rvdata2", "path": "${672}.@name", "jp": "ナタリア海岸", "cn": "娜塔莉亚海岸"}
+{"id": "MapInfos.rvdata2#423", "file": "MapInfos.rvdata2", "path": "${673}.@name", "jp": "聖山アモス", "cn": "圣山阿莫斯"}
+{"id": "MapInfos.rvdata2#424", "file": "MapInfos.rvdata2", "path": "${674}.@name", "jp": "精霊の森", "cn": "精灵之森"}
+{"id": "MapInfos.rvdata2#425", "file": "MapInfos.rvdata2", "path": "${675}.@name", "jp": "カルロスの丘", "cn": "卡尔洛斯之丘"}
+{"id": "MapInfos.rvdata2#426", "file": "MapInfos.rvdata2", "path": "${676}.@name", "jp": "恵みのオアシス", "cn": "恩惠之绿洲"}
+{"id": "MapInfos.rvdata2#427", "file": "MapInfos.rvdata2", "path": "${677}.@name", "jp": "サファル砂漠遺跡", "cn": "萨法尔沙漠遗迹"}
+{"id": "MapInfos.rvdata2#428", "file": "MapInfos.rvdata2", "path": "${678}.@name", "jp": "サルーンの丘", "cn": "萨伦之丘"}
+{"id": "MapInfos.rvdata2#429", "file": "MapInfos.rvdata2", "path": "${679}.@name", "jp": "町", "cn": "城镇"}
+{"id": "MapInfos.rvdata2#430", "file": "MapInfos.rvdata2", "path": "${681}.@name", "jp": "イリアスベルク", "cn": "伊莉娅丝堡"}
+{"id": "MapInfos.rvdata2#431", "file": "MapInfos.rvdata2", "path": "${682}.@name", "jp": "名も無きスラム", "cn": "无名贫民窟"}
+{"id": "MapInfos.rvdata2#432", "file": "MapInfos.rvdata2", "path": "${683}.@name", "jp": "ポルノフ", "cn": "波尔诺夫"}
+{"id": "MapInfos.rvdata2#433", "file": "MapInfos.rvdata2", "path": "${684}.@name", "jp": "ハピネス村", "cn": "幸福村"}
+{"id": "MapInfos.rvdata2#434", "file": "MapInfos.rvdata2", "path": "${686}.@name", "jp": "ミダス村", "cn": "米达斯村"}
+{"id": "MapInfos.rvdata2#435", "file": "MapInfos.rvdata2", "path": "${687}.@name", "jp": "エンリカ", "cn": "恩里卡"}
+{"id": "MapInfos.rvdata2#436", "file": "MapInfos.rvdata2", "path": "${688}.@name", "jp": "ロストルム村", "cn": "洛斯托鲁姆村"}
+{"id": "MapInfos.rvdata2#437", "file": "MapInfos.rvdata2", "path": "${689}.@name", "jp": "イリアスポート", "cn": "伊莉娅丝港"}
+{"id": "MapInfos.rvdata2#438", "file": "MapInfos.rvdata2", "path": "${690}.@name", "jp": "ナタリアポート", "cn": "娜塔莉亚港"}
+{"id": "MapInfos.rvdata2#439", "file": "MapInfos.rvdata2", "path": "${691}.@name", "jp": "ラダイト村", "cn": "卢德伊特村"}
+{"id": "MapInfos.rvdata2#440", "file": "MapInfos.rvdata2", "path": "${692}.@name", "jp": "サン・イリア", "cn": "圣・伊莉娅"}
+{"id": "MapInfos.rvdata2#441", "file": "MapInfos.rvdata2", "path": "${693}.@name", "jp": "モンテカルロ", "cn": "蒙特卡洛"}
+{"id": "MapInfos.rvdata2#442", "file": "MapInfos.rvdata2", "path": "${694}.@name", "jp": "ルビアナ", "cn": "鲁比亚纳"}
+{"id": "MapInfos.rvdata2#443", "file": "MapInfos.rvdata2", "path": "${695}.@name", "jp": "サバサ", "cn": "撒巴萨"}
+{"id": "MapInfos.rvdata2#444", "file": "MapInfos.rvdata2", "path": "${697}.@name", "jp": "マギステア村", "cn": "玛吉斯提雅村"}
+{"id": "MapInfos.rvdata2#445", "file": "MapInfos.rvdata2", "path": "${698}.@name", "jp": "サルーン", "cn": "萨伦"}
+{"id": "MapInfos.rvdata2#446", "file": "MapInfos.rvdata2", "path": "${700}.@name", "jp": "ラダイト村洞窟", "cn": "卢德伊特村洞窟"}
+{"id": "MapInfos.rvdata2#447", "file": "MapInfos.rvdata2", "path": "${702}.@name", "jp": "地下図書館", "cn": "地下图书馆"}
+{"id": "MapInfos.rvdata2#448", "file": "MapInfos.rvdata2", "path": "${706}.@name", "jp": "タルタロスI299387", "cn": "塔尔塔洛斯I299387"}
+{"id": "MapInfos.rvdata2#449", "file": "MapInfos.rvdata2", "path": "${707}.@name", "jp": "タルタロスI372367", "cn": "塔尔塔洛斯I372367"}
+{"id": "MapInfos.rvdata2#450", "file": "MapInfos.rvdata2", "path": "${653}.@name", "jp": "サファル砂漠遺跡 第3層", "cn": "萨法尔沙漠遗迹 第3层"}
+{"id": "MapInfos.rvdata2#451", "file": "MapInfos.rvdata2", "path": "${655}.@name", "jp": "サファル砂漠遺跡 第4層", "cn": "萨法尔沙漠遗迹 第4层"}
+{"id": "MapInfos.rvdata2#452", "file": "MapInfos.rvdata2", "path": "${646}.@name", "jp": "タルタロスI299387", "cn": "塔尔塔洛斯I299387"}
+{"id": "MapInfos.rvdata2#453", "file": "MapInfos.rvdata2", "path": "${657}.@name", "jp": "イリナ山地北の洞窟", "cn": "伊莉娜山地北洞窟"}
+{"id": "MapInfos.rvdata2#454", "file": "MapInfos.rvdata2", "path": "${658}.@name", "jp": "秘宝の洞窟", "cn": "秘宝洞窟"}
+{"id": "MapInfos.rvdata2#455", "file": "MapInfos.rvdata2", "path": "${656}.@name", "jp": "ミダス廃鉱", "cn": "米达斯废矿"}
+{"id": "MapInfos.rvdata2#456", "file": "MapInfos.rvdata2", "path": "${661}.@name", "jp": "管理者の塔", "cn": "管理者之塔"}
+{"id": "MapInfos.rvdata2#457", "file": "MapInfos.rvdata2", "path": "${699}.@name", "jp": "求道者の洞窟 B1F", "cn": "求道者洞窟 B1F"}
+{"id": "MapInfos.rvdata2#458", "file": "MapInfos.rvdata2", "path": "${704}.@name", "jp": "求道者の洞窟 B2F", "cn": "求道者洞窟 B2F"}
+{"id": "MapInfos.rvdata2#459", "file": "MapInfos.rvdata2", "path": "${705}.@name", "jp": "10階", "cn": "10层"}
+{"id": "MapInfos.rvdata2#460", "file": "MapInfos.rvdata2", "path": "${665}.@name", "jp": "100階", "cn": "100层"}
+{"id": "MapInfos.rvdata2#461", "file": "MapInfos.rvdata2", "path": "${666}.@name", "jp": "タルタロスI372367", "cn": "塔尔塔洛斯I372367"}
+{"id": "MapInfos.rvdata2#462", "file": "MapInfos.rvdata2", "path": "${667}.@name", "jp": "海軍本部（海賊襲撃）", "cn": "海军本部（海贼袭击）"}
+{"id": "MapInfos.rvdata2#463", "file": "MapInfos.rvdata2", "path": "${680}.@name", "jp": "海軍本部屋内（海賊襲撃）", "cn": "海军本部室内（海贼袭击）"}
+{"id": "MapInfos.rvdata2#464", "file": "MapInfos.rvdata2", "path": "${685}.@name", "jp": "おさかな号 1F（襲撃）", "cn": "御鱼号 1F（袭击）"}
+{"id": "MapInfos.rvdata2#465", "file": "MapInfos.rvdata2", "path": "${696}.@name", "jp": "おさかな号 B1F（襲撃）", "cn": "御鱼号 B1F（袭击）"}
+{"id": "MapInfos.rvdata2#466", "file": "MapInfos.rvdata2", "path": "${701}.@name", "jp": "おさかな号 B2F（襲撃）", "cn": "御鱼号 B2F（袭击）"}
+{"id": "MapInfos.rvdata2#467", "file": "MapInfos.rvdata2", "path": "${703}.@name", "jp": "大海賊の洞窟 1F（海賊ルート）", "cn": "大海贼的洞窟 1F（海贼路线）"}
+{"id": "MapInfos.rvdata2#468", "file": "MapInfos.rvdata2", "path": "${708}.@name", "jp": "大海賊の洞窟 2F（海賊ルート）", "cn": "大海贼的洞窟 2F（海贼路线）"}
+{"id": "MapInfos.rvdata2#469", "file": "MapInfos.rvdata2", "path": "${709}.@name", "jp": "内部（海賊ルート）", "cn": "内部（海贼路线）"}
+{"id": "MapInfos.rvdata2#470", "file": "MapInfos.rvdata2", "path": "${710}.@name", "jp": "アルマエルマ対リリス", "cn": "阿露艾露玛对莉莉丝"}
+{"id": "MapInfos.rvdata2#471", "file": "MapInfos.rvdata2", "path": "${711}.@name", "jp": "野営（グランドノア前）", "cn": "野营（格兰德诺亚前）"}
+{"id": "MapInfos.rvdata2#472", "file": "MapInfos.rvdata2", "path": "${712}.@name", "jp": "異空間", "cn": "异空间"}
+{"id": "MapInfos.rvdata2#473", "file": "MapInfos.rvdata2", "path": "${713}.@name", "jp": "ゴルド砦", "cn": "戈尔德堡垒"}
+{"id": "MapInfos.rvdata2#474", "file": "MapInfos.rvdata2", "path": "${714}.@name", "jp": "ゴルド砦", "cn": "戈尔德堡垒"}
+{"id": "MapInfos.rvdata2#475", "file": "MapInfos.rvdata2", "path": "${715}.@name", "jp": "地下水路", "cn": "地下水道"}
+{"id": "MapInfos.rvdata2#476", "file": "MapInfos.rvdata2", "path": "${716}.@name", "jp": "内部通路", "cn": "内部通道"}
+{"id": "MapInfos.rvdata2#477", "file": "MapInfos.rvdata2", "path": "${717}.@name", "jp": "グランドノア宴", "cn": "格兰德诺亚宴会"}
+{"id": "MapInfos.rvdata2#478", "file": "MapInfos.rvdata2", "path": "${718}.@name", "jp": "ゴルド西の関所", "cn": "戈尔德西部关卡"}
+{"id": "MapInfos.rvdata2#479", "file": "MapInfos.rvdata2", "path": "${719}.@name", "jp": "サキュバスの村（襲撃）", "cn": "魅魔村（袭击）"}
+{"id": "MapInfos.rvdata2#480", "file": "MapInfos.rvdata2", "path": "${720}.@name", "jp": "サキュバスの村屋内", "cn": "魅魔村室内"}
+{"id": "MapInfos.rvdata2#481", "file": "MapInfos.rvdata2", "path": "${722}.@name", "jp": "サン・イリア襲撃", "cn": "圣・伊莉娅袭击"}
+{"id": "MapInfos.rvdata2#482", "file": "MapInfos.rvdata2", "path": "${723}.@name", "jp": "サバサ襲撃", "cn": "撒巴萨袭击"}
+{"id": "MapInfos.rvdata2#483", "file": "MapInfos.rvdata2", "path": "${725}.@name", "jp": "作戦会議2", "cn": "作战会议2"}
+{"id": "MapInfos.rvdata2#484", "file": "MapInfos.rvdata2", "path": "${726}.@name", "jp": "屋内2", "cn": "室内2"}
+{"id": "MapInfos.rvdata2#485", "file": "MapInfos.rvdata2", "path": "${727}.@name", "jp": "屋内1", "cn": "室内1"}
+{"id": "MapInfos.rvdata2#486", "file": "MapInfos.rvdata2", "path": "${731}.@name", "jp": "ミノタウロスエピローグ", "cn": "米诺陶洛斯尾声"}
+{"id": "MapInfos.rvdata2#487", "file": "MapInfos.rvdata2", "path": "${509}.@name", "jp": "社務所", "cn": "办事处"}
+{"id": "MapInfos.rvdata2#488", "file": "MapInfos.rvdata2", "path": "${732}.@name", "jp": "プランセクト回想", "cn": "普兰塞克特回想"}
+{"id": "MapInfos.rvdata2#489", "file": "MapInfos.rvdata2", "path": "${733}.@name", "jp": "天界エスタ", "cn": "天界埃斯塔"}
+{"id": "MapInfos.rvdata2#490", "file": "MapInfos.rvdata2", "path": "${734}.@name", "jp": "グランドノア軍出陣", "cn": "格兰德诺亚军出征"}
+{"id": "MapInfos.rvdata2#491", "file": "MapInfos.rvdata2", "path": "${735}.@name", "jp": "ゴルド砦", "cn": "戈尔德堡垒"}
+{"id": "MapInfos.rvdata2#492", "file": "MapInfos.rvdata2", "path": "${736}.@name", "jp": "野営（グランゴルド前）", "cn": "野营（格兰戈尔德前）"}
+{"id": "MapInfos.rvdata2#493", "file": "MapInfos.rvdata2", "path": "${737}.@name", "jp": "グランドノア軍戦闘", "cn": "格兰德诺亚军战斗"}
+{"id": "MapInfos.rvdata2#494", "file": "MapInfos.rvdata2", "path": "${738}.@name", "jp": "セレーネ号", "cn": "塞勒涅号"}
+{"id": "MapInfos.rvdata2#495", "file": "MapInfos.rvdata2", "path": "${739}.@name", "jp": "ベルゼバブ1", "cn": "别西卜1"}
+{"id": "MapInfos.rvdata2#496", "file": "MapInfos.rvdata2", "path": "${740}.@name", "jp": "ベルゼバブ2", "cn": "别西卜2"}
+{"id": "MapInfos.rvdata2#497", "file": "MapInfos.rvdata2", "path": "${598}.@name", "jp": "イリアス神殿跡 第1層", "cn": "伊莉娅丝神殿遗迹 第1层"}
+{"id": "MapInfos.rvdata2#498", "file": "MapInfos.rvdata2", "path": "${730}.@name", "jp": "レミナ研究所", "cn": "雷米娜研究所"}
+{"id": "MapInfos.rvdata2#499", "file": "MapInfos.rvdata2", "path": "${742}.@name", "jp": "グランドノア襲撃", "cn": "格兰德诺亚袭击"}
+{"id": "MapInfos.rvdata2#500", "file": "MapInfos.rvdata2", "path": "${721}.@name", "jp": "グランゴルド襲撃", "cn": "格兰戈尔德袭击"}
+{"id": "MapInfos.rvdata2#501", "file": "MapInfos.rvdata2", "path": "${724}.@name", "jp": "おさかな号 1F", "cn": "御鱼号 1F"}
+{"id": "MapInfos.rvdata2#502", "file": "MapInfos.rvdata2", "path": "${743}.@name", "jp": "おさかな号 B1F", "cn": "御鱼号 B1F"}
+{"id": "MapInfos.rvdata2#503", "file": "MapInfos.rvdata2", "path": "${744}.@name", "jp": "おさかな号 B2F", "cn": "御鱼号 B2F"}
+{"id": "MapInfos.rvdata2#504", "file": "MapInfos.rvdata2", "path": "${294}.@name", "jp": "吸血鬼の魔城 2F", "cn": "吸血鬼魔城 2F"}
+{"id": "MapInfos.rvdata2#505", "file": "MapInfos.rvdata2", "path": "${741}.@name", "jp": "野営（イリアス神殿前）", "cn": "野营（伊莉娅丝神殿前）"}
+{"id": "MapInfos.rvdata2#506", "file": "MapInfos.rvdata2", "path": "${746}.@name", "jp": "中章ラストバトル（アリス）", "cn": "中章最终战斗（爱丽丝）"}
+{"id": "MapInfos.rvdata2#507", "file": "MapInfos.rvdata2", "path": "${747}.@name", "jp": "中章ラストバトル（イリアス）", "cn": "中章最终战斗（伊莉娅丝）"}
+{"id": "MapInfos.rvdata2#508", "file": "MapInfos.rvdata2", "path": "${594}.@name", "jp": "ソニア強制加入1", "cn": "索尼娅强制加入1"}
+{"id": "MapInfos.rvdata2#509", "file": "MapInfos.rvdata2", "path": "${729}.@name", "jp": "ソニア強制加入2", "cn": "索尼娅强制加入2"}
+{"id": "MapInfos.rvdata2#510", "file": "MapInfos.rvdata2", "path": "${748}.@name", "jp": "ソニア強制加入3", "cn": "索尼娅强制加入3"}
+{"id": "MapInfos.rvdata2#511", "file": "MapInfos.rvdata2", "path": "${728}.@name", "jp": "中章ラストバトル（アリス）", "cn": "中章最终战斗（爱丽丝）"}
+{"id": "MapInfos.rvdata2#512", "file": "MapInfos.rvdata2", "path": "${749}.@name", "jp": "中章ラストバトル（イリアス）", "cn": "中章最终战斗（伊莉娅丝）"}
+{"id": "MapInfos.rvdata2#513", "file": "MapInfos.rvdata2", "path": "${750}.@name", "jp": "中章ラストバトル（アリス）", "cn": "中章最终战斗（爱丽丝）"}
+{"id": "MapInfos.rvdata2#514", "file": "MapInfos.rvdata2", "path": "${751}.@name", "jp": "中章ラストバトル（イリアス）", "cn": "中章最终战斗（伊莉娅丝）"}
+{"id": "MapInfos.rvdata2#515", "file": "MapInfos.rvdata2", "path": "${745}.@name", "jp": "ひつじのもり", "cn": "羊之森"}
+{"id": "MapInfos.rvdata2#516", "file": "MapInfos.rvdata2", "path": "${752}.@name", "jp": "ゴルド王パレード", "cn": "戈尔德王游行"}
+{"id": "MapInfos.rvdata2#517", "file": "MapInfos.rvdata2", "path": "${753}.@name", "jp": "グロリア号", "cn": "格洛丽亚号"}
+{"id": "MapInfos.rvdata2#518", "file": "MapInfos.rvdata2", "path": "${755}.@name", "jp": "ミミックアイランド", "cn": "宝箱怪岛"}
+{"id": "MapInfos.rvdata2#519", "file": "MapInfos.rvdata2", "path": "${754}.@name", "jp": "孤島1", "cn": "孤岛1"}
+{"id": "MapInfos.rvdata2#521", "file": "MapInfos.rvdata2", "path": "${758}.@name", "jp": "ステージ51～60", "cn": "舞台51～60"}
+{"id": "MapInfos.rvdata2#522", "file": "MapInfos.rvdata2", "path": "${759}.@name", "jp": "ステージ61～70", "cn": "舞台61～70"}
+{"id": "MapInfos.rvdata2#523", "file": "MapInfos.rvdata2", "path": "${760}.@name", "jp": "ステージ71～80", "cn": "舞台71～80"}
+{"id": "MapInfos.rvdata2#524", "file": "MapInfos.rvdata2", "path": "${762}.@name", "jp": "マールポート", "cn": "马尔港"}
+{"id": "MapInfos.rvdata2#525", "file": "MapInfos.rvdata2", "path": "${763}.@name", "jp": "海軍本部", "cn": "海军本部"}
+{"id": "MapInfos.rvdata2#526", "file": "MapInfos.rvdata2", "path": "${764}.@name", "jp": "フィノア", "cn": "菲诺亚"}
+{"id": "MapInfos.rvdata2#527", "file": "MapInfos.rvdata2", "path": "${765}.@name", "jp": "グランドノア", "cn": "格兰德诺亚"}
+{"id": "MapInfos.rvdata2#528", "file": "MapInfos.rvdata2", "path": "${766}.@name", "jp": "ヤマタイ村", "cn": "邪马台村"}
+{"id": "MapInfos.rvdata2#529", "file": "MapInfos.rvdata2", "path": "${767}.@name", "jp": "プランセクト村", "cn": "普兰塞克特村"}
+{"id": "MapInfos.rvdata2#530", "file": "MapInfos.rvdata2", "path": "${768}.@name", "jp": "エスタ", "cn": "埃斯塔"}
+{"id": "MapInfos.rvdata2#531", "file": "MapInfos.rvdata2", "path": "${769}.@name", "jp": "リマ村廃墟", "cn": "利马村废墟"}
+{"id": "MapInfos.rvdata2#532", "file": "MapInfos.rvdata2", "path": "${770}.@name", "jp": "ゴッダール", "cn": "戈达尔"}
+{"id": "MapInfos.rvdata2#533", "file": "MapInfos.rvdata2", "path": "${771}.@name", "jp": "グランゴルド", "cn": "格兰戈尔德"}
+{"id": "MapInfos.rvdata2#534", "file": "MapInfos.rvdata2", "path": "${772}.@name", "jp": "地下水路", "cn": "地下水道"}
+{"id": "MapInfos.rvdata2#535", "file": "MapInfos.rvdata2", "path": "${774}.@name", "jp": "グランゴルド城 1F", "cn": "格兰戈尔德城 1F"}
+{"id": "MapInfos.rvdata2#536", "file": "MapInfos.rvdata2", "path": "${776}.@name", "jp": "ゴルドポート", "cn": "戈尔德港"}
+{"id": "MapInfos.rvdata2#537", "file": "MapInfos.rvdata2", "path": "${777}.@name", "jp": "サキュバスの村", "cn": "魅魔村"}
+{"id": "MapInfos.rvdata2#538", "file": "MapInfos.rvdata2", "path": "${778}.@name", "jp": "貴婦人の村", "cn": "贵妇人村"}
+{"id": "MapInfos.rvdata2#539", "file": "MapInfos.rvdata2", "path": "${779}.@name", "jp": "スノウヘブン", "cn": "雪之天堂"}
+{"id": "MapInfos.rvdata2#540", "file": "MapInfos.rvdata2", "path": "${780}.@name", "jp": "魔導学園 1F", "cn": "魔导学园 1F"}
+{"id": "MapInfos.rvdata2#541", "file": "MapInfos.rvdata2", "path": "${782}.@name", "jp": "ゴルド砦 1F", "cn": "戈尔德堡垒 1F"}
+{"id": "MapInfos.rvdata2#542", "file": "MapInfos.rvdata2", "path": "${784}.@name", "jp": "幽霊船 B2F", "cn": "幽灵船 B2F"}
+{"id": "MapInfos.rvdata2#543", "file": "MapInfos.rvdata2", "path": "${786}.@name", "jp": "滅びの地", "cn": "毁灭之地"}
+{"id": "MapInfos.rvdata2#544", "file": "MapInfos.rvdata2", "path": "${788}.@name", "jp": "創世の館 1F", "cn": "创世之馆 1F"}
+{"id": "MapInfos.rvdata2#545", "file": "MapInfos.rvdata2", "path": "${791}.@name", "jp": "イリアス神殿跡 第1層", "cn": "伊莉娅丝神殿遗迹 第1层"}
+{"id": "MapInfos.rvdata2#546", "file": "MapInfos.rvdata2", "path": "${792}.@name", "jp": "イリアス神殿跡 第2層", "cn": "伊莉娅丝神殿遗迹 第2层"}
+{"id": "MapInfos.rvdata2#547", "file": "MapInfos.rvdata2", "path": "${793}.@name", "jp": "イリアス神殿跡 第3層", "cn": "伊莉娅丝神殿遗迹 第3层"}
+{"id": "MapInfos.rvdata2#548", "file": "MapInfos.rvdata2", "path": "${794}.@name", "jp": "レミナ研究所", "cn": "雷米娜研究所"}
+{"id": "MapInfos.rvdata2#549", "file": "MapInfos.rvdata2", "path": "${795}.@name", "jp": "マール大回廊", "cn": "马尔大回廊"}
+{"id": "MapInfos.rvdata2#550", "file": "MapInfos.rvdata2", "path": "${796}.@name", "jp": "大海賊の洞窟", "cn": "大海贼的洞窟"}
+{"id": "MapInfos.rvdata2#551", "file": "MapInfos.rvdata2", "path": "${799}.@name", "jp": "化石鉱山 1F", "cn": "化石矿山 1F"}
+{"id": "MapInfos.rvdata2#552", "file": "MapInfos.rvdata2", "path": "${801}.@name", "jp": "迷宮への洞窟", "cn": "迷宫之洞窟"}
+{"id": "MapInfos.rvdata2#553", "file": "MapInfos.rvdata2", "path": "${802}.@name", "jp": "ミノタウロスの迷宮 1F", "cn": "米诺陶洛斯的迷宫 1F"}
+{"id": "MapInfos.rvdata2#554", "file": "MapInfos.rvdata2", "path": "${805}.@name", "jp": "ヤマタイへの洞窟", "cn": "通往邪马台的洞窟"}
+{"id": "MapInfos.rvdata2#555", "file": "MapInfos.rvdata2", "path": "${806}.@name", "jp": "ウンディーネの泉 B1F", "cn": "温蒂妮之泉 B1F"}
+{"id": "MapInfos.rvdata2#556", "file": "MapInfos.rvdata2", "path": "${807}.@name", "jp": "溶岩鉱窟 1F", "cn": "熔岩矿窟 1F"}
+{"id": "MapInfos.rvdata2#557", "file": "MapInfos.rvdata2", "path": "${808}.@name", "jp": "溶岩鉱窟 B1F", "cn": "熔岩矿窟 B1F"}
+{"id": "MapInfos.rvdata2#558", "file": "MapInfos.rvdata2", "path": "${809}.@name", "jp": "北の海底神殿 1F", "cn": "北方的海底神殿 1F"}
+{"id": "MapInfos.rvdata2#559", "file": "MapInfos.rvdata2", "path": "${812}.@name", "jp": "ゴルド火山洞窟", "cn": "戈尔德火山洞窟"}
+{"id": "MapInfos.rvdata2#560", "file": "MapInfos.rvdata2", "path": "${813}.@name", "jp": "世界樹", "cn": "世界树"}
+{"id": "MapInfos.rvdata2#561", "file": "MapInfos.rvdata2", "path": "${818}.@name", "jp": "吸血鬼の魔城 1F", "cn": "吸血鬼魔城 1F"}
+{"id": "MapInfos.rvdata2#563", "file": "MapInfos.rvdata2", "path": "${820}.@name", "jp": "レド山", "cn": "雷德山"}
+{"id": "MapInfos.rvdata2#564", "file": "MapInfos.rvdata2", "path": "${821}.@name", "jp": "ライラの大滝 B1F", "cn": "莱拉大瀑布 B1F"}
+{"id": "MapInfos.rvdata2#565", "file": "MapInfos.rvdata2", "path": "${824}.@name", "jp": "ゴルド東の大毒沼", "cn": "戈尔德东大毒沼"}
+{"id": "MapInfos.rvdata2#566", "file": "MapInfos.rvdata2", "path": "${825}.@name", "jp": "ゴルド海岸", "cn": "戈尔德海岸"}
+{"id": "MapInfos.rvdata2#567", "file": "MapInfos.rvdata2", "path": "${826}.@name", "jp": "風光明媚の山", "cn": "风景秀丽的山"}
+{"id": "MapInfos.rvdata2#568", "file": "MapInfos.rvdata2", "path": "${828}.@name", "jp": "妖精の島", "cn": "妖精之岛"}
+{"id": "MapInfos.rvdata2#569", "file": "MapInfos.rvdata2", "path": "${798}.@name", "jp": "ヘルゴンドの洞窟 1F", "cn": "赫尔贡多的洞窟 1F"}
+{"id": "MapInfos.rvdata2#570", "file": "MapInfos.rvdata2", "path": "${829}.@name", "jp": "レミナ", "cn": "雷米娜"}
+{"id": "MapInfos.rvdata2#572", "file": "MapInfos.rvdata2", "path": "${833}.@name", "jp": "タルタロスCW117136", "cn": "塔尔塔洛斯CW117136"}
+{"id": "MapInfos.rvdata2#573", "file": "MapInfos.rvdata2", "path": "${773}.@name", "jp": "スノウヘブン", "cn": "雪之天堂"}
+{"id": "MapInfos.rvdata2#574", "file": "MapInfos.rvdata2", "path": "${775}.@name", "jp": "イリアスヴィル", "cn": "伊莉娅丝村"}
+{"id": "MapInfos.rvdata2#575", "file": "MapInfos.rvdata2", "path": "${783}.@name", "jp": "サン・イリア城", "cn": "圣・伊莉娅城"}
+{"id": "MapInfos.rvdata2#576", "file": "MapInfos.rvdata2", "path": "${785}.@name", "jp": "サバサ城1F", "cn": "撒巴萨城1F"}
+{"id": "MapInfos.rvdata2#577", "file": "MapInfos.rvdata2", "path": "${787}.@name", "jp": "領主の館 2F", "cn": "领主馆 2F"}
+{"id": "MapInfos.rvdata2#578", "file": "MapInfos.rvdata2", "path": "${789}.@name", "jp": "グランドノア城1F", "cn": "格兰德诺亚城1F"}
+{"id": "MapInfos.rvdata2#579", "file": "MapInfos.rvdata2", "path": "${800}.@name", "jp": "宝物庫", "cn": "宝物库"}
+{"id": "MapInfos.rvdata2#580", "file": "MapInfos.rvdata2", "path": "${803}.@name", "jp": "北のお化け屋敷 1階", "cn": "北方的鬼屋 1楼"}
+{"id": "MapInfos.rvdata2#581", "file": "MapInfos.rvdata2", "path": "${810}.@name", "jp": "雪のほこら", "cn": "雪之祠堂"}
+{"id": "MapInfos.rvdata2#582", "file": "MapInfos.rvdata2", "path": "${811}.@name", "jp": "ロストルム山地洞窟", "cn": "洛斯托鲁姆山地洞窟"}
+{"id": "MapInfos.rvdata2#583", "file": "MapInfos.rvdata2", "path": "${816}.@name", "jp": "孤独の地", "cn": "孤独之地"}
+{"id": "MapInfos.rvdata2#584", "file": "MapInfos.rvdata2", "path": "${822}.@name", "jp": "雪越えの洞窟 第4層", "cn": "雪越洞窟 第4层"}
+{"id": "MapInfos.rvdata2#585", "file": "MapInfos.rvdata2", "path": "${827}.@name", "jp": "雪越えの洞窟", "cn": "雪越洞窟"}
+{"id": "MapInfos.rvdata2#586", "file": "MapInfos.rvdata2", "path": "${831}.@name", "jp": "吸血鬼の魔城 B1F", "cn": "吸血鬼魔城 B1F"}
+{"id": "MapInfos.rvdata2#587", "file": "MapInfos.rvdata2", "path": "${832}.@name", "jp": "ライラの大滝", "cn": "莱拉大瀑布"}
+{"id": "MapInfos.rvdata2#588", "file": "MapInfos.rvdata2", "path": "${823}.@name", "jp": "進軍の丘", "cn": "进军之丘"}
+{"id": "MapInfos.rvdata2#589", "file": "MapInfos.rvdata2", "path": "${838}.@name", "jp": "混沌の回廊", "cn": "混沌回廊"}
+{"id": "MapInfos.rvdata2#590", "file": "MapInfos.rvdata2", "path": "${781}.@name", "jp": "ルドマン結婚", "cn": "鲁德曼结婚"}
+{"id": "MapInfos.rvdata2#591", "file": "MapInfos.rvdata2", "path": "${790}.@name", "jp": "泉の精", "cn": "泉之精灵"}
+{"id": "MapInfos.rvdata2#592", "file": "MapInfos.rvdata2", "path": "${804}.@name", "jp": "魚を捕まえる", "cn": "捕鱼"}
+{"id": "MapInfos.rvdata2#593", "file": "MapInfos.rvdata2", "path": "${797}.@name", "jp": "ケンカ仲裁・神竜・ルビーの涙", "cn": "打架仲裁・神龙・红宝石之泪"}
+{"id": "MapInfos.rvdata2#594", "file": "MapInfos.rvdata2", "path": "${814}.@name", "jp": "探偵", "cn": "侦探"}
+{"id": "MapInfos.rvdata2#595", "file": "MapInfos.rvdata2", "path": "${815}.@name", "jp": "コロシアム", "cn": "角斗场"}
+{"id": "MapInfos.rvdata2#596", "file": "MapInfos.rvdata2", "path": "${761}.@name", "jp": "モンスターハウス", "cn": "魔物屋"}
+{"id": "MapInfos.rvdata2#597", "file": "MapInfos.rvdata2", "path": "${817}.@name", "jp": "大ボスフロア", "cn": "大Boss层"}
+{"id": "MapInfos.rvdata2#598", "file": "MapInfos.rvdata2", "path": "${834}.@name", "jp": "スキル習得", "cn": "技能学习"}
+{"id": "MapInfos.rvdata2#600", "file": "MapInfos.rvdata2", "path": "${836}.@name", "jp": "予告3", "cn": "预告3"}
+{"id": "MapInfos.rvdata2#601", "file": "MapInfos.rvdata2", "path": "${839}.@name", "jp": "予告1", "cn": "预告1"}
+{"id": "MapInfos.rvdata2#602", "file": "MapInfos.rvdata2", "path": "${840}.@name", "jp": "予告2", "cn": "预告2"}
+{"id": "MapInfos.rvdata2#603", "file": "MapInfos.rvdata2", "path": "${837}.@name", "jp": "予告4", "cn": "预告4"}
+{"id": "MapInfos.rvdata2#604", "file": "MapInfos.rvdata2", "path": "${841}.@name", "jp": "予告5", "cn": "预告5"}
+{"id": "MapInfos.rvdata2#605", "file": "MapInfos.rvdata2", "path": "${842}.@name", "jp": "予告6", "cn": "预告6"}
+{"id": "MapInfos.rvdata2#606", "file": "MapInfos.rvdata2", "path": "${843}.@name", "jp": "予告2.5", "cn": "预告2.5"}
+{"id": "MapInfos.rvdata2#607", "file": "MapInfos.rvdata2", "path": "${844}.@name", "jp": "プロローグ2", "cn": "序幕2"}
+{"id": "MapInfos.rvdata2#608", "file": "MapInfos.rvdata2", "path": "${845}.@name", "jp": "風光明媚の山", "cn": "风景秀丽的山"}
+{"id": "MapInfos.rvdata2#609", "file": "MapInfos.rvdata2", "path": "${848}.@name", "jp": "迷宮への洞窟", "cn": "迷宫之洞窟"}
+{"id": "MapInfos.rvdata2#610", "file": "MapInfos.rvdata2", "path": "${850}.@name", "jp": "ヤマタイへの洞窟", "cn": "通往邪马台的洞窟"}
+{"id": "MapInfos.rvdata2#611", "file": "MapInfos.rvdata2", "path": "${851}.@name", "jp": "ヤマタイへの洞窟", "cn": "通往邪马台的洞窟"}
+{"id": "MapInfos.rvdata2#612", "file": "MapInfos.rvdata2", "path": "${852}.@name", "jp": "サキュバスの村", "cn": "魅魔村"}
+{"id": "MapInfos.rvdata2#613", "file": "MapInfos.rvdata2", "path": "${853}.@name", "jp": "サキュバスの村屋内", "cn": "魅魔村室内"}
+{"id": "MapInfos.rvdata2#614", "file": "MapInfos.rvdata2", "path": "${854}.@name", "jp": "ゴルド火山洞窟", "cn": "戈尔德火山洞窟"}
+{"id": "MapInfos.rvdata2#615", "file": "MapInfos.rvdata2", "path": "${857}.@name", "jp": "イベント", "cn": "事件"}
+{"id": "MapInfos.rvdata2#616", "file": "MapInfos.rvdata2", "path": "${858}.@name", "jp": "ミュスカのゲーム1", "cn": "缪丝卡的游戏1"}
+{"id": "MapInfos.rvdata2#617", "file": "MapInfos.rvdata2", "path": "${859}.@name", "jp": "グランドノア", "cn": "格兰德诺亚"}
+{"id": "MapInfos.rvdata2#618", "file": "MapInfos.rvdata2", "path": "${862}.@name", "jp": "グランドノア城2F", "cn": "格兰德诺亚城2F"}
+{"id": "MapInfos.rvdata2#619", "file": "MapInfos.rvdata2", "path": "${863}.@name", "jp": "プロローグ3", "cn": "序幕3"}
+{"id": "MapInfos.rvdata2#620", "file": "MapInfos.rvdata2", "path": "${864}.@name", "jp": "エンディング", "cn": "结局"}
+{"id": "MapInfos.rvdata2#621", "file": "MapInfos.rvdata2", "path": "${865}.@name", "jp": "ポケット魔王城 コラボルーム", "cn": "口袋魔王城 合作室"}
+{"id": "MapInfos.rvdata2#622", "file": "MapInfos.rvdata2", "path": "${866}.@name", "jp": "オクストン海岸", "cn": "奥克斯顿海岸"}
+{"id": "MapInfos.rvdata2#623", "file": "MapInfos.rvdata2", "path": "${867}.@name", "jp": "シダラ集落", "cn": "希达拉村落"}
+{"id": "MapInfos.rvdata2#624", "file": "MapInfos.rvdata2", "path": "${868}.@name", "jp": "シダラ集落屋内", "cn": "希达拉村落室内"}
+{"id": "MapInfos.rvdata2#625", "file": "MapInfos.rvdata2", "path": "${869}.@name", "jp": "イズモ村", "cn": "伊兹莫村"}
+{"id": "MapInfos.rvdata2#626", "file": "MapInfos.rvdata2", "path": "${870}.@name", "jp": "イズモ村屋内", "cn": "伊兹莫村室内"}
+{"id": "MapInfos.rvdata2#627", "file": "MapInfos.rvdata2", "path": "${873}.@name", "jp": "魔城トゥーロマンサ", "cn": "魔城图罗曼卡"}
+{"id": "MapInfos.rvdata2#638", "file": "MapInfos.rvdata2", "path": "${884}.@name", "jp": "魔城1FB左右部屋", "cn": "魔城1FB左右房间"}
+{"id": "MapInfos.rvdata2#645", "file": "MapInfos.rvdata2", "path": "${891}.@name", "jp": "魔城B3F魔王の部屋", "cn": "魔城B3F魔王之室"}
+{"id": "MapInfos.rvdata2#646", "file": "MapInfos.rvdata2", "path": "${892}.@name", "jp": "魔城B3F魔王の部屋上", "cn": "魔城B3F魔王之室上"}
+{"id": "MapInfos.rvdata2#648", "file": "MapInfos.rvdata2", "path": "${894}.@name", "jp": "魔城B1FA隠し部屋", "cn": "魔城B1FA隐藏房间"}
+{"id": "MapInfos.rvdata2#674", "file": "MapInfos.rvdata2", "path": "${855}.@name", "jp": "グランドノア城 B1F", "cn": "格兰德诺亚城 B1F"}
+{"id": "MapInfos.rvdata2#675", "file": "MapInfos.rvdata2", "path": "${871}.@name", "jp": "グランドノア城 B2F", "cn": "格兰德诺亚城 B2F"}
+{"id": "MapInfos.rvdata2#676", "file": "MapInfos.rvdata2", "path": "${872}.@name", "jp": "グランドノア城 B3F", "cn": "格兰德诺亚城 B3F"}
+{"id": "MapInfos.rvdata2#677", "file": "MapInfos.rvdata2", "path": "${920}.@name", "jp": "コラボ", "cn": "联动"}
+{"id": "MapInfos.rvdata2#678", "file": "MapInfos.rvdata2", "path": "${921}.@name", "jp": "魔城トゥーロマンサ崩壊", "cn": "魔城图罗曼卡崩塌"}
+{"id": "MapInfos.rvdata2#679", "file": "MapInfos.rvdata2", "path": "${922}.@name", "jp": "魔城トゥーロマンサ 第1層", "cn": "魔城图罗曼卡 第1层"}
+{"id": "MapInfos.rvdata2#680", "file": "MapInfos.rvdata2", "path": "${923}.@name", "jp": "魔城トゥーロマンサ 第2層", "cn": "魔城图罗曼卡 第2层"}
+{"id": "MapInfos.rvdata2#681", "file": "MapInfos.rvdata2", "path": "${924}.@name", "jp": "魔城トゥーロマンサ 第3層", "cn": "魔城图罗曼卡 第3层"}
+{"id": "MapInfos.rvdata2#682", "file": "MapInfos.rvdata2", "path": "${925}.@name", "jp": "魔城トゥーロマンサ 第4層", "cn": "魔城图罗曼卡 第4层"}
+{"id": "MapInfos.rvdata2#683", "file": "MapInfos.rvdata2", "path": "${926}.@name", "jp": "魔城トゥーロマンサ 第5層", "cn": "魔城图罗曼卡 第5层"}
+{"id": "MapInfos.rvdata2#684", "file": "MapInfos.rvdata2", "path": "${927}.@name", "jp": "魔城トゥーロマンサ 第6層", "cn": "魔城图罗曼卡 第6层"}
+{"id": "MapInfos.rvdata2#685", "file": "MapInfos.rvdata2", "path": "${928}.@name", "jp": "魔城トゥーロマンサ 第7層", "cn": "魔城图罗曼卡 第7层"}
+{"id": "MapInfos.rvdata2#686", "file": "MapInfos.rvdata2", "path": "${929}.@name", "jp": "魔城トゥーロマンサ 第8層", "cn": "魔城图罗曼卡 第8层"}
+{"id": "MapInfos.rvdata2#687", "file": "MapInfos.rvdata2", "path": "${930}.@name", "jp": "魔城トゥーロマンサ 第9層", "cn": "魔城图罗曼卡 第9层"}
+{"id": "MapInfos.rvdata2#688", "file": "MapInfos.rvdata2", "path": "${931}.@name", "jp": "魔城トゥーロマンサ 第10層", "cn": "魔城图罗曼卡 第10层"}
+{"id": "MapInfos.rvdata2#689", "file": "MapInfos.rvdata2", "path": "${932}.@name", "jp": "夜の国 第1層", "cn": "夜之国 第1层"}
+{"id": "MapInfos.rvdata2#690", "file": "MapInfos.rvdata2", "path": "${933}.@name", "jp": "夜の国 第2層", "cn": "夜之国 第2层"}
+{"id": "MapInfos.rvdata2#691", "file": "MapInfos.rvdata2", "path": "${934}.@name", "jp": "夜の国 第3層", "cn": "夜之国 第3层"}
+{"id": "MapInfos.rvdata2#692", "file": "MapInfos.rvdata2", "path": "${935}.@name", "jp": "夜の国 中核", "cn": "夜之国 核心"}
+{"id": "MapInfos.rvdata2#693", "file": "MapInfos.rvdata2", "path": "${936}.@name", "jp": "ミュスカのゲーム2", "cn": "缪丝卡的游戏2"}
+{"id": "MapInfos.rvdata2#694", "file": "MapInfos.rvdata2", "path": "${847}.@name", "jp": "ミュスカのゲーム2内装", "cn": "缪丝卡的游戏2内装"}
+{"id": "MapInfos.rvdata2#695", "file": "MapInfos.rvdata2", "path": "${860}.@name", "jp": "ミュスカのゲーム3内装1", "cn": "缪丝卡的游戏3内装1"}
+{"id": "MapInfos.rvdata2#696", "file": "MapInfos.rvdata2", "path": "${861}.@name", "jp": "ミュスカのゲーム3", "cn": "缪丝卡的游戏3"}
+{"id": "MapInfos.rvdata2#697", "file": "MapInfos.rvdata2", "path": "${937}.@name", "jp": "貴婦人の村イベント", "cn": "贵妇人村事件"}
+{"id": "MapInfos.rvdata2#698", "file": "MapInfos.rvdata2", "path": "${938}.@name", "jp": "イズモ村上空", "cn": "伊兹莫村上空"}
+{"id": "MapInfos.rvdata2#699", "file": "MapInfos.rvdata2", "path": "${939}.@name", "jp": "イズモ村イベント", "cn": "伊兹莫村事件"}
+{"id": "MapInfos.rvdata2#700", "file": "MapInfos.rvdata2", "path": "${940}.@name", "jp": "イズモ村戦闘", "cn": "伊兹莫村战斗"}
+{"id": "MapInfos.rvdata2#701", "file": "MapInfos.rvdata2", "path": "${846}.@name", "jp": "魔城召喚", "cn": "魔城召唤"}
+{"id": "MapInfos.rvdata2#702", "file": "MapInfos.rvdata2", "path": "${849}.@name", "jp": "チャプター4幕間", "cn": "第四章幕间"}
+{"id": "MapInfos.rvdata2#703", "file": "MapInfos.rvdata2", "path": "${941}.@name", "jp": "チャプター7幕間", "cn": "第七章幕间"}
+{"id": "MapInfos.rvdata2#704", "file": "MapInfos.rvdata2", "path": "${856}.@name", "jp": "魔城集結イベント1", "cn": "魔城集结事件1"}
+{"id": "MapInfos.rvdata2#705", "file": "MapInfos.rvdata2", "path": "${942}.@name", "jp": "魔城集結イベント2", "cn": "魔城集结事件2"}
+{"id": "MapInfos.rvdata2#706", "file": "MapInfos.rvdata2", "path": "${943}.@name", "jp": "コラボ作戦会議", "cn": "联合作战会议"}
+{"id": "MapInfos.rvdata2#707", "file": "MapInfos.rvdata2", "path": "${946}.@name", "jp": "同盟者会議", "cn": "同盟者会议"}
+{"id": "MapInfos.rvdata2#708", "file": "MapInfos.rvdata2", "path": "${945}.@name", "jp": "最終決戦1", "cn": "最终决战1"}
+{"id": "MapInfos.rvdata2#709", "file": "MapInfos.rvdata2", "path": "${944}.@name", "jp": "最終決戦2", "cn": "最终决战2"}
+{"id": "MapInfos.rvdata2#710", "file": "MapInfos.rvdata2", "path": "${947}.@name", "jp": "ミュスカ襲撃", "cn": "缪丝卡袭击"}
+{"id": "MapInfos.rvdata2#711", "file": "MapInfos.rvdata2", "path": "${948}.@name", "jp": "魔剣三姉妹戦後", "cn": "魔剑三姐妹战后"}
+{"id": "MapInfos.rvdata2#712", "file": "MapInfos.rvdata2", "path": "${949}.@name", "jp": "ミュスカのゲーム3内装2", "cn": "缪丝卡的游戏3内装2"}
+{"id": "MapInfos.rvdata2#713", "file": "MapInfos.rvdata2", "path": "${950}.@name", "jp": "同盟者集結", "cn": "同盟者集结"}
+{"id": "MapInfos.rvdata2#714", "file": "MapInfos.rvdata2", "path": "${951}.@name", "jp": "白兎精神世界", "cn": "白兔精神世界"}
+{"id": "MapInfos.rvdata2#715", "file": "MapInfos.rvdata2", "path": "${952}.@name", "jp": "ヤマタイ大明海", "cn": "邪马台大明海"}
+{"id": "MapInfos.rvdata2#716", "file": "MapInfos.rvdata2", "path": "${953}.@name", "jp": "第四層隠し部屋", "cn": "第四层隐藏房间"}
+{"id": "MapInfos.rvdata2#717", "file": "MapInfos.rvdata2", "path": "${954}.@name", "jp": "ヤマタイ村・夏祭り", "cn": "邪马台村・夏日祭典"}
+{"id": "MapInfos.rvdata2#718", "file": "MapInfos.rvdata2", "path": "${956}.@name", "jp": "玉藻ラファイベント", "cn": "玉藻拉菲事件"}
+{"id": "MapInfos.rvdata2#719", "file": "MapInfos.rvdata2", "path": "${1}.@name", "jp": "ヤマタイアマビエ", "cn": "邪马台尼彦"}
+{"id": "MapInfos.rvdata2#720", "file": "MapInfos.rvdata2", "path": "${14}.@name", "jp": "ヤマタイアマビエ2", "cn": "邪马台尼彦2"}
+{"id": "MapInfos.rvdata2#721", "file": "MapInfos.rvdata2", "path": "${59}.@name", "jp": "天界墜落", "cn": "天界坠落"}
+{"id": "MapInfos.rvdata2#722", "file": "MapInfos.rvdata2", "path": "${75}.@name", "jp": "天界墜落2", "cn": "天界坠落2"}
+{"id": "MapInfos.rvdata2#723", "file": "MapInfos.rvdata2", "path": "${76}.@name", "jp": "キャンディイベント", "cn": "坎蒂事件"}
+{"id": "MapInfos.rvdata2#724", "file": "MapInfos.rvdata2", "path": "${77}.@name", "jp": "ループイベント", "cn": "循环事件"}
+{"id": "MapInfos.rvdata2#725", "file": "MapInfos.rvdata2", "path": "${78}.@name", "jp": "Rポケット魔王城 1F北", "cn": "R口袋魔王城 1F北"}
+{"id": "MapInfos.rvdata2#726", "file": "MapInfos.rvdata2", "path": "${82}.@name", "jp": "Rポケット魔王城 大聖堂", "cn": "R口袋魔王城 大教堂"}
+{"id": "MapInfos.rvdata2#727", "file": "MapInfos.rvdata2", "path": "${83}.@name", "jp": "Rポケット魔王城 2F東", "cn": "R口袋魔王城 2F东"}
+{"id": "MapInfos.rvdata2#728", "file": "MapInfos.rvdata2", "path": "${84}.@name", "jp": "Rポケット魔王城 2F西", "cn": "R口袋魔王城 2F西"}
+{"id": "MapInfos.rvdata2#729", "file": "MapInfos.rvdata2", "path": "${85}.@name", "jp": "Rポケット魔王城 3F", "cn": "R口袋魔王城 3F"}
+{"id": "MapInfos.rvdata2#730", "file": "MapInfos.rvdata2", "path": "${89}.@name", "jp": "Rポケット魔王城 砂浜の間", "cn": "R口袋魔王城 沙滩间"}
+{"id": "MapInfos.rvdata2#731", "file": "MapInfos.rvdata2", "path": "${90}.@name", "jp": "Rポケット魔王城 雪の間", "cn": "R口袋魔王城 雪间"}
+{"id": "MapInfos.rvdata2#732", "file": "MapInfos.rvdata2", "path": "${94}.@name", "jp": "サキュプリ 無限図書館", "cn": "萨库普利 无限图书馆"}
+{"id": "MapInfos.rvdata2#733", "file": "MapInfos.rvdata2", "path": "${95}.@name", "jp": "サキュプリ 地下", "cn": "萨库普利 地下"}
+{"id": "MapInfos.rvdata2#734", "file": "MapInfos.rvdata2", "path": "${96}.@name", "jp": "サキュプリ 地下魔穴", "cn": "萨库普利 地下魔穴"}
+{"id": "MapInfos.rvdata2#735", "file": "MapInfos.rvdata2", "path": "${97}.@name", "jp": "ガールズバンドイベント", "cn": "少女乐队事件"}
+{"id": "MapInfos.rvdata2#736", "file": "MapInfos.rvdata2", "path": "${91}.@name", "jp": "サキュプリ 1F", "cn": "萨库普利 1F"}
+{"id": "MapInfos.rvdata2#737", "file": "MapInfos.rvdata2", "path": "${153}.@name", "jp": "サキュプリ 2F", "cn": "萨库普利 2F"}
+{"id": "MapInfos.rvdata2#738", "file": "MapInfos.rvdata2", "path": "${92}.@name", "jp": "クロムの部屋", "cn": "库洛姆的房间"}
+{"id": "MapInfos.rvdata2#739", "file": "MapInfos.rvdata2", "path": "${155}.@name", "jp": "プロメスティンの部屋", "cn": "普罗米斯汀的房间"}
+{"id": "MapInfos.rvdata2#740", "file": "MapInfos.rvdata2", "path": "${156}.@name", "jp": "アリストロメリアの部屋", "cn": "爱丽丝特洛梅利亚的房间"}
+{"id": "MapInfos.rvdata2#741", "file": "MapInfos.rvdata2", "path": "${157}.@name", "jp": "ステージ", "cn": "舞台"}
+{"id": "MapInfos.rvdata2#742", "file": "MapInfos.rvdata2", "path": "${93}.@name", "jp": "忘れられし塔 1F", "cn": "被遗忘之塔 1F"}
+{"id": "MapInfos.rvdata2#743", "file": "MapInfos.rvdata2", "path": "${158}.@name", "jp": "忘れられし塔 2F", "cn": "被遗忘之塔 2F"}
+{"id": "MapInfos.rvdata2#744", "file": "MapInfos.rvdata2", "path": "${162}.@name", "jp": "忘れられし塔 3F", "cn": "被遗忘之塔 3F"}
+{"id": "MapInfos.rvdata2#745", "file": "MapInfos.rvdata2", "path": "${190}.@name", "jp": "忘れられし塔 4F", "cn": "被遗忘之塔 4F"}
+{"id": "MapInfos.rvdata2#746", "file": "MapInfos.rvdata2", "path": "${193}.@name", "jp": "忘れられし塔 5F", "cn": "被遗忘之塔 5F"}
+{"id": "MapInfos.rvdata2#747", "file": "MapInfos.rvdata2", "path": "${205}.@name", "jp": "忘れられし塔（崩壊）", "cn": "被遗忘之塔（崩塌）"}
+{"id": "MapInfos.rvdata2#748", "file": "MapInfos.rvdata2", "path": "${206}.@name", "jp": "きつねの里", "cn": "狐之里"}
+{"id": "MapInfos.rvdata2#749", "file": "MapInfos.rvdata2", "path": "${207}.@name", "jp": "たぬきの里", "cn": "狸之里"}
+{"id": "MapInfos.rvdata2#750", "file": "MapInfos.rvdata2", "path": "${208}.@name", "jp": "きつねの里屋内", "cn": "狐之里室内"}
+{"id": "MapInfos.rvdata2#751", "file": "MapInfos.rvdata2", "path": "${209}.@name", "jp": "きつねの里（戦闘）", "cn": "狐之里（战斗）"}
+{"id": "MapInfos.rvdata2#752", "file": "MapInfos.rvdata2", "path": "${210}.@name", "jp": "きつね&たぬきの里屋内（戦闘）", "cn": "狐&狸之里室内（战斗）"}
+{"id": "MapInfos.rvdata2#753", "file": "MapInfos.rvdata2", "path": "${211}.@name", "jp": "たぬきの里屋内", "cn": "狸之里室内"}
+{"id": "MapInfos.rvdata2#754", "file": "MapInfos.rvdata2", "path": "${299}.@name", "jp": "たぬきの里（戦闘）", "cn": "狸之里（战斗）"}
+{"id": "MapInfos.rvdata2#755", "file": "MapInfos.rvdata2", "path": "${300}.@name", "jp": "エルフの里", "cn": "精灵村"}
+{"id": "MapInfos.rvdata2#756", "file": "MapInfos.rvdata2", "path": "${301}.@name", "jp": "エルフの里内部", "cn": "精灵村内部"}
+{"id": "MapInfos.rvdata2#757", "file": "MapInfos.rvdata2", "path": "${302}.@name", "jp": "エルフ姫の屋敷", "cn": "精灵公主的宅邸"}
+{"id": "MapInfos.rvdata2#758", "file": "MapInfos.rvdata2", "path": "${303}.@name", "jp": "エルフ姫の屋敷部屋", "cn": "精灵公主的宅邸房间"}
+{"id": "MapInfos.rvdata2#759", "file": "MapInfos.rvdata2", "path": "${312}.@name", "jp": "ヘルゴンドのほこら", "cn": "赫尔贡多的圣殿"}
+{"id": "MapInfos.rvdata2#760", "file": "MapInfos.rvdata2", "path": "${313}.@name", "jp": "ヘルゴンドのほこら B1F", "cn": "赫尔贡多的圣殿 B1F"}
+{"id": "MapInfos.rvdata2#761", "file": "MapInfos.rvdata2", "path": "${314}.@name", "jp": "ヘルゴンドのほこら B2F", "cn": "赫尔贡多的圣殿 B2F"}
+{"id": "MapInfos.rvdata2#762", "file": "MapInfos.rvdata2", "path": "${315}.@name", "jp": "ヘルゴンドのほこら B3F", "cn": "赫尔贡多的圣殿 B3F"}
+{"id": "MapInfos.rvdata2#763", "file": "MapInfos.rvdata2", "path": "${316}.@name", "jp": "過去マルケルス1", "cn": "过去的马鲁塞勒斯1"}
+{"id": "MapInfos.rvdata2#764", "file": "MapInfos.rvdata2", "path": "${317}.@name", "jp": "過去マルケルス2", "cn": "过去的马鲁塞勒斯2"}
+{"id": "MapInfos.rvdata2#765", "file": "MapInfos.rvdata2", "path": "${318}.@name", "jp": "罪人の封牢", "cn": "罪人之封牢"}
+{"id": "MapInfos.rvdata2#766", "file": "MapInfos.rvdata2", "path": "${319}.@name", "jp": "罪人の封牢内部", "cn": "罪人之封牢内部"}
+{"id": "MapInfos.rvdata2#767", "file": "MapInfos.rvdata2", "path": "${320}.@name", "jp": "ヘルゴンドの洞窟 1F", "cn": "赫尔贡多的洞窟 1F"}
+{"id": "MapInfos.rvdata2#768", "file": "MapInfos.rvdata2", "path": "${321}.@name", "jp": "ヘルゴンドの洞窟 2F", "cn": "赫尔贡多的洞窟 2F"}
+{"id": "MapInfos.rvdata2#769", "file": "MapInfos.rvdata2", "path": "${322}.@name", "jp": "ヘルゴンドの洞窟 1F", "cn": "赫尔贡多的洞窟 1F"}
+{"id": "MapInfos.rvdata2#770", "file": "MapInfos.rvdata2", "path": "${323}.@name", "jp": "ヘルゴンドの洞窟 B1F", "cn": "赫尔贡多的洞窟 B1F"}
+{"id": "MapInfos.rvdata2#777", "file": "MapInfos.rvdata2", "path": "${333}.@name", "jp": "グランベリアの部屋", "cn": "古兰贝莉娅的房间"}
+{"id": "MapInfos.rvdata2#778", "file": "MapInfos.rvdata2", "path": "${334}.@name", "jp": "アルマエルマの部屋", "cn": "阿露艾露玛的房间"}
+{"id": "MapInfos.rvdata2#779", "file": "MapInfos.rvdata2", "path": "${335}.@name", "jp": "たまもの部屋", "cn": "玉藻房间"}
+{"id": "MapInfos.rvdata2#780", "file": "MapInfos.rvdata2", "path": "${336}.@name", "jp": "エルベティエの部屋", "cn": "艾露贝提耶的房间"}
+{"id": "MapInfos.rvdata2#781", "file": "MapInfos.rvdata2", "path": "${375}.@name", "jp": "異空間", "cn": "异空间"}
+{"id": "MapInfos.rvdata2#782", "file": "MapInfos.rvdata2", "path": "${384}.@name", "jp": "ヘルゴンド大陸西の大穴", "cn": "赫尔贡多大陆西的大洞"}
+{"id": "MapInfos.rvdata2#783", "file": "MapInfos.rvdata2", "path": "${385}.@name", "jp": "混沌の回廊", "cn": "混沌回廊"}
+{"id": "MapInfos.rvdata2#784", "file": "MapInfos.rvdata2", "path": "${386}.@name", "jp": "タルタロスXXH145087 第1層", "cn": "塔尔塔洛斯XXH145087 第1层"}
+{"id": "MapInfos.rvdata2#785", "file": "MapInfos.rvdata2", "path": "${387}.@name", "jp": "タルタロスXXH145087 第2層", "cn": "塔尔塔洛斯XXH145087 第2层"}
+{"id": "MapInfos.rvdata2#786", "file": "MapInfos.rvdata2", "path": "${388}.@name", "jp": "タルタロスXXH145087 屋内", "cn": "塔尔塔洛斯XXH145087 室内"}
+{"id": "MapInfos.rvdata2#787", "file": "MapInfos.rvdata2", "path": "${389}.@name", "jp": "混沌の回廊", "cn": "混沌回廊"}
+{"id": "MapInfos.rvdata2#788", "file": "MapInfos.rvdata2", "path": "${392}.@name", "jp": "エスタの大穴", "cn": "埃斯塔的大洞"}
+{"id": "MapInfos.rvdata2#789", "file": "MapInfos.rvdata2", "path": "${404}.@name", "jp": "タルタロスCE262195 第2層", "cn": "塔尔塔洛斯CE262195 第2层"}
+{"id": "MapInfos.rvdata2#790", "file": "MapInfos.rvdata2", "path": "${405}.@name", "jp": "混沌の回廊", "cn": "混沌回廊"}
+{"id": "MapInfos.rvdata2#791", "file": "MapInfos.rvdata2", "path": "${407}.@name", "jp": "大いなる決断・待機", "cn": "重大的决断・待机"}
+{"id": "MapInfos.rvdata2#792", "file": "MapInfos.rvdata2", "path": "${408}.@name", "jp": "アルマエルマの部屋（決断の時）", "cn": "阿露艾露玛的房间（决断之时）"}
+{"id": "MapInfos.rvdata2#793", "file": "MapInfos.rvdata2", "path": "${409}.@name", "jp": "たまもの部屋（決断の時）", "cn": "玉藻房间（决断之时）"}
+{"id": "MapInfos.rvdata2#794", "file": "MapInfos.rvdata2", "path": "${410}.@name", "jp": "ガルダ脱出・イリアス", "cn": "加鲁达逃脱・伊莉娅丝"}
+{"id": "MapInfos.rvdata2#795", "file": "MapInfos.rvdata2", "path": "${411}.@name", "jp": "エスタタルタロス突入", "cn": "埃斯塔塔尔塔洛斯突入"}
+{"id": "MapInfos.rvdata2#796", "file": "MapInfos.rvdata2", "path": "${391}.@name", "jp": "第三の選択バッドエンド1", "cn": "第三选择坏结局1"}
+{"id": "MapInfos.rvdata2#797", "file": "MapInfos.rvdata2", "path": "${412}.@name", "jp": "第三の選択バッドエンド4", "cn": "第三选择坏结局4"}
+{"id": "MapInfos.rvdata2#798", "file": "MapInfos.rvdata2", "path": "${413}.@name", "jp": "第三の選択バッドエンド2", "cn": "第三选择坏结局2"}
+{"id": "MapInfos.rvdata2#799", "file": "MapInfos.rvdata2", "path": "${429}.@name", "jp": "第三の選択バッドエンド3", "cn": "第三选择坏结局3"}
+{"id": "MapInfos.rvdata2#800", "file": "MapInfos.rvdata2", "path": "${430}.@name", "jp": "大いなる決断・アリス", "cn": "重大的决断・爱丽丝"}
+{"id": "MapInfos.rvdata2#801", "file": "MapInfos.rvdata2", "path": "${431}.@name", "jp": "大いなる決断・イリアス", "cn": "重大的决断・伊莉娅丝"}
+{"id": "MapInfos.rvdata2#802", "file": "MapInfos.rvdata2", "path": "${432}.@name", "jp": "ガルダ脱出・アリス", "cn": "加鲁达逃脱・爱丽丝"}
+{"id": "MapInfos.rvdata2#803", "file": "MapInfos.rvdata2", "path": "${433}.@name", "jp": "人形遣いの塔 2F", "cn": "操偶师之塔 2F"}
+{"id": "MapInfos.rvdata2#804", "file": "MapInfos.rvdata2", "path": "${434}.@name", "jp": "人形遣いの塔 3F", "cn": "操偶师之塔 3F"}
+{"id": "MapInfos.rvdata2#805", "file": "MapInfos.rvdata2", "path": "${435}.@name", "jp": "人形遣いの塔 4F", "cn": "操偶师之塔 4F"}
+{"id": "MapInfos.rvdata2#806", "file": "MapInfos.rvdata2", "path": "${436}.@name", "jp": "人形遣いの塔 5F", "cn": "操偶师之塔 5F"}
+{"id": "MapInfos.rvdata2#807", "file": "MapInfos.rvdata2", "path": "${102}.@name", "jp": "ポケット魔王城 封印塔", "cn": "口袋魔王城 封印塔"}
+{"id": "MapInfos.rvdata2#808", "file": "MapInfos.rvdata2", "path": "${103}.@name", "jp": "ポケット魔王城 混沌の回廊", "cn": "口袋魔王城 混沌回廊"}
+{"id": "MapInfos.rvdata2#809", "file": "MapInfos.rvdata2", "path": "${437}.@name", "jp": "作戦会議", "cn": "作战会议"}
+{"id": "MapInfos.rvdata2#810", "file": "MapInfos.rvdata2", "path": "${438}.@name", "jp": "混沌ルートプロローグ", "cn": "混沌路线序幕"}
+{"id": "MapInfos.rvdata2#811", "file": "MapInfos.rvdata2", "path": "${439}.@name", "jp": "智の同盟研究所 1F", "cn": "智之同盟研究所 1F"}
+{"id": "MapInfos.rvdata2#812", "file": "MapInfos.rvdata2", "path": "${440}.@name", "jp": "智の同盟研究所 B1F", "cn": "智之同盟研究所 B1F"}
+{"id": "MapInfos.rvdata2#813", "file": "MapInfos.rvdata2", "path": "${441}.@name", "jp": "智の同盟研究所 B2F", "cn": "智之同盟研究所 B2F"}
+{"id": "MapInfos.rvdata2#814", "file": "MapInfos.rvdata2", "path": "${442}.@name", "jp": "智の同盟研究所 2F", "cn": "智之同盟研究所 2F"}
+{"id": "MapInfos.rvdata2#815", "file": "MapInfos.rvdata2", "path": "${443}.@name", "jp": "智の同盟研究所会議", "cn": "智之同盟研究所会议"}
+{"id": "MapInfos.rvdata2#816", "file": "MapInfos.rvdata2", "path": "${444}.@name", "jp": "智の同盟研究所 3F", "cn": "智之同盟研究所 3F"}
+{"id": "MapInfos.rvdata2#817", "file": "MapInfos.rvdata2", "path": "${445}.@name", "jp": "中央タルタロス", "cn": "中央塔尔塔洛斯"}
+{"id": "MapInfos.rvdata2#818", "file": "MapInfos.rvdata2", "path": "${446}.@name", "jp": "タルタロスXXX169203 第3層", "cn": "塔尔塔洛斯XXX169203 第3层"}
+{"id": "MapInfos.rvdata2#819", "file": "MapInfos.rvdata2", "path": "${447}.@name", "jp": "タルタロスXXX169203 第1層", "cn": "塔尔塔洛斯XXX169203 第1层"}
+{"id": "MapInfos.rvdata2#820", "file": "MapInfos.rvdata2", "path": "${448}.@name", "jp": "タルタロスXXX169203 第2層", "cn": "塔尔塔洛斯XXX169203 第2层"}
+{"id": "MapInfos.rvdata2#821", "file": "MapInfos.rvdata2", "path": "${449}.@name", "jp": "タルタロスXXX169203 第4層", "cn": "塔尔塔洛斯XXX169203 第4层"}
+{"id": "MapInfos.rvdata2#822", "file": "MapInfos.rvdata2", "path": "${450}.@name", "jp": "タルタロスXXX169203 第5層", "cn": "塔尔塔洛斯XXX169203 第5层"}
+{"id": "MapInfos.rvdata2#823", "file": "MapInfos.rvdata2", "path": "${451}.@name", "jp": "タルタロスXXX169203 第6層", "cn": "塔尔塔洛斯XXX169203 第6层"}
+{"id": "MapInfos.rvdata2#824", "file": "MapInfos.rvdata2", "path": "${452}.@name", "jp": "タルタロスXXX169203 第7層", "cn": "塔尔塔洛斯XXX169203 第7层"}
+{"id": "MapInfos.rvdata2#825", "file": "MapInfos.rvdata2", "path": "${453}.@name", "jp": "タルタロスXXX169203 第8層", "cn": "塔尔塔洛斯XXX169203 第8层"}
+{"id": "MapInfos.rvdata2#826", "file": "MapInfos.rvdata2", "path": "${454}.@name", "jp": "タルタロスXXX169203 第9層", "cn": "塔尔塔洛斯XXX169203 第9层"}
+{"id": "MapInfos.rvdata2#827", "file": "MapInfos.rvdata2", "path": "${455}.@name", "jp": "ポケット魔王城襲撃 会議場", "cn": "口袋魔王城袭击 会议场"}
+{"id": "MapInfos.rvdata2#828", "file": "MapInfos.rvdata2", "path": "${456}.@name", "jp": "ポケット魔王城襲撃 2F西1", "cn": "口袋魔王城袭击 2F西1"}
+{"id": "MapInfos.rvdata2#829", "file": "MapInfos.rvdata2", "path": "${468}.@name", "jp": "ポケット魔王城襲撃 1F南1", "cn": "口袋魔王城袭击 1F南1"}
+{"id": "MapInfos.rvdata2#830", "file": "MapInfos.rvdata2", "path": "${469}.@name", "jp": "ポケット魔王城襲撃 正門1", "cn": "口袋魔王城袭击 正门1"}
+{"id": "MapInfos.rvdata2#831", "file": "MapInfos.rvdata2", "path": "${470}.@name", "jp": "ポケット魔王城襲撃 1F北", "cn": "口袋魔王城袭击 1F北"}
+{"id": "MapInfos.rvdata2#832", "file": "MapInfos.rvdata2", "path": "${474}.@name", "jp": "ポケット魔王城襲撃 中庭", "cn": "口袋魔王城袭击 中庭"}
+{"id": "MapInfos.rvdata2#833", "file": "MapInfos.rvdata2", "path": "${475}.@name", "jp": "ポケット魔王城襲撃 B1F", "cn": "口袋魔王城袭击 B1F"}
+{"id": "MapInfos.rvdata2#834", "file": "MapInfos.rvdata2", "path": "${480}.@name", "jp": "カオスの領域 最奥", "cn": "混沌领域 最深处"}
+{"id": "MapInfos.rvdata2#835", "file": "MapInfos.rvdata2", "path": "${481}.@name", "jp": "ポケット魔王城 会議場", "cn": "口袋魔王城 会议场"}
+{"id": "MapInfos.rvdata2#836", "file": "MapInfos.rvdata2", "path": "${482}.@name", "jp": "ルシフィナ救援", "cn": "路西菲娜救援"}
+{"id": "MapInfos.rvdata2#837", "file": "MapInfos.rvdata2", "path": "${104}.@name", "jp": "ポケット魔王城襲撃 1F南2", "cn": "口袋魔王城袭击 1F南2"}
+{"id": "MapInfos.rvdata2#838", "file": "MapInfos.rvdata2", "path": "${457}.@name", "jp": "ポケット魔王城襲撃 2F西2", "cn": "口袋魔王城袭击 2F西2"}
+{"id": "MapInfos.rvdata2#839", "file": "MapInfos.rvdata2", "path": "${458}.@name", "jp": "ポケット魔王城襲撃 2F西3", "cn": "口袋魔王城袭击 2F西3"}
+{"id": "MapInfos.rvdata2#840", "file": "MapInfos.rvdata2", "path": "${471}.@name", "jp": "ポケット魔王城襲撃 正門2", "cn": "口袋魔王城袭击 正门2"}
+{"id": "MapInfos.rvdata2#841", "file": "MapInfos.rvdata2", "path": "${473}.@name", "jp": "ポケット魔王城襲撃 B1F2", "cn": "口袋魔王城袭击 B1F2"}
+{"id": "MapInfos.rvdata2#842", "file": "MapInfos.rvdata2", "path": "${486}.@name", "jp": "野営（タルタロス）", "cn": "野营（塔尔塔洛斯）"}

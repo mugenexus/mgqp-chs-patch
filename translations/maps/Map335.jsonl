@@ -1,0 +1,13 @@
+{"id": "Map335.rvdata2#0", "file": "Map335.rvdata2", "path": "$.@events{3}.@pages[0].@list[1].@parameters[0]", "jp": "【たまも】", "cn": "【玉藻】"}
+{"id": "Map335.rvdata2#1", "file": "Map335.rvdata2", "path": "$.@events{3}.@pages[0].@list[2].@parameters[0]", "jp": "悪いが、茶など出さんぞ。", "cn": "抱歉，茶什么的就不准备了。"}
+{"id": "Map335.rvdata2#2", "file": "Map335.rvdata2", "path": "$.@events{3}.@pages[0].@list[3].@parameters[0]", "jp": "ほれ、さっさと為すべきことを為してくるのじゃ。", "cn": "快点，去做该做的事吧。"}
+{"id": "Map335.rvdata2#3", "file": "Map335.rvdata2", "path": "$.@events{4}.@pages[0].@list[3].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map335.rvdata2#4", "file": "Map335.rvdata2", "path": "$.@events{4}.@pages[0].@list[4].@parameters[0]", "jp": "ここはたまもの部屋――", "cn": "这里是玉藻的房间――"}
+{"id": "Map335.rvdata2#5", "file": "Map335.rvdata2", "path": "$.@events{4}.@pages[0].@list[5].@parameters[0]", "jp": "って、本人がいるではないか。", "cn": "咦，本人不就在这里吗。"}
+{"id": "Map335.rvdata2#6", "file": "Map335.rvdata2", "path": "$.@events{4}.@pages[0].@list[10].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map335.rvdata2#7", "file": "Map335.rvdata2", "path": "$.@events{4}.@pages[0].@list[11].@parameters[0]", "jp": "ここは、たまもの部屋――", "cn": "这里是，玉藻的房间――"}
+{"id": "Map335.rvdata2#8", "file": "Map335.rvdata2", "path": "$.@events{4}.@pages[0].@list[12].@parameters[0]", "jp": "って、本人がいるではないですか。", "cn": "咦，本人不就在这里吗。"}
+{"id": "Map335.rvdata2#9", "file": "Map335.rvdata2", "path": "$.@events{4}.@pages[0].@list[18].@parameters[0]", "jp": "【たまも】", "cn": "【玉藻】"}
+{"id": "Map335.rvdata2#10", "file": "Map335.rvdata2", "path": "$.@events{4}.@pages[0].@list[19].@parameters[0]", "jp": "自分の部屋にいて悪いのか……", "cn": "在自己的房间里有什么不对的……"}
+{"id": "Map335.rvdata2#11", "file": "Map335.rvdata2", "path": "$.@events{4}.@pages[0].@list[20].@parameters[0]", "jp": "お主達こそ、ずかずかと踏み込んでくるでない。", "cn": "汝等才是，大摇大摆地闯进来。"}
+{"id": "Map335.rvdata2#12", "file": "Map335.rvdata2", "path": "$.@display_name", "jp": "たまもの部屋", "cn": "玉藻房间"}

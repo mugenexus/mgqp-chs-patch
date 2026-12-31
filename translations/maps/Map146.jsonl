@@ -1,0 +1,8 @@
+{"id": "Map146.rvdata2#0", "file": "Map146.rvdata2", "path": "$.@events{51}.@pages[0].@list[1].@parameters[0]", "jp": "【アークジェリー】", "cn": "【电弧水母】"}
+{"id": "Map146.rvdata2#1", "file": "Map146.rvdata2", "path": "$.@events{51}.@pages[0].@list[2].@parameters[0]", "jp": "ゆらゆら……あたしは、くらげの運び屋さん。", "cn": "摇摇晃晃……我是水母快递。"}
+{"id": "Map146.rvdata2#2", "file": "Map146.rvdata2", "path": "$.@events{51}.@pages[0].@list[3].@parameters[0]", "jp": "海底神殿の奥まで、運んでほしい？", "cn": "想让我把你运到海底神殿的深处吗？"}
+{"id": "Map146.rvdata2#3", "file": "Map146.rvdata2", "path": "$.@events{51}.@pages[0].@list[4].@parameters[0][0]", "jp": "運んでもらう", "cn": "请人运送"}
+{"id": "Map146.rvdata2#4", "file": "Map146.rvdata2", "path": "$.@events{51}.@pages[0].@list[4].@parameters[0][1]", "jp": "断る", "cn": "拒绝"}
+{"id": "Map146.rvdata2#5", "file": "Map146.rvdata2", "path": "$.@events{51}.@pages[0].@list[5].@parameters[1]", "jp": "運んでもらう", "cn": "请人运送"}
+{"id": "Map146.rvdata2#6", "file": "Map146.rvdata2", "path": "$.@events{51}.@pages[0].@list[9].@parameters[1]", "jp": "断る", "cn": "拒绝"}
+{"id": "Map146.rvdata2#7", "file": "Map146.rvdata2", "path": "$.@display_name", "jp": "北の海底神殿 1F", "cn": "北方的海底神殿 1F"}

@@ -1,0 +1,23 @@
+{"id": "Map253.rvdata2#0", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[3].@parameters[0]", "jp": "【ソニア】", "cn": "【索尼娅】"}
+{"id": "Map253.rvdata2#1", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[4].@parameters[0]", "jp": "誰もいない……", "cn": "一个人也没有……"}
+{"id": "Map253.rvdata2#2", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[5].@parameters[0]", "jp": "なんだか、不気味な雰囲気……", "cn": "总觉得，有种阴森的氛围……"}
+{"id": "Map253.rvdata2#3", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[9].@parameters[0]", "jp": "【ルカ】", "cn": "【鲁卡】"}
+{"id": "Map253.rvdata2#4", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[10].@parameters[0]", "jp": "誰もいない……", "cn": "一个人也没有……"}
+{"id": "Map253.rvdata2#5", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[15].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map253.rvdata2#6", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[16].@parameters[0]", "jp": "調査隊はここまで来られないという話だったな。", "cn": "听说调查队到不了这里。"}
+{"id": "Map253.rvdata2#7", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[17].@parameters[0]", "jp": "非戦闘員の学者達まで連れて、山脈越えは不可能だろう。", "cn": "带着非战斗人员的学者们，翻越山脉是不可能的。"}
+{"id": "Map253.rvdata2#8", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[19].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map253.rvdata2#9", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[20].@parameters[0]", "jp": "さあ、タルタロスに突入するぞ。", "cn": "来吧，进入塔尔塔洛斯。"}
+{"id": "Map253.rvdata2#10", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[21].@parameters[0]", "jp": "その向こう側に何があるのか、我々の目で確認するのだ！", "cn": "我们要亲眼确认那里有什么！"}
+{"id": "Map253.rvdata2#11", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[26].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map253.rvdata2#12", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[27].@parameters[0]", "jp": "調査隊はここまで来られないという話でしたね。", "cn": "听说调查队到不了这里。"}
+{"id": "Map253.rvdata2#13", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[28].@parameters[0]", "jp": "非戦闘員の学者達まで連れて、山脈越えは不可能でしょう。", "cn": "带着非战斗人员的学者们，翻越山脉是不可能的。"}
+{"id": "Map253.rvdata2#14", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[30].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map253.rvdata2#15", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[31].@parameters[0]", "jp": "さあ、タルタロスに突入しましょう。", "cn": "来吧，进入塔尔塔洛斯。"}
+{"id": "Map253.rvdata2#16", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[32].@parameters[0]", "jp": "全ての謎は、私達で解き明かすのです！", "cn": "所有的谜团，就由我们来解开吧！"}
+{"id": "Map253.rvdata2#17", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[37].@parameters[0]", "jp": "【ゴブ】", "cn": "【葛布】"}
+{"id": "Map253.rvdata2#18", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[38].@parameters[0]", "jp": "ちょっと怖いけど……", "cn": "虽然有点可怕……"}
+{"id": "Map253.rvdata2#19", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[39].@parameters[0]", "jp": "気合い入れて、いっくぞ～！", "cn": "打起精神，冲啊～！"}
+{"id": "Map253.rvdata2#20", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[44].@parameters[0]", "jp": "【パピ】", "cn": "【帕皮】"}
+{"id": "Map253.rvdata2#21", "file": "Map253.rvdata2", "path": "$.@events{9}.@pages[0].@list[45].@parameters[0]", "jp": "うがー！　がんばるのだ！", "cn": "呜嘎——！　我会加油的！"}
+{"id": "Map253.rvdata2#22", "file": "Map253.rvdata2", "path": "$.@display_name", "jp": "イリアス大陸東の大穴", "cn": "伊莉娅丝大陆东的大洞"}

@@ -1,0 +1,24 @@
+{"id": "Map924.rvdata2#1", "file": "Map924.rvdata2", "path": "$.@events{10}.@pages[0].@list[15].@parameters[0]", "jp": "むぎゃっ！！\\^\\.\\.", "cn": "呣呀！！\\^\\.\\."}
+{"id": "Map924.rvdata2#2", "file": "Map924.rvdata2", "path": "$.@events{10}.@pages[0].@list[21].@parameters[0]", "jp": "【狐像】", "cn": "【狐狸像】"}
+{"id": "Map924.rvdata2#3", "file": "Map924.rvdata2", "path": "$.@events{10}.@pages[0].@list[22].@parameters[0]", "jp": "フフフ……。ウチは石像狐。", "cn": "呵呵呵……咱是石像狐。"}
+{"id": "Map924.rvdata2#4", "file": "Map924.rvdata2", "path": "$.@events{10}.@pages[0].@list[23].@parameters[0]", "jp": "「お尻」から話しかけない限り退かないのだ。", "cn": "除非你从「屁股」说话，否则我是不会让开的。"}
+{"id": "Map924.rvdata2#5", "file": "Map924.rvdata2", "path": "$.@events{13}.@pages[0].@list[10].@parameters[0]", "jp": "【ノビッサ】", "cn": "【洛彼沙】"}
+{"id": "Map924.rvdata2#6", "file": "Map924.rvdata2", "path": "$.@events{13}.@pages[0].@list[13].@parameters[0]", "jp": "【レスト】", "cn": "【雷斯特】"}
+{"id": "Map924.rvdata2#7", "file": "Map924.rvdata2", "path": "$.@events{13}.@pages[0].@list[14].@parameters[0]", "jp": "これは……素晴らしい盾だな。", "cn": "这真是……极好的盾啊。"}
+{"id": "Map924.rvdata2#8", "file": "Map924.rvdata2", "path": "$.@events{13}.@pages[0].@list[15].@parameters[0]", "jp": "ノビッサの世界に縁ある品みたいだ。", "cn": "这似乎是与洛彼沙世界有缘的物品。"}
+{"id": "Map924.rvdata2#9", "file": "Map924.rvdata2", "path": "$.@events{11}.@pages[0].@list[10].@parameters[0]", "jp": "【ランパス】", "cn": "【兰帕丝】"}
+{"id": "Map924.rvdata2#10", "file": "Map924.rvdata2", "path": "$.@events{11}.@pages[0].@list[11].@parameters[0]", "jp": "これ、私のモノだよね！", "cn": "这，是我的东西吧！"}
+{"id": "Map924.rvdata2#11", "file": "Map924.rvdata2", "path": "$.@events{11}.@pages[0].@list[12].@parameters[0]", "jp": "私以外、誰も使えないよね！", "cn": "除了我，谁也用不了吧！"}
+{"id": "Map924.rvdata2#13", "file": "Map924.rvdata2", "path": "$.@events{12}.@pages[0].@list[11].@parameters[0]", "jp": "……おい小僧、これはお前用らしいぜ。", "cn": "……喂小子，这好像是给你的。"}
+{"id": "Map924.rvdata2#15", "file": "Map924.rvdata2", "path": "$.@events{12}.@pages[0].@list[14].@parameters[0]", "jp": "この闘衣、すさまじい力を感じます。", "cn": "这件斗衣，我感觉到了惊人的力量。"}
+{"id": "Map924.rvdata2#16", "file": "Map924.rvdata2", "path": "$.@events{12}.@pages[0].@list[15].@parameters[0]", "jp": "私が身に纏って良いのでしょうか……", "cn": "我穿上它合适吗……"}
+{"id": "Map924.rvdata2#17", "file": "Map924.rvdata2", "path": "$.@events{14}.@pages[0].@list[10].@parameters[0]", "jp": "【カズヤ】", "cn": "【和也】"}
+{"id": "Map924.rvdata2#18", "file": "Map924.rvdata2", "path": "$.@events{14}.@pages[0].@list[11].@parameters[0]", "jp": "この杖って、もしかしてあいつの……", "cn": "这根杖，难道是那家伙的……"}
+{"id": "Map924.rvdata2#19", "file": "Map924.rvdata2", "path": "$.@events{14}.@pages[0].@list[13].@parameters[0]", "jp": "【カズヤ】", "cn": "【和也】"}
+{"id": "Map924.rvdata2#20", "file": "Map924.rvdata2", "path": "$.@events{14}.@pages[0].@list[14].@parameters[0]", "jp": "今頃泣いてるだろうな……", "cn": "现在大概在哭吧……"}
+{"id": "Map924.rvdata2#21", "file": "Map924.rvdata2", "path": "$.@events{14}.@pages[0].@list[15].@parameters[0]", "jp": "後でちゃんと返してやらないと。", "cn": "之后得好好还给她。"}
+{"id": "Map924.rvdata2#23", "file": "Map924.rvdata2", "path": "$.@events{22}.@pages[0].@list[20].@parameters[0]", "jp": "このフロアの宝箱は、もう残ってないみたいだね。", "cn": "这个楼层没开的宝箱，好像已经没有了。"}
+{"id": "Map924.rvdata2#24", "file": "Map924.rvdata2", "path": "$.@events{22}.@pages[0].@list[21].@parameters[0]", "jp": "おめでと～♪", "cn": "恭喜～♪"}
+{"id": "Map924.rvdata2#26", "file": "Map924.rvdata2", "path": "$.@events{22}.@pages[0].@list[26].@parameters[0]", "jp": "このフロアの宝箱は、あと\\V[1229]個だね。", "cn": "这个楼层没开的宝箱，还剩下\\V[1229]个。"}
+{"id": "Map924.rvdata2#27", "file": "Map924.rvdata2", "path": "$.@events{22}.@pages[0].@list[27].@parameters[0]", "jp": "がんばって探してみてよ！！", "cn": "加油找找看吧！！"}
+{"id": "Map924.rvdata2#28", "file": "Map924.rvdata2", "path": "$.@display_name", "jp": "魔城トゥーロマンサ 第3層", "cn": "魔城图罗曼卡 第3层"}

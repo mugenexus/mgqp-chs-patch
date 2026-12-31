@@ -1,0 +1,17 @@
+{"id": "Map850.rvdata2#0", "file": "Map850.rvdata2", "path": "$.@events{1}.@pages[0].@list[7].@parameters[0]", "jp": "【ルヴィッサ】", "cn": "【露维莎】"}
+{"id": "Map850.rvdata2#1", "file": "Map850.rvdata2", "path": "$.@events{1}.@pages[0].@list[8].@parameters[0]", "jp": "……やっと洞窟を抜けたわね。", "cn": "……终于穿过洞窟了。"}
+{"id": "Map850.rvdata2#3", "file": "Map850.rvdata2", "path": "$.@events{1}.@pages[0].@list[11].@parameters[0]", "jp": "ここまで来れば、グランドノアは遠くないはずだ。", "cn": "到这里的话，格兰德诺亚应该不远了。"}
+{"id": "Map850.rvdata2#4", "file": "Map850.rvdata2", "path": "$.@events{1}.@pages[0].@list[12].@parameters[0]", "jp": "そこの立札に道案内があるんじゃないか？", "cn": "那边的路牌上不是有路线指引吗？"}
+{"id": "Map850.rvdata2#5", "file": "Map850.rvdata2", "path": "$.@events{13}.@pages[0].@list[1].@parameters[0]", "jp": "【ねこまた】", "cn": "【猫又】"}
+{"id": "Map850.rvdata2#6", "file": "Map850.rvdata2", "path": "$.@events{13}.@pages[0].@list[2].@parameters[0]", "jp": "にゃ！　にゃ、にゃ～♪", "cn": "喵！　喵，喵～♪"}
+{"id": "Map850.rvdata2#7", "file": "Map850.rvdata2", "path": "$.@events{13}.@pages[0].@list[6].@parameters[0]", "jp": "【ルヴィッサ】", "cn": "【露维莎】"}
+{"id": "Map850.rvdata2#8", "file": "Map850.rvdata2", "path": "$.@events{13}.@pages[0].@list[7].@parameters[0]", "jp": "あっ、かわいい子♪", "cn": "啊，好可爱的孩子♪"}
+{"id": "Map850.rvdata2#9", "file": "Map850.rvdata2", "path": "$.@events{13}.@pages[0].@list[8].@parameters[0]", "jp": "うんうん、洞窟の半分くらいまで来たみたいね。", "cn": "嗯嗯，好像已经走了洞窟的一半左右了。"}
+{"id": "Map850.rvdata2#11", "file": "Map850.rvdata2", "path": "$.@events{13}.@pages[0].@list[11].@parameters[0]", "jp": "そいつの言葉が分かるのか……", "cn": "你能听懂那家伙的话吗……"}
+{"id": "Map850.rvdata2#12", "file": "Map850.rvdata2", "path": "$.@events{13}.@pages[0].@list[12].@parameters[0]", "jp": "魔王のかけらってのも、大したもんだな。", "cn": "魔王的碎片，真是了不起的东西。"}
+{"id": "Map850.rvdata2#14", "file": "Map850.rvdata2", "path": "$.@events{13}.@pages[0].@list[15].@parameters[0]", "jp": "俺の世界にいたら、即刻封印だが……", "cn": "要是在我的世界，立刻就会被封印……"}
+{"id": "Map850.rvdata2#15", "file": "Map850.rvdata2", "path": "$.@events{13}.@pages[0].@list[16].@parameters[0]", "jp": "異世界で良かったな。", "cn": "还好是在异世界。"}
+{"id": "Map850.rvdata2#16", "file": "Map850.rvdata2", "path": "$.@events{13}.@pages[0].@list[18].@parameters[0]", "jp": "【ルヴィッサ】", "cn": "【露维莎】"}
+{"id": "Map850.rvdata2#17", "file": "Map850.rvdata2", "path": "$.@events{13}.@pages[0].@list[19].@parameters[0]", "jp": "ふん。私を簡単に封印できるとでも思ってるの……？", "cn": "哼。你以为能轻易封印我……？"}
+{"id": "Map850.rvdata2#18", "file": "Map850.rvdata2", "path": "$.@events{12}.@pages[0].@list[4].@parameters[0]", "jp": "パーティ全員のHPとMPが全快した！", "cn": "全队的HP和MP都恢复了！"}
+{"id": "Map850.rvdata2#19", "file": "Map850.rvdata2", "path": "$.@display_name", "jp": "ヤマタイへの洞窟", "cn": "通往邪马台的洞窟"}

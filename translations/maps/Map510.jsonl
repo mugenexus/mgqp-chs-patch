@@ -1,0 +1,31 @@
+{"id": "Map510.rvdata2#1", "file": "Map510.rvdata2", "path": "$.@events{11}.@pages[0].@list[2].@parameters[0]", "jp": "←：神社坂", "cn": "←：神社坡"}
+{"id": "Map510.rvdata2#3", "file": "Map510.rvdata2", "path": "$.@events{12}.@pages[0].@list[3].@parameters[0]", "jp": "ここは狸神社です。", "cn": "这里是狸神社。"}
+{"id": "Map510.rvdata2#4", "file": "Map510.rvdata2", "path": "$.@events{12}.@pages[0].@list[4].@parameters[0]", "jp": "しかし、タヌキ様はどこへ行かれたのでしょう……？", "cn": "但是，狸猫大人去哪儿了呢……？"}
+{"id": "Map510.rvdata2#6", "file": "Map510.rvdata2", "path": "$.@events{12}.@pages[0].@list[10].@parameters[0]", "jp": "ここは狸神社です。", "cn": "这里是狸神社。"}
+{"id": "Map510.rvdata2#7", "file": "Map510.rvdata2", "path": "$.@events{12}.@pages[0].@list[11].@parameters[0]", "jp": "タヌキ様とキツネ様は、今日も仲良しですよ。", "cn": "狸猫大人和狐狸大人今天也很要好哦。"}
+{"id": "Map510.rvdata2#8", "file": "Map510.rvdata2", "path": "$.@events{12}.@pages[0].@list[15].@parameters[0]", "jp": "神社坂の入り口に戻りますか？", "cn": "要回到神社坡的入口吗？"}
+{"id": "Map510.rvdata2#9", "file": "Map510.rvdata2", "path": "$.@events{12}.@pages[0].@list[16].@parameters[0][0]", "jp": "戻らない", "cn": "不回去"}
+{"id": "Map510.rvdata2#10", "file": "Map510.rvdata2", "path": "$.@events{12}.@pages[0].@list[16].@parameters[0][1]", "jp": "戻る", "cn": "回去"}
+{"id": "Map510.rvdata2#11", "file": "Map510.rvdata2", "path": "$.@events{12}.@pages[0].@list[17].@parameters[1]", "jp": "戻らない", "cn": "不回去"}
+{"id": "Map510.rvdata2#12", "file": "Map510.rvdata2", "path": "$.@events{12}.@pages[0].@list[20].@parameters[1]", "jp": "戻る", "cn": "回去"}
+{"id": "Map510.rvdata2#14", "file": "Map510.rvdata2", "path": "$.@events{13}.@pages[0].@list[2].@parameters[0]", "jp": "ここでちょっと、一休み……", "cn": "在这里稍微休息一下……"}
+{"id": "Map510.rvdata2#15", "file": "Map510.rvdata2", "path": "$.@events{13}.@pages[0].@list[3].@parameters[0]", "jp": "長く険しい神社坂は、儂のような年寄りには辛いのう。", "cn": "漫长而险峻的神社坡，对老夫这种老骨头来说很吃力喏。"}
+{"id": "Map510.rvdata2#16", "file": "Map510.rvdata2", "path": "$.@events{13}.@pages[0].@list[8].@parameters[0]", "jp": "【ギギ】", "cn": "【吉吉】"}
+{"id": "Map510.rvdata2#17", "file": "Map510.rvdata2", "path": "$.@events{13}.@pages[0].@list[9].@parameters[0]", "jp": "儂のようなナマズにも、なかなか辛いのう……", "cn": "对老身这样的鲶鱼来说，也挺吃力喏……"}
+{"id": "Map510.rvdata2#18", "file": "Map510.rvdata2", "path": "$.@events{13}.@pages[0].@list[13].@parameters[0]", "jp": "【ラディオ】", "cn": "【拉迪奥】"}
+{"id": "Map510.rvdata2#19", "file": "Map510.rvdata2", "path": "$.@events{13}.@pages[0].@list[14].@parameters[0]", "jp": "階段を平坦化しマスか？", "cn": "要不要把台阶平坦化呢？"}
+{"id": "Map510.rvdata2#21", "file": "Map510.rvdata2", "path": "$.@events{13}.@pages[0].@list[17].@parameters[0]", "jp": "何だか分からんが、やめた方がよさそうだのう。", "cn": "虽然不太明白，但似乎还是算了比较好喏。"}
+{"id": "Map510.rvdata2#22", "file": "Map510.rvdata2", "path": "$.@events{14}.@pages[0].@list[1].@parameters[0]", "jp": "【ネズミ娘】", "cn": "【鼠娘】"}
+{"id": "Map510.rvdata2#23", "file": "Map510.rvdata2", "path": "$.@events{14}.@pages[0].@list[2].@parameters[0]", "jp": "村に偏在するねこまたにより、追い込まれたネズミ達……", "cn": "被遍布村庄的猫又们逼得走投无路的老鼠们……"}
+{"id": "Map510.rvdata2#24", "file": "Map510.rvdata2", "path": "$.@events{14}.@pages[0].@list[3].@parameters[0]", "jp": "今こそ、反撃の狼煙を！", "cn": "就在此刻，升起反击的狼烟吧！"}
+{"id": "Map510.rvdata2#25", "file": "Map510.rvdata2", "path": "$.@events{14}.@pages[0].@list[5].@parameters[0]", "jp": "【ネズミ娘】", "cn": "【鼠娘】"}
+{"id": "Map510.rvdata2#26", "file": "Map510.rvdata2", "path": "$.@events{14}.@pages[0].@list[6].@parameters[0]", "jp": "鬨の声を上げよ！", "cn": "呐喊助威吧！"}
+{"id": "Map510.rvdata2#27", "file": "Map510.rvdata2", "path": "$.@events{14}.@pages[0].@list[7].@parameters[0]", "jp": "チューッ！　チューッ！", "cn": "吱——！　吱——！"}
+{"id": "Map510.rvdata2#28", "file": "Map510.rvdata2", "path": "$.@events{15}.@pages[0].@list[1].@parameters[0]", "jp": "【ネズミ娘】", "cn": "【鼠娘】"}
+{"id": "Map510.rvdata2#29", "file": "Map510.rvdata2", "path": "$.@events{15}.@pages[0].@list[2].@parameters[0]", "jp": "チューッ！　チューッ！", "cn": "吱——！　吱——！"}
+{"id": "Map510.rvdata2#30", "file": "Map510.rvdata2", "path": "$.@events{16}.@pages[0].@list[1].@parameters[0]", "jp": "【ネズミ娘】", "cn": "【鼠娘】"}
+{"id": "Map510.rvdata2#31", "file": "Map510.rvdata2", "path": "$.@events{16}.@pages[0].@list[2].@parameters[0]", "jp": "狸神社を占拠して、ネズミランドを作るのはどうかな？", "cn": "占领狸神社，建个老鼠乐园怎么样？"}
+{"id": "Map510.rvdata2#32", "file": "Map510.rvdata2", "path": "$.@events{17}.@pages[0].@list[1].@parameters[0]", "jp": "【ネズミ娘】", "cn": "【鼠娘】"}
+{"id": "Map510.rvdata2#33", "file": "Map510.rvdata2", "path": "$.@events{17}.@pages[0].@list[2].@parameters[0]", "jp": "ササミ！　チーズ！　こめだわら！", "cn": "鸡柳！　奶酪！　米袋！"}
+{"id": "Map510.rvdata2#34", "file": "Map510.rvdata2", "path": "$.@events{18}.@pages[0].@list[1].@parameters[0]", "jp": "【ネズミ娘】", "cn": "【鼠娘】"}
+{"id": "Map510.rvdata2#35", "file": "Map510.rvdata2", "path": "$.@events{18}.@pages[0].@list[2].@parameters[0]", "jp": "ネズミの集会だよ！", "cn": "是老鼠的集会哦！"}

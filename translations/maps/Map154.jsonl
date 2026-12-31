@@ -1,0 +1,6 @@
+{"id": "Map154.rvdata2#1", "file": "Map154.rvdata2", "path": "$.@events{1}.@pages[0].@list[2].@parameters[0]", "jp": "そこから先へ行くと、二度とは還れんぞ。", "cn": "再往前走，就再也回不来了。"}
+{"id": "Map154.rvdata2#2", "file": "Map154.rvdata2", "path": "$.@events{1}.@pages[0].@list[3].@parameters[0]", "jp": "元の場所に戻るには、魔法陣の方だ。", "cn": "要回到原来的地方，得走魔法阵那边。"}
+{"id": "Map154.rvdata2#4", "file": "Map154.rvdata2", "path": "$.@events{2}.@pages[0].@list[6].@parameters[0]", "jp": "異世界からの客人よ……", "cn": "来自异世界的客人啊……"}
+{"id": "Map154.rvdata2#5", "file": "Map154.rvdata2", "path": "$.@events{2}.@pages[0].@list[7].@parameters[0]", "jp": "そこの魔法陣から、輪廻に戻るがいい。", "cn": "从那边的魔法阵，回到轮回中去吧。"}
+{"id": "Map154.rvdata2#7", "file": "Map154.rvdata2", "path": "$.@events{2}.@pages[0].@list[17].@parameters[0]", "jp": "元の世界へ戻るがいい……", "cn": "回到原来的世界去吧……"}
+{"id": "Map154.rvdata2#8", "file": "Map154.rvdata2", "path": "$.@events{2}.@pages[0].@list[18].@parameters[0]", "jp": "そこの魔法陣が、お前のいた世界に繋がっている。", "cn": "那边的魔法阵，连接着你原来的世界。"}

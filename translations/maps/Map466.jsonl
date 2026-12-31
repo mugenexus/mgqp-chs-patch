@@ -1,0 +1,15 @@
+{"id": "Map466.rvdata2#0", "file": "Map466.rvdata2", "path": "$.@events{7}.@pages[0].@list[3].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map466.rvdata2#1", "file": "Map466.rvdata2", "path": "$.@events{7}.@pages[0].@list[4].@parameters[0]", "jp": "これは……城か？", "cn": "这是……城堡吗？"}
+{"id": "Map466.rvdata2#2", "file": "Map466.rvdata2", "path": "$.@events{7}.@pages[0].@list[5].@parameters[0]", "jp": "なぜ、こんな所に城が……", "cn": "为什么，这种地方会有城堡……"}
+{"id": "Map466.rvdata2#3", "file": "Map466.rvdata2", "path": "$.@events{7}.@pages[0].@list[8].@parameters[0]", "jp": "【メフィスト】", "cn": "【梅菲斯特】"}
+{"id": "Map466.rvdata2#4", "file": "Map466.rvdata2", "path": "$.@events{7}.@pages[0].@list[9].@parameters[0]", "jp": "この城、見覚えが……", "cn": "这座城堡，有点眼熟……"}
+{"id": "Map466.rvdata2#5", "file": "Map466.rvdata2", "path": "$.@events{7}.@pages[0].@list[10].@parameters[0]", "jp": "……そう、これはレミナ城ですね。", "cn": "……没错，这是雷米娜城。"}
+{"id": "Map466.rvdata2#6", "file": "Map466.rvdata2", "path": "$.@events{7}.@pages[0].@list[14].@parameters[0]", "jp": "【メフィスト】", "cn": "【梅菲斯特】"}
+{"id": "Map466.rvdata2#7", "file": "Map466.rvdata2", "path": "$.@events{7}.@pages[0].@list[15].@parameters[0]", "jp": "この城、見覚えが……", "cn": "这座城堡，有点眼熟……"}
+{"id": "Map466.rvdata2#8", "file": "Map466.rvdata2", "path": "$.@events{7}.@pages[0].@list[16].@parameters[0]", "jp": "……そう、これはレミナ城ですね。", "cn": "……没错，这是雷米娜城。"}
+{"id": "Map466.rvdata2#9", "file": "Map466.rvdata2", "path": "$.@events{7}.@pages[0].@list[23].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map466.rvdata2#10", "file": "Map466.rvdata2", "path": "$.@events{7}.@pages[0].@list[24].@parameters[0]", "jp": "レミナ城……！", "cn": "雷米娜城……！"}
+{"id": "Map466.rvdata2#11", "file": "Map466.rvdata2", "path": "$.@events{7}.@pages[0].@list[25].@parameters[0]", "jp": "やはりここも、レミナの残骸……", "cn": "果然这里也是，雷米娜的残骸……"}
+{"id": "Map466.rvdata2#12", "file": "Map466.rvdata2", "path": "$.@events{8}.@pages[0].@list[2].@parameters[0]", "jp": "システムは崩壊した", "cn": "系统已经崩溃了"}
+{"id": "Map466.rvdata2#13", "file": "Map466.rvdata2", "path": "$.@events{8}.@pages[0].@list[3].@parameters[0]", "jp": "システムは崩壊した", "cn": "系统已经崩溃了"}
+{"id": "Map466.rvdata2#14", "file": "Map466.rvdata2", "path": "$.@display_name", "jp": "タルタロスCW117136 第2層", "cn": "塔尔塔洛斯CW117136 第2层"}

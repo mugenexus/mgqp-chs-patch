@@ -1,0 +1,64 @@
+{"id": "Map189.rvdata2#0", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[1].@parameters[0]", "jp": "テスト用じゃ！", "cn": "这是测试用的！"}
+{"id": "Map189.rvdata2#1", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[2].@parameters[0][0]", "jp": "全アイテム取得", "cn": "获得所有物品"}
+{"id": "Map189.rvdata2#2", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[2].@parameters[0][1]", "jp": "全職業取得", "cn": "获得所有职业"}
+{"id": "Map189.rvdata2#3", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[2].@parameters[0][2]", "jp": "全仲間取得", "cn": "获得所有伙伴"}
+{"id": "Map189.rvdata2#4", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[2].@parameters[0][3]", "jp": "各種解放", "cn": "各种解锁"}
+{"id": "Map189.rvdata2#5", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[3].@parameters[1]", "jp": "全アイテム取得", "cn": "获得所有物品"}
+{"id": "Map189.rvdata2#6", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[4].@parameters[0]", "jp": "# 武器を全種類、50個入手する", "cn": "# 获得所有种类的武器，50个"}
+{"id": "Map189.rvdata2#7", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[9].@parameters[0]", "jp": "# 防具を全種類、50個入手する", "cn": "# 获得所有种类的防具，50个"}
+{"id": "Map189.rvdata2#8", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[14].@parameters[0]", "jp": "# アイテムを全種類、50個入手する", "cn": "# 获得所有种类的物品，50个"}
+{"id": "Map189.rvdata2#9", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[22].@parameters[1]", "jp": "全職業取得", "cn": "获得所有职业"}
+{"id": "Map189.rvdata2#10", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[23].@parameters[0]", "jp": "# ルカの全職業をレベルＭＡＸまで経験する", "cn": "# 将鲁卡的所有职业练到最高等级"}
+{"id": "Map189.rvdata2#11", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[39].@parameters[1]", "jp": "全仲間取得", "cn": "获得所有伙伴"}
+{"id": "Map189.rvdata2#12", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[40].@parameters[0]", "jp": "# 全アクターを仲間にする", "cn": "# 让所有角色成为伙伴"}
+{"id": "Map189.rvdata2#13", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[46].@parameters[1]", "jp": "各種解放", "cn": "各种解锁"}
+{"id": "Map189.rvdata2#14", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[48].@parameters[0]", "jp": "仲間化オン！", "cn": "同伴化启动！"}
+{"id": "Map189.rvdata2#15", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[51].@parameters[0]", "jp": "ワープフラグオン！", "cn": "传送旗启动！"}
+{"id": "Map189.rvdata2#16", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[53].@parameters[0]", "jp": "図鑑解放！", "cn": "图鉴解锁！"}
+{"id": "Map189.rvdata2#17", "file": "Map189.rvdata2", "path": "$.@events{3}.@pages[0].@list[56].@parameters[0]", "jp": "メダル解放！", "cn": "奖章解锁！"}
+{"id": "Map189.rvdata2#18", "file": "Map189.rvdata2", "path": "$.@events{4}.@pages[0].@list[1].@parameters[0]", "jp": "誰と戦う？", "cn": "和谁战斗？"}
+{"id": "Map189.rvdata2#19", "file": "Map189.rvdata2", "path": "$.@events{4}.@pages[0].@list[2].@parameters[0][0]", "jp": "弱い敵", "cn": "弱小的敌人"}
+{"id": "Map189.rvdata2#20", "file": "Map189.rvdata2", "path": "$.@events{4}.@pages[0].@list[2].@parameters[0][1]", "jp": "強い敵", "cn": "强大的敌人"}
+{"id": "Map189.rvdata2#21", "file": "Map189.rvdata2", "path": "$.@events{4}.@pages[0].@list[2].@parameters[0][2]", "jp": "すごく強い敵", "cn": "非常强大的敌人"}
+{"id": "Map189.rvdata2#22", "file": "Map189.rvdata2", "path": "$.@events{4}.@pages[0].@list[3].@parameters[1]", "jp": "弱い敵", "cn": "弱小的敌人"}
+{"id": "Map189.rvdata2#23", "file": "Map189.rvdata2", "path": "$.@events{4}.@pages[0].@list[6].@parameters[1]", "jp": "強い敵", "cn": "强大的敌人"}
+{"id": "Map189.rvdata2#24", "file": "Map189.rvdata2", "path": "$.@events{4}.@pages[0].@list[8].@parameters[0][0]", "jp": "ミカエラ", "cn": "米迦艾拉"}
+{"id": "Map189.rvdata2#26", "file": "Map189.rvdata2", "path": "$.@events{4}.@pages[0].@list[9].@parameters[1]", "jp": "ミカエラ", "cn": "米迦艾拉"}
+{"id": "Map189.rvdata2#28", "file": "Map189.rvdata2", "path": "$.@events{4}.@pages[0].@list[31].@parameters[1]", "jp": "すごく強い敵", "cn": "非常强大的敌人"}
+{"id": "Map189.rvdata2#29", "file": "Map189.rvdata2", "path": "$.@events{4}.@pages[0].@list[33].@parameters[0][0]", "jp": "女神イリアス", "cn": "女神伊莉娅丝"}
+{"id": "Map189.rvdata2#30", "file": "Map189.rvdata2", "path": "$.@events{4}.@pages[0].@list[33].@parameters[0][1]", "jp": "邪神アリスフィーズ", "cn": "邪神爱丽丝菲兹"}
+{"id": "Map189.rvdata2#31", "file": "Map189.rvdata2", "path": "$.@events{4}.@pages[0].@list[33].@parameters[0][2]", "jp": "カオス", "cn": "混沌"}
+{"id": "Map189.rvdata2#32", "file": "Map189.rvdata2", "path": "$.@events{4}.@pages[0].@list[34].@parameters[1]", "jp": "女神イリアス", "cn": "女神伊莉娅丝"}
+{"id": "Map189.rvdata2#33", "file": "Map189.rvdata2", "path": "$.@events{4}.@pages[0].@list[44].@parameters[1]", "jp": "邪神アリスフィーズ", "cn": "邪神爱丽丝菲兹"}
+{"id": "Map189.rvdata2#34", "file": "Map189.rvdata2", "path": "$.@events{4}.@pages[0].@list[54].@parameters[1]", "jp": "カオス", "cn": "混沌"}
+{"id": "Map189.rvdata2#35", "file": "Map189.rvdata2", "path": "$.@events{5}.@pages[0].@list[2].@parameters[0]", "jp": "どうしたい？", "cn": "你想怎样？"}
+{"id": "Map189.rvdata2#36", "file": "Map189.rvdata2", "path": "$.@events{5}.@pages[0].@list[3].@parameters[0][0]", "jp": "レベル1アップ", "cn": "等级提升1级"}
+{"id": "Map189.rvdata2#37", "file": "Map189.rvdata2", "path": "$.@events{5}.@pages[0].@list[3].@parameters[0][1]", "jp": "職業レベル最大", "cn": "职业等级达到最大"}
+{"id": "Map189.rvdata2#38", "file": "Map189.rvdata2", "path": "$.@events{5}.@pages[0].@list[3].@parameters[0][2]", "jp": "種族レベル最大", "cn": "种族等级达到最大"}
+{"id": "Map189.rvdata2#39", "file": "Map189.rvdata2", "path": "$.@events{5}.@pages[0].@list[3].@parameters[0][3]", "jp": "種族変更", "cn": "种族变更"}
+{"id": "Map189.rvdata2#40", "file": "Map189.rvdata2", "path": "$.@events{5}.@pages[0].@list[4].@parameters[1]", "jp": "レベル1アップ", "cn": "等级提升1级"}
+{"id": "Map189.rvdata2#41", "file": "Map189.rvdata2", "path": "$.@events{5}.@pages[0].@list[6].@parameters[0]", "jp": "レベルを上げるわ", "cn": "提升等级"}
+{"id": "Map189.rvdata2#42", "file": "Map189.rvdata2", "path": "$.@events{5}.@pages[0].@list[9].@parameters[1]", "jp": "職業レベル最大", "cn": "职业等级达到最大"}
+{"id": "Map189.rvdata2#43", "file": "Map189.rvdata2", "path": "$.@events{5}.@pages[0].@list[11].@parameters[0]", "jp": "職業レベルを最大まで上げるわ", "cn": "将职业等级提升到最大"}
+{"id": "Map189.rvdata2#44", "file": "Map189.rvdata2", "path": "$.@events{5}.@pages[0].@list[14].@parameters[1]", "jp": "種族レベル最大", "cn": "种族等级达到最大"}
+{"id": "Map189.rvdata2#45", "file": "Map189.rvdata2", "path": "$.@events{5}.@pages[0].@list[16].@parameters[0]", "jp": "種族レベルを最大まで上げるわ", "cn": "将种族等级提升到最大"}
+{"id": "Map189.rvdata2#46", "file": "Map189.rvdata2", "path": "$.@events{5}.@pages[0].@list[19].@parameters[1]", "jp": "種族変更", "cn": "种族变更"}
+{"id": "Map189.rvdata2#47", "file": "Map189.rvdata2", "path": "$.@events{5}.@pages[0].@list[21].@parameters[0]", "jp": "誰を妖魔にするの？", "cn": "要妖魔化谁？"}
+{"id": "Map189.rvdata2#48", "file": "Map189.rvdata2", "path": "$.@events{12}.@pages[0].@list[0].@parameters[0][0]", "jp": "テキスト化", "cn": "文本化"}
+{"id": "Map189.rvdata2#49", "file": "Map189.rvdata2", "path": "$.@events{12}.@pages[0].@list[0].@parameters[0][1]", "jp": "再結合", "cn": "再结合"}
+{"id": "Map189.rvdata2#50", "file": "Map189.rvdata2", "path": "$.@events{12}.@pages[0].@list[0].@parameters[0][2]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map189.rvdata2#51", "file": "Map189.rvdata2", "path": "$.@events{12}.@pages[0].@list[1].@parameters[1]", "jp": "テキスト化", "cn": "文本化"}
+{"id": "Map189.rvdata2#52", "file": "Map189.rvdata2", "path": "$.@events{12}.@pages[0].@list[4].@parameters[1]", "jp": "再結合", "cn": "再结合"}
+{"id": "Map189.rvdata2#53", "file": "Map189.rvdata2", "path": "$.@events{12}.@pages[0].@list[7].@parameters[0]", "jp": "終了", "cn": "结束"}
+{"id": "Map189.rvdata2#54", "file": "Map189.rvdata2", "path": "$.@events{12}.@pages[0].@list[9].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map189.rvdata2#55", "file": "Map189.rvdata2", "path": "$.@events{1}.@pages[0].@list[2].@parameters[0]", "jp": "どうする？", "cn": "怎么办？"}
+{"id": "Map189.rvdata2#56", "file": "Map189.rvdata2", "path": "$.@events{1}.@pages[0].@list[3].@parameters[0][0]", "jp": "転職", "cn": "转职"}
+{"id": "Map189.rvdata2#57", "file": "Map189.rvdata2", "path": "$.@events{1}.@pages[0].@list[3].@parameters[0][1]", "jp": "パーティ編集", "cn": "队伍编辑"}
+{"id": "Map189.rvdata2#58", "file": "Map189.rvdata2", "path": "$.@events{1}.@pages[0].@list[4].@parameters[1]", "jp": "転職", "cn": "转职"}
+{"id": "Map189.rvdata2#59", "file": "Map189.rvdata2", "path": "$.@events{1}.@pages[0].@list[7].@parameters[1]", "jp": "パーティ編集", "cn": "队伍编辑"}
+{"id": "Map189.rvdata2#60", "file": "Map189.rvdata2", "path": "$.@events{6}.@pages[0].@list[1].@parameters[0]", "jp": "本編を開始します……", "cn": "开始正篇……"}
+{"id": "Map189.rvdata2#61", "file": "Map189.rvdata2", "path": "$.@events{8}.@pages[0].@list[1].@parameters[0]", "jp": "ボタン3を10回", "cn": "按钮3按10次"}
+{"id": "Map189.rvdata2#63", "file": "Map189.rvdata2", "path": "$.@events{8}.@pages[0].@list[9].@parameters[0]", "jp": "失敗", "cn": "失败"}
+{"id": "Map189.rvdata2#64", "file": "Map189.rvdata2", "path": "$.@events{9}.@pages[0].@list[1].@parameters[0]", "jp": "上、下、左、右、ボタン3", "cn": "上、下、左、右、按钮3"}
+{"id": "Map189.rvdata2#66", "file": "Map189.rvdata2", "path": "$.@events{9}.@pages[0].@list[9].@parameters[0]", "jp": "失敗", "cn": "失败"}
+{"id": "Map189.rvdata2#67", "file": "Map189.rvdata2", "path": "$.@display_name", "jp": "テスト島", "cn": "测试岛"}

@@ -1,0 +1,24 @@
+name: Translation Corpus Lint
+
+on:
+  push:
+    paths:
+      - "translations/**"
+      - "GLOSSARY.json"
+      - "tools/lint.py"
+  pull_request:
+    paths:
+      - "translations/**"
+      - "GLOSSARY.json"
+      - "tools/lint.py"
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run corpus lint
+        run: python tools/lint.py

@@ -1,0 +1,17 @@
+{"id": "Map067.rvdata2#0", "file": "Map067.rvdata2", "path": "$.@events{2}.@pages[0].@list[2].@parameters[0]", "jp": "宝箱には鍵が掛かっている……", "cn": "宝箱上挂着锁……"}
+{"id": "Map067.rvdata2#1", "file": "Map067.rvdata2", "path": "$.@events{2}.@pages[0].@list[8].@parameters[0]", "jp": "【ルカ】", "cn": "【鲁卡】"}
+{"id": "Map067.rvdata2#2", "file": "Map067.rvdata2", "path": "$.@events{2}.@pages[0].@list[9].@parameters[0]", "jp": "おかしいな、開かないや……", "cn": "奇怪，打不开……"}
+{"id": "Map067.rvdata2#3", "file": "Map067.rvdata2", "path": "$.@events{2}.@pages[0].@list[10].@parameters[0]", "jp": "魔力か何かで二重に施錠されてるみたいだね。", "cn": "好像是用魔力or其他什么双重锁住了。"}
+{"id": "Map067.rvdata2#4", "file": "Map067.rvdata2", "path": "$.@events{2}.@pages[0].@list[12].@parameters[0]", "jp": "この宝箱を開けることができないようだ。", "cn": "似乎无法打开这个宝箱。"}
+{"id": "Map067.rvdata2#5", "file": "Map067.rvdata2", "path": "$.@events{2}.@pages[0].@list[13].@parameters[0]", "jp": "今は、諦めるしかない……", "cn": "现在，只能放弃了……"}
+{"id": "Map067.rvdata2#6", "file": "Map067.rvdata2", "path": "$.@events{2}.@pages[0].@list[19].@parameters[0]", "jp": "【ルカ】", "cn": "【鲁卡】"}
+{"id": "Map067.rvdata2#7", "file": "Map067.rvdata2", "path": "$.@events{2}.@pages[0].@list[20].@parameters[0]", "jp": "おかしいな、開かないや……", "cn": "奇怪，打不开……"}
+{"id": "Map067.rvdata2#8", "file": "Map067.rvdata2", "path": "$.@events{2}.@pages[0].@list[21].@parameters[0]", "jp": "魔力か何かで二重に施錠されてるみたいだね。", "cn": "好像是用魔力or其他什么双重锁住了。"}
+{"id": "Map067.rvdata2#9", "file": "Map067.rvdata2", "path": "$.@events{2}.@pages[0].@list[23].@parameters[0]", "jp": "この宝箱を開けることができないようだ。", "cn": "似乎无法打开这个宝箱。"}
+{"id": "Map067.rvdata2#10", "file": "Map067.rvdata2", "path": "$.@events{2}.@pages[0].@list[24].@parameters[0]", "jp": "今は、諦めるしかない……", "cn": "现在，只能放弃了……"}
+{"id": "Map067.rvdata2#11", "file": "Map067.rvdata2", "path": "$.@events{2}.@pages[0].@list[40].@parameters[0]", "jp": "【ルカ】", "cn": "【鲁卡】"}
+{"id": "Map067.rvdata2#12", "file": "Map067.rvdata2", "path": "$.@events{2}.@pages[0].@list[41].@parameters[0]", "jp": "あったぞ、からくり人形の糸だ！", "cn": "找到了，机关人偶的线！"}
+{"id": "Map067.rvdata2#13", "file": "Map067.rvdata2", "path": "$.@events{2}.@pages[0].@list[42].@parameters[0]", "jp": "これをクロムに持っていってあげればいいんだね。", "cn": "把这个带给库洛姆就行了，对吧。"}
+{"id": "Map067.rvdata2#14", "file": "Map067.rvdata2", "path": "$.@events{3}.@pages[0].@list[2].@parameters[0]", "jp": "宝箱には鍵が掛かっている……", "cn": "宝箱上挂着锁……"}
+{"id": "Map067.rvdata2#15", "file": "Map067.rvdata2", "path": "$.@events{4}.@pages[0].@list[2].@parameters[0]", "jp": "宝箱には鍵が掛かっている……", "cn": "宝箱上挂着锁……"}
+{"id": "Map067.rvdata2#16", "file": "Map067.rvdata2", "path": "$.@display_name", "jp": "求道者の洞窟 B3F", "cn": "求道者洞窟 B3F"}

@@ -1,0 +1,16 @@
+{"id": "Map305.rvdata2#0", "file": "Map305.rvdata2", "path": "$.@events{11}.@pages[0].@list[2].@parameters[0]", "jp": "【ソニア】", "cn": "【索尼娅】"}
+{"id": "Map305.rvdata2#1", "file": "Map305.rvdata2", "path": "$.@events{11}.@pages[0].@list[3].@parameters[0]", "jp": "キレイ……これが、虹の結晶ね。", "cn": "好漂亮……这就是虹之结晶啊。"}
+{"id": "Map305.rvdata2#2", "file": "Map305.rvdata2", "path": "$.@events{11}.@pages[0].@list[7].@parameters[0]", "jp": "【ルカ】", "cn": "【鲁卡】"}
+{"id": "Map305.rvdata2#3", "file": "Map305.rvdata2", "path": "$.@events{11}.@pages[0].@list[8].@parameters[0]", "jp": "すごく綺麗だな……これが虹の結晶か。", "cn": "非常漂亮……这就是虹之结晶吗。"}
+{"id": "Map305.rvdata2#4", "file": "Map305.rvdata2", "path": "$.@events{11}.@pages[0].@list[13].@parameters[0]", "jp": "【カサンドラ】", "cn": "【卡桑德拉】"}
+{"id": "Map305.rvdata2#5", "file": "Map305.rvdata2", "path": "$.@events{11}.@pages[0].@list[14].@parameters[0]", "jp": "うふふっ、宝石として身につけたいくらい……", "cn": "呵呵，真想作为宝石佩戴……"}
+{"id": "Map305.rvdata2#6", "file": "Map305.rvdata2", "path": "$.@events{11}.@pages[0].@list[15].@parameters[0]", "jp": "少しだけ、私に譲ってくれませんか？", "cn": "能稍微让给我一点吗？"}
+{"id": "Map305.rvdata2#7", "file": "Map305.rvdata2", "path": "$.@events{11}.@pages[0].@list[23].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map305.rvdata2#8", "file": "Map305.rvdata2", "path": "$.@events{11}.@pages[0].@list[24].@parameters[0]", "jp": "これがあれば、エルフの鍛冶に虹の武具を造ってもらえるな。", "cn": "有了这个，就能让精灵锻造师打造虹制装备了。"}
+{"id": "Map305.rvdata2#9", "file": "Map305.rvdata2", "path": "$.@events{11}.@pages[0].@list[25].@parameters[0]", "jp": "オリハルコン製よりも優れた装備品は、大いに助けになるだろう。", "cn": "比奥利哈钢制还要优秀的装备，一定会大有帮助。"}
+{"id": "Map305.rvdata2#10", "file": "Map305.rvdata2", "path": "$.@events{11}.@pages[0].@list[30].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map305.rvdata2#11", "file": "Map305.rvdata2", "path": "$.@events{11}.@pages[0].@list[31].@parameters[0]", "jp": "これがあれば、エルフの鍛冶に虹の武具を造ってもらえますね。", "cn": "有了这个，就能让精灵锻造师打造虹制装备了。"}
+{"id": "Map305.rvdata2#12", "file": "Map305.rvdata2", "path": "$.@events{11}.@pages[0].@list[32].@parameters[0]", "jp": "オリハルコン製よりも優れた装備品は、冒険の助けとなるでしょう。", "cn": "比奥利哈钢制还要优秀的装备，会成为冒险的助力吧。"}
+{"id": "Map305.rvdata2#13", "file": "Map305.rvdata2", "path": "$.@events{15}.@pages[0].@list[2].@parameters[0]", "jp": "宝箱には鍵が掛かっている……", "cn": "宝箱上挂着锁……"}
+{"id": "Map305.rvdata2#14", "file": "Map305.rvdata2", "path": "$.@events{12}.@pages[0].@list[2].@parameters[0]", "jp": "宝箱には鍵が掛かっている……", "cn": "宝箱上挂着锁……"}
+{"id": "Map305.rvdata2#15", "file": "Map305.rvdata2", "path": "$.@display_name", "jp": "世界樹 2F", "cn": "世界树 2F"}

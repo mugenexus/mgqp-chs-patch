@@ -1,0 +1,43 @@
+{"id": "Map203.rvdata2#0", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[0].@list[4].@parameters[0]", "jp": "【ソニア】", "cn": "【索尼娅】"}
+{"id": "Map203.rvdata2#1", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[0].@list[5].@parameters[0]", "jp": "ねぇ、やっぱり行くのやめない……？", "cn": "呐，果然还是不要去了吧……？"}
+{"id": "Map203.rvdata2#2", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[0].@list[6].@parameters[0]", "jp": "この先、絶対に危ないよ……", "cn": "前面，绝对很危险……"}
+{"id": "Map203.rvdata2#3", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[0].@list[8].@parameters[0]", "jp": "【ルカ】", "cn": "【鲁卡】"}
+{"id": "Map203.rvdata2#4", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[0].@list[9].@parameters[0]", "jp": "何が起きているか、確認しなきゃ駄目だよ。", "cn": "必须确认发生了什么。"}
+{"id": "Map203.rvdata2#5", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[0].@list[10].@parameters[0]", "jp": "ここで引き返せないなんて、ソニアも分かってるだろ？", "cn": "索尼娅也知道，我们不能在这里回头吧？"}
+{"id": "Map203.rvdata2#6", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[0].@list[15].@parameters[0]", "jp": "【ヌルコ】", "cn": "【黏黏子】"}
+{"id": "Map203.rvdata2#7", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[0].@list[16].@parameters[0]", "jp": "きゅー！　きゅきゅきゅー！", "cn": "啾！　啾啾啾！"}
+{"id": "Map203.rvdata2#8", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[0].@list[21].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map203.rvdata2#9", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[0].@list[22].@parameters[0]", "jp": "さあ、行くぞ。", "cn": "好了，出发吧。"}
+{"id": "Map203.rvdata2#10", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[0].@list[23].@parameters[0]", "jp": "この先で何が待ち受けているか、この目で見るのみだ！", "cn": "前面有什么在等着，只能亲眼去看了！"}
+{"id": "Map203.rvdata2#11", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[0].@list[28].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map203.rvdata2#12", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[0].@list[29].@parameters[0]", "jp": "さあ、行きましょう。", "cn": "好了，出发吧。"}
+{"id": "Map203.rvdata2#13", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[0].@list[30].@parameters[0]", "jp": "この先で何が起きているのか、確認せねばなりません。", "cn": "必须确认前面发生了什么。"}
+{"id": "Map203.rvdata2#14", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[1].@list[1].@parameters[0]", "jp": "魔法陣は反応しない。", "cn": "魔法阵没有反应。"}
+{"id": "Map203.rvdata2#15", "file": "Map203.rvdata2", "path": "$.@events{1}.@pages[1].@list[2].@parameters[0]", "jp": "あの並行世界はすでに存在しないようだ……", "cn": "那个平行世界似乎已经不存在了……"}
+{"id": "Map203.rvdata2#16", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[3].@parameters[0]", "jp": "【ソニア】", "cn": "【索尼娅】"}
+{"id": "Map203.rvdata2#17", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[4].@parameters[0]", "jp": "ここは、いつものアレよね。", "cn": "这里，是平常的那个地方吧。"}
+{"id": "Map203.rvdata2#18", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[5].@parameters[0]", "jp": "私達の世界と、並行世界を繋ぐトンネルみたいなところ……", "cn": "连接我们世界和那个平行世界的隧道一样的地方……"}
+{"id": "Map203.rvdata2#19", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[9].@parameters[0]", "jp": "【ルカ】", "cn": "【鲁卡】"}
+{"id": "Map203.rvdata2#20", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[10].@parameters[0]", "jp": "ここは、いつものやつだね。", "cn": "这里，是平常的那个地方。"}
+{"id": "Map203.rvdata2#21", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[11].@parameters[0]", "jp": "私達の世界と、並行世界を繋ぐトンネルみたいなところ……", "cn": "连接我们世界和那个平行世界的隧道一样的地方……"}
+{"id": "Map203.rvdata2#22", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[16].@parameters[0]", "jp": "【プロメスティン】", "cn": "【普罗米斯汀】"}
+{"id": "Map203.rvdata2#23", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[17].@parameters[0]", "jp": "並行世界との断層だと推測できますが……", "cn": "推测是平行世界的断层……"}
+{"id": "Map203.rvdata2#24", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[18].@parameters[0]", "jp": "これ自体が別の空間のようにも思えます。", "cn": "这里本身也像是另一个空间。"}
+{"id": "Map203.rvdata2#25", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[23].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map203.rvdata2#26", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[24].@parameters[0]", "jp": "この空間も、不明な事ばかりだが……", "cn": "这个空间也有很多不明之处……"}
+{"id": "Map203.rvdata2#27", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[25].@parameters[0]", "jp": "とりあえず今は進むぞ。", "cn": "总之现在先前进吧。"}
+{"id": "Map203.rvdata2#28", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[30].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map203.rvdata2#29", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[31].@parameters[0]", "jp": "この空間も、詳細はまったくの謎ですね。", "cn": "这个空间，详细情况也完全是个谜呢。"}
+{"id": "Map203.rvdata2#30", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[32].@parameters[0]", "jp": "空間と空間の隔壁のようなものでしょうか……", "cn": "像是空间与空间的隔墙一样的东西吧……"}
+{"id": "Map203.rvdata2#31", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[34].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map203.rvdata2#32", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[35].@parameters[0]", "jp": "……とりあえず、今は先に進みましょう。", "cn": "……总之，现在先往前走吧。"}
+{"id": "Map203.rvdata2#33", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[39].@parameters[0]", "jp": "【ルカ】", "cn": "【鲁卡】"}
+{"id": "Map203.rvdata2#34", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[40].@parameters[0]", "jp": "（やっぱりここ、どこかで見た気が……", "cn": "（果然这里，总觉得在哪里见过……"}
+{"id": "Map203.rvdata2#35", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[41].@parameters[0]", "jp": "　タルタロスの中じゃなく、もっと別の……）", "cn": "　不是在塔尔塔洛斯里，而是其它更……）"}
+{"id": "Map203.rvdata2#36", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[44].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map203.rvdata2#37", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[45].@parameters[0]", "jp": "何を立ち止まっている？　ほら、行くぞ。", "cn": "你在发什么呆？　快，走吧。"}
+{"id": "Map203.rvdata2#38", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[50].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map203.rvdata2#39", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[51].@parameters[0]", "jp": "何をぼんやりしているのです？　さあ、行きましょう。", "cn": "你在发什么呆呢？　快，走吧。"}
+{"id": "Map203.rvdata2#40", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[55].@parameters[0]", "jp": "【ルカ】", "cn": "【鲁卡】"}
+{"id": "Map203.rvdata2#41", "file": "Map203.rvdata2", "path": "$.@events{5}.@pages[0].@list[56].@parameters[0]", "jp": "あっ、うん……", "cn": "啊，嗯……"}
+{"id": "Map203.rvdata2#42", "file": "Map203.rvdata2", "path": "$.@display_name", "jp": "混沌の回廊", "cn": "混沌回廊"}

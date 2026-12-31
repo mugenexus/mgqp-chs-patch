@@ -1,0 +1,7 @@
+{"id": "Map169.rvdata2#0", "file": "Map169.rvdata2", "path": "$.@events{5}.@pages[0].@list[3].@parameters[0]", "jp": "【ラディオ】", "cn": "【拉迪奥】"}
+{"id": "Map169.rvdata2#1", "file": "Map169.rvdata2", "path": "$.@events{5}.@pages[0].@list[4].@parameters[0]", "jp": "この階段を上がってくダサい……", "cn": "请从这上楼……"}
+{"id": "Map169.rvdata2#2", "file": "Map169.rvdata2", "path": "$.@events{5}.@pages[0].@list[5].@parameters[0]", "jp": "マスターは最上階にイマす……", "cn": "主人在最上层……"}
+{"id": "Map169.rvdata2#3", "file": "Map169.rvdata2", "path": "$.@events{5}.@pages[0].@list[8].@parameters[0]", "jp": "【ヒルデ】", "cn": "【希尔德】"}
+{"id": "Map169.rvdata2#4", "file": "Map169.rvdata2", "path": "$.@events{5}.@pages[0].@list[9].@parameters[0]", "jp": "マスター……", "cn": "主人……"}
+{"id": "Map169.rvdata2#5", "file": "Map169.rvdata2", "path": "$.@events{5}.@pages[0].@list[10].@parameters[0]", "jp": "ヒルデのマスター以外に、マスターがいるの……？", "cn": "除了希尔德的主人之外，还有其他主人吗……？"}
+{"id": "Map169.rvdata2#6", "file": "Map169.rvdata2", "path": "$.@display_name", "jp": "管理者の塔 1F", "cn": "管理者之塔 1F"}

@@ -1,0 +1,14 @@
+{"id": "Map266.rvdata2#0", "file": "Map266.rvdata2", "path": "$.@events{6}.@pages[0].@list[2].@parameters[0]", "jp": "宝箱には鍵が掛かっている……", "cn": "宝箱上挂着锁……"}
+{"id": "Map266.rvdata2#1", "file": "Map266.rvdata2", "path": "$.@events{12}.@pages[0].@list[3].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map266.rvdata2#2", "file": "Map266.rvdata2", "path": "$.@events{12}.@pages[0].@list[4].@parameters[0]", "jp": "この洞窟には、何があるのだ……？", "cn": "这个洞窟里，到底有什么……？"}
+{"id": "Map266.rvdata2#3", "file": "Map266.rvdata2", "path": "$.@events{12}.@pages[0].@list[5].@parameters[0]", "jp": "近くのゴルドポートあたりで聞けば、何か分かるかもな。", "cn": "在附近的戈尔德港附近打听一下，或许能知道些什么。"}
+{"id": "Map266.rvdata2#4", "file": "Map266.rvdata2", "path": "$.@events{12}.@pages[0].@list[10].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map266.rvdata2#5", "file": "Map266.rvdata2", "path": "$.@events{12}.@pages[0].@list[11].@parameters[0]", "jp": "この洞窟では、確かアレが……ど忘れしました。", "cn": "在这个洞窟里，确实有那个……我一时想不起来了。"}
+{"id": "Map266.rvdata2#6", "file": "Map266.rvdata2", "path": "$.@events{12}.@pages[0].@list[12].@parameters[0]", "jp": "近くのゴルドポートで聞いてみましょう。", "cn": "去附近的戈尔德港打听一下吧。"}
+{"id": "Map266.rvdata2#7", "file": "Map266.rvdata2", "path": "$.@events{12}.@pages[2].@list[3].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map266.rvdata2#8", "file": "Map266.rvdata2", "path": "$.@events{12}.@pages[2].@list[4].@parameters[0]", "jp": "ここが、オリハルコンの鉱石が採れる溶岩鉱窟か。", "cn": "这里就是能采集到奥利哈钢矿石的熔岩矿窟吗。"}
+{"id": "Map266.rvdata2#9", "file": "Map266.rvdata2", "path": "$.@events{12}.@pages[2].@list[5].@parameters[0]", "jp": "さっそく入手し、オリハルコン装備を揃えるのだ。", "cn": "马上入手，收集奥利哈钢装备吧。"}
+{"id": "Map266.rvdata2#10", "file": "Map266.rvdata2", "path": "$.@events{12}.@pages[2].@list[10].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map266.rvdata2#11", "file": "Map266.rvdata2", "path": "$.@events{12}.@pages[2].@list[11].@parameters[0]", "jp": "ここが、オリハルコンの鉱石が採れる溶岩鉱窟です。", "cn": "这里就是能采集到奥利哈钢矿石的熔岩矿窟。"}
+{"id": "Map266.rvdata2#12", "file": "Map266.rvdata2", "path": "$.@events{12}.@pages[2].@list[12].@parameters[0]", "jp": "さっそく入手し、オリハルコン装備を揃えましょう。", "cn": "马上入手，收集奥利哈钢装备吧。"}
+{"id": "Map266.rvdata2#13", "file": "Map266.rvdata2", "path": "$.@display_name", "jp": "溶岩鉱窟 1F", "cn": "熔岩矿窟 1F"}

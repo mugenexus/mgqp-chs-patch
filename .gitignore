@@ -1,0 +1,27 @@
+# Game binaries & local workdirs (never commit to Git)
+Data/
+Data_JP/
+Data_MTool_BAK/
+*.rvdata2
+*.rgss3a
+*.rgss3a.bak
+
+# Build artifacts (upload to GitHub Releases instead)
+dist/
+build/
+*.zip
+*.7z
+*.tar.xz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

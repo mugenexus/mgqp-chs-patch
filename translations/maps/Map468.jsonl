@@ -1,0 +1,220 @@
+{"id": "Map468.rvdata2#7", "file": "Map468.rvdata2", "path": "$.@events{17}.@pages[0].@list[2].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map468.rvdata2#8", "file": "Map468.rvdata2", "path": "$.@events{17}.@pages[0].@list[3].@parameters[0]", "jp": "どこへ行くつもりだ？", "cn": "你要去哪里？"}
+{"id": "Map468.rvdata2#9", "file": "Map468.rvdata2", "path": "$.@events{17}.@pages[0].@list[4].@parameters[0]", "jp": "今は一刻も早く、城の外に脱出するぞ！", "cn": "现在必须尽快逃出城外！"}
+{"id": "Map468.rvdata2#10", "file": "Map468.rvdata2", "path": "$.@events{20}.@pages[0].@list[1].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map468.rvdata2#11", "file": "Map468.rvdata2", "path": "$.@events{20}.@pages[0].@list[2].@parameters[0]", "jp": "どこに行くのですか！？", "cn": "要去哪里！？"}
+{"id": "Map468.rvdata2#12", "file": "Map468.rvdata2", "path": "$.@events{20}.@pages[0].@list[3].@parameters[0]", "jp": "正門から出て、ガルダを呼ぶのです！！", "cn": "从正门出去，呼叫加鲁达！！"}
+{"id": "Map468.rvdata2#13", "file": "Map468.rvdata2", "path": "$.@events{40}.@pages[0].@list[1].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#14", "file": "Map468.rvdata2", "path": "$.@events{40}.@pages[0].@list[2].@parameters[0]", "jp": "一泊いくら？　あたしも泊めてよ～。", "cn": "住一晚多少钱？　我也想住～。"}
+{"id": "Map468.rvdata2#15", "file": "Map468.rvdata2", "path": "$.@events{40}.@pages[0].@list[4].@parameters[0]", "jp": "【プチ】", "cn": "【普蒂】"}
+{"id": "Map468.rvdata2#16", "file": "Map468.rvdata2", "path": "$.@events{40}.@pages[0].@list[5].@parameters[0]", "jp": "宿泊お断り！　出てって！", "cn": "拒绝住宿！　出去！"}
+{"id": "Map468.rvdata2#17", "file": "Map468.rvdata2", "path": "$.@events{41}.@pages[0].@list[1].@parameters[0]", "jp": "【ヴァニラ】", "cn": "【瓦尼拉】"}
+{"id": "Map468.rvdata2#18", "file": "Map468.rvdata2", "path": "$.@events{41}.@pages[0].@list[2].@parameters[0]", "jp": "我の店に近寄るな！", "cn": "别靠近我的店！"}
+{"id": "Map468.rvdata2#19", "file": "Map468.rvdata2", "path": "$.@events{41}.@pages[0].@list[4].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#20", "file": "Map468.rvdata2", "path": "$.@events{41}.@pages[0].@list[5].@parameters[0]", "jp": "客の選り好みは良くないよ～！", "cn": "挑客人可不好哦～！"}
+{"id": "Map468.rvdata2#21", "file": "Map468.rvdata2", "path": "$.@events{41}.@pages[0].@list[6].@parameters[0]", "jp": "君達の命、いくらで売ってくれるの？", "cn": "你们的命，值多少钱？"}
+{"id": "Map468.rvdata2#22", "file": "Map468.rvdata2", "path": "$.@events{42}.@pages[0].@list[1].@parameters[0]", "jp": "【パピ】", "cn": "【帕皮】"}
+{"id": "Map468.rvdata2#23", "file": "Map468.rvdata2", "path": "$.@events{42}.@pages[0].@list[2].@parameters[0]", "jp": "なんなのだ！　どうなってるのだ！？", "cn": "搞什么啊！　到底怎么回事！？"}
+{"id": "Map468.rvdata2#24", "file": "Map468.rvdata2", "path": "$.@events{42}.@pages[0].@list[8].@parameters[0]", "jp": "【ミニ】", "cn": "【米妮】"}
+{"id": "Map468.rvdata2#25", "file": "Map468.rvdata2", "path": "$.@events{42}.@pages[0].@list[9].@parameters[0]", "jp": "ウサギがいっぱいやって来たぞ～！", "cn": "好多兔子冲过来了～！"}
+{"id": "Map468.rvdata2#26", "file": "Map468.rvdata2", "path": "$.@events{42}.@pages[0].@list[10].@parameters[0]", "jp": "新しい仲間じゃないよな！？", "cn": "不是新伙伴吧！？"}
+{"id": "Map468.rvdata2#27", "file": "Map468.rvdata2", "path": "$.@events{42}.@pages[0].@list[16].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#28", "file": "Map468.rvdata2", "path": "$.@events{42}.@pages[0].@list[17].@parameters[0]", "jp": "なんとアピロ・ラゴスが起き上がって、", "cn": "阿皮洛・拉戈斯站了起来，"}
+{"id": "Map468.rvdata2#29", "file": "Map468.rvdata2", "path": "$.@events{42}.@pages[0].@list[18].@parameters[0]", "jp": "仲間になりたそうにこちらを見ている！", "cn": "好像很想加入我们，正看着这边！"}
+{"id": "Map468.rvdata2#30", "file": "Map468.rvdata2", "path": "$.@events{42}.@pages[0].@list[20].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#31", "file": "Map468.rvdata2", "path": "$.@events{42}.@pages[0].@list[21].@parameters[0]", "jp": "なんてね～♪", "cn": "开玩笑的～♪"}
+{"id": "Map468.rvdata2#32", "file": "Map468.rvdata2", "path": "$.@events{27}.@pages[0].@list[1].@parameters[0]", "jp": "【ゴブ】", "cn": "【葛布】"}
+{"id": "Map468.rvdata2#33", "file": "Map468.rvdata2", "path": "$.@events{27}.@pages[0].@list[2].@parameters[0]", "jp": "このぉっ！　あっち行けっ！", "cn": "你这家伙！　滚开！"}
+{"id": "Map468.rvdata2#34", "file": "Map468.rvdata2", "path": "$.@events{27}.@pages[0].@list[4].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#35", "file": "Map468.rvdata2", "path": "$.@events{27}.@pages[0].@list[5].@parameters[0]", "jp": "遊んでよ、子鬼ちゃ～ん♪", "cn": "来玩吧，小鬼♪"}
+{"id": "Map468.rvdata2#36", "file": "Map468.rvdata2", "path": "$.@events{32}.@pages[0].@list[1].@parameters[0]", "jp": "【パピ】", "cn": "【帕皮】"}
+{"id": "Map468.rvdata2#37", "file": "Map468.rvdata2", "path": "$.@events{32}.@pages[0].@list[2].@parameters[0]", "jp": "なんなのだ！　どうなってるのだ！？", "cn": "搞什么啊！　到底怎么回事！？"}
+{"id": "Map468.rvdata2#38", "file": "Map468.rvdata2", "path": "$.@events{32}.@pages[0].@list[8].@parameters[0]", "jp": "【ミニ】", "cn": "【米妮】"}
+{"id": "Map468.rvdata2#39", "file": "Map468.rvdata2", "path": "$.@events{32}.@pages[0].@list[9].@parameters[0]", "jp": "ウサギがいっぱいやって来たぞ～！", "cn": "好多兔子冲过来了～！"}
+{"id": "Map468.rvdata2#40", "file": "Map468.rvdata2", "path": "$.@events{32}.@pages[0].@list[10].@parameters[0]", "jp": "新しい仲間じゃないよな！？", "cn": "不是新伙伴吧！？"}
+{"id": "Map468.rvdata2#41", "file": "Map468.rvdata2", "path": "$.@events{32}.@pages[0].@list[16].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#42", "file": "Map468.rvdata2", "path": "$.@events{32}.@pages[0].@list[17].@parameters[0]", "jp": "なんとアピロ・ラゴスが起き上がって、", "cn": "阿皮洛・拉戈斯站了起来，"}
+{"id": "Map468.rvdata2#43", "file": "Map468.rvdata2", "path": "$.@events{32}.@pages[0].@list[18].@parameters[0]", "jp": "仲間になりたそうにこちらを見ている！", "cn": "好像很想加入我们，正看着这边！"}
+{"id": "Map468.rvdata2#44", "file": "Map468.rvdata2", "path": "$.@events{32}.@pages[0].@list[20].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#45", "file": "Map468.rvdata2", "path": "$.@events{32}.@pages[0].@list[21].@parameters[0]", "jp": "なんてね～♪", "cn": "开玩笑的～♪"}
+{"id": "Map468.rvdata2#46", "file": "Map468.rvdata2", "path": "$.@events{33}.@pages[0].@list[1].@parameters[0]", "jp": "【ヌルコ】", "cn": "【黏黏子】"}
+{"id": "Map468.rvdata2#47", "file": "Map468.rvdata2", "path": "$.@events{33}.@pages[0].@list[2].@parameters[0]", "jp": "きゅきゅきゅ～～！！", "cn": "啾啾啾～～！！"}
+{"id": "Map468.rvdata2#48", "file": "Map468.rvdata2", "path": "$.@events{33}.@pages[0].@list[4].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#49", "file": "Map468.rvdata2", "path": "$.@events{33}.@pages[0].@list[5].@parameters[0]", "jp": "君は、こっち側だろ？", "cn": "你，是这边的人吧？"}
+{"id": "Map468.rvdata2#50", "file": "Map468.rvdata2", "path": "$.@events{33}.@pages[0].@list[6].@parameters[0]", "jp": "なんでジャマするのさ……", "cn": "为什么要妨碍我……"}
+{"id": "Map468.rvdata2#51", "file": "Map468.rvdata2", "path": "$.@events{33}.@pages[0].@list[8].@parameters[0]", "jp": "【ヌルコ】", "cn": "【黏黏子】"}
+{"id": "Map468.rvdata2#52", "file": "Map468.rvdata2", "path": "$.@events{33}.@pages[0].@list[9].@parameters[0]", "jp": "きゅ！　きゅきゅきゅきゅ～！！", "cn": "啾！　啾啾啾啾～！！"}
+{"id": "Map468.rvdata2#53", "file": "Map468.rvdata2", "path": "$.@events{33}.@pages[0].@list[11].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#54", "file": "Map468.rvdata2", "path": "$.@events{33}.@pages[0].@list[12].@parameters[0]", "jp": "はいはい……じゃあ、ここで消えてよ。", "cn": "好好……那就，在这里消失吧。"}
+{"id": "Map468.rvdata2#55", "file": "Map468.rvdata2", "path": "$.@events{25}.@pages[0].@list[1].@parameters[0]", "jp": "【プロメスティン】", "cn": "【普罗米斯汀】"}
+{"id": "Map468.rvdata2#56", "file": "Map468.rvdata2", "path": "$.@events{25}.@pages[0].@list[2].@parameters[0]", "jp": "現状では、逆転不能です！", "cn": "现在，已经无法逆转了！"}
+{"id": "Map468.rvdata2#57", "file": "Map468.rvdata2", "path": "$.@events{25}.@pages[0].@list[3].@parameters[0]", "jp": "あなた達だけでも、撤退を！", "cn": "你们至少，撤退吧！"}
+{"id": "Map468.rvdata2#58", "file": "Map468.rvdata2", "path": "$.@events{25}.@pages[0].@list[9].@parameters[0]", "jp": "【ライム】", "cn": "【莱姆】"}
+{"id": "Map468.rvdata2#59", "file": "Map468.rvdata2", "path": "$.@events{25}.@pages[0].@list[10].@parameters[0]", "jp": "あとで助けにきてね～！", "cn": "待会儿再来救你们～！"}
+{"id": "Map468.rvdata2#60", "file": "Map468.rvdata2", "path": "$.@events{25}.@pages[0].@list[16].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#61", "file": "Map468.rvdata2", "path": "$.@events{25}.@pages[0].@list[17].@parameters[0]", "jp": "無理無理無理……もう、逃げることさえ出来ないのさ！", "cn": "不行不行不行……已经，连逃跑都做不到了！"}
+{"id": "Map468.rvdata2#62", "file": "Map468.rvdata2", "path": "$.@events{28}.@pages[0].@list[1].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#63", "file": "Map468.rvdata2", "path": "$.@events{28}.@pages[0].@list[2].@parameters[0]", "jp": "ほ～ら、がんばれ小悪魔～！", "cn": "看吧，加油吧小恶魔～！"}
+{"id": "Map468.rvdata2#64", "file": "Map468.rvdata2", "path": "$.@events{28}.@pages[0].@list[4].@parameters[0]", "jp": "【ラミ】", "cn": "【拉米】"}
+{"id": "Map468.rvdata2#65", "file": "Map468.rvdata2", "path": "$.@events{28}.@pages[0].@list[5].@parameters[0]", "jp": "あたしだって、ルカの仲間なんだから！", "cn": "我也是，鲁卡的伙伴啊！"}
+{"id": "Map468.rvdata2#66", "file": "Map468.rvdata2", "path": "$.@events{28}.@pages[0].@list[11].@parameters[0]", "jp": "【ルミ】", "cn": "【露米】"}
+{"id": "Map468.rvdata2#67", "file": "Map468.rvdata2", "path": "$.@events{28}.@pages[0].@list[12].@parameters[0]", "jp": "戦うよ……！", "cn": "要战斗了……！"}
+{"id": "Map468.rvdata2#68", "file": "Map468.rvdata2", "path": "$.@events{28}.@pages[0].@list[22].@parameters[0]", "jp": "【レミ】", "cn": "【蕾米】"}
+{"id": "Map468.rvdata2#69", "file": "Map468.rvdata2", "path": "$.@events{28}.@pages[0].@list[23].@parameters[0]", "jp": "負けない……", "cn": "不会输的……"}
+{"id": "Map468.rvdata2#70", "file": "Map468.rvdata2", "path": "$.@events{30}.@pages[0].@list[1].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#71", "file": "Map468.rvdata2", "path": "$.@events{30}.@pages[0].@list[2].@parameters[0]", "jp": "ほ～ら、がんばれ小悪魔～！", "cn": "看吧，加油吧小恶魔～！"}
+{"id": "Map468.rvdata2#72", "file": "Map468.rvdata2", "path": "$.@events{30}.@pages[0].@list[4].@parameters[0]", "jp": "【ラミ】", "cn": "【拉米】"}
+{"id": "Map468.rvdata2#73", "file": "Map468.rvdata2", "path": "$.@events{30}.@pages[0].@list[5].@parameters[0]", "jp": "あたしだって、ルカの仲間なんだから！", "cn": "我也是，鲁卡的伙伴啊！"}
+{"id": "Map468.rvdata2#74", "file": "Map468.rvdata2", "path": "$.@events{30}.@pages[0].@list[11].@parameters[0]", "jp": "【ルミ】", "cn": "【露米】"}
+{"id": "Map468.rvdata2#75", "file": "Map468.rvdata2", "path": "$.@events{30}.@pages[0].@list[12].@parameters[0]", "jp": "戦うよ……！", "cn": "要战斗了……！"}
+{"id": "Map468.rvdata2#76", "file": "Map468.rvdata2", "path": "$.@events{30}.@pages[0].@list[22].@parameters[0]", "jp": "【レミ】", "cn": "【蕾米】"}
+{"id": "Map468.rvdata2#77", "file": "Map468.rvdata2", "path": "$.@events{30}.@pages[0].@list[23].@parameters[0]", "jp": "負けない……", "cn": "不会输的……"}
+{"id": "Map468.rvdata2#78", "file": "Map468.rvdata2", "path": "$.@events{31}.@pages[0].@list[1].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#79", "file": "Map468.rvdata2", "path": "$.@events{31}.@pages[0].@list[2].@parameters[0]", "jp": "ほ～ら、がんばれ小悪魔～！", "cn": "看吧，加油吧小恶魔～！"}
+{"id": "Map468.rvdata2#80", "file": "Map468.rvdata2", "path": "$.@events{31}.@pages[0].@list[4].@parameters[0]", "jp": "【ラミ】", "cn": "【拉米】"}
+{"id": "Map468.rvdata2#81", "file": "Map468.rvdata2", "path": "$.@events{31}.@pages[0].@list[5].@parameters[0]", "jp": "あたしだって、ルカの仲間なんだから！", "cn": "我也是，鲁卡的伙伴啊！"}
+{"id": "Map468.rvdata2#82", "file": "Map468.rvdata2", "path": "$.@events{31}.@pages[0].@list[11].@parameters[0]", "jp": "【ルミ】", "cn": "【露米】"}
+{"id": "Map468.rvdata2#83", "file": "Map468.rvdata2", "path": "$.@events{31}.@pages[0].@list[12].@parameters[0]", "jp": "戦うよ……！", "cn": "要战斗了……！"}
+{"id": "Map468.rvdata2#84", "file": "Map468.rvdata2", "path": "$.@events{31}.@pages[0].@list[22].@parameters[0]", "jp": "【レミ】", "cn": "【蕾米】"}
+{"id": "Map468.rvdata2#85", "file": "Map468.rvdata2", "path": "$.@events{31}.@pages[0].@list[23].@parameters[0]", "jp": "負けない……", "cn": "不会输的……"}
+{"id": "Map468.rvdata2#86", "file": "Map468.rvdata2", "path": "$.@events{34}.@pages[0].@list[1].@parameters[0]", "jp": "【きつね】", "cn": "【狐狸】"}
+{"id": "Map468.rvdata2#87", "file": "Map468.rvdata2", "path": "$.@events{34}.@pages[0].@list[2].@parameters[0]", "jp": "わわわ～！　後がないよ～！", "cn": "哇哇哇～！　没退路了～！"}
+{"id": "Map468.rvdata2#88", "file": "Map468.rvdata2", "path": "$.@events{34}.@pages[0].@list[3].@parameters[0]", "jp": "きつね忍法！　きつね身代わり！", "cn": "狐狸忍法！　狐狸替身！"}
+{"id": "Map468.rvdata2#89", "file": "Map468.rvdata2", "path": "$.@events{34}.@pages[0].@list[9].@parameters[0]", "jp": "【かむろ】", "cn": "【神室】"}
+{"id": "Map468.rvdata2#90", "file": "Map468.rvdata2", "path": "$.@events{34}.@pages[0].@list[10].@parameters[0]", "jp": "先輩！　大丈夫ですか、きつね先輩！", "cn": "前辈！　你还好吗，狐狸前辈！"}
+{"id": "Map468.rvdata2#91", "file": "Map468.rvdata2", "path": "$.@events{34}.@pages[0].@list[16].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#92", "file": "Map468.rvdata2", "path": "$.@events{34}.@pages[0].@list[17].@parameters[0]", "jp": "ほ～ら、混沌空間に落ちちゃうよ～！", "cn": "看吧，要掉进混沌空间了～！"}
+{"id": "Map468.rvdata2#93", "file": "Map468.rvdata2", "path": "$.@events{34}.@pages[0].@list[18].@parameters[0]", "jp": "あははっ、もう助からないよ～！", "cn": "哈哈哈，已经没救了～！"}
+{"id": "Map468.rvdata2#94", "file": "Map468.rvdata2", "path": "$.@events{35}.@pages[0].@list[1].@parameters[0]", "jp": "【きつね】", "cn": "【狐狸】"}
+{"id": "Map468.rvdata2#95", "file": "Map468.rvdata2", "path": "$.@events{35}.@pages[0].@list[2].@parameters[0]", "jp": "わわわ～！　後がないよ～！", "cn": "哇哇哇～！　没退路了～！"}
+{"id": "Map468.rvdata2#96", "file": "Map468.rvdata2", "path": "$.@events{35}.@pages[0].@list[3].@parameters[0]", "jp": "きつね忍法！　きつね身代わり！", "cn": "狐狸忍法！　狐狸替身！"}
+{"id": "Map468.rvdata2#97", "file": "Map468.rvdata2", "path": "$.@events{35}.@pages[0].@list[9].@parameters[0]", "jp": "【かむろ】", "cn": "【神室】"}
+{"id": "Map468.rvdata2#98", "file": "Map468.rvdata2", "path": "$.@events{35}.@pages[0].@list[10].@parameters[0]", "jp": "先輩！　大丈夫ですか、きつね先輩！", "cn": "前辈！　你还好吗，狐狸前辈！"}
+{"id": "Map468.rvdata2#99", "file": "Map468.rvdata2", "path": "$.@events{35}.@pages[0].@list[16].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#100", "file": "Map468.rvdata2", "path": "$.@events{35}.@pages[0].@list[17].@parameters[0]", "jp": "ほ～ら、混沌空間に落ちちゃうよ～！", "cn": "看吧，要掉进混沌空间了～！"}
+{"id": "Map468.rvdata2#101", "file": "Map468.rvdata2", "path": "$.@events{35}.@pages[0].@list[18].@parameters[0]", "jp": "あははっ、もう助からないよ～！", "cn": "哈哈哈，已经没救了～！"}
+{"id": "Map468.rvdata2#102", "file": "Map468.rvdata2", "path": "$.@events{43}.@pages[0].@list[1].@parameters[0]", "jp": "【ハインリヒ】", "cn": "【海因里希】"}
+{"id": "Map468.rvdata2#103", "file": "Map468.rvdata2", "path": "$.@events{43}.@pages[0].@list[2].@parameters[0]", "jp": "ルカ君、このまま脱出するんだ！", "cn": "鲁卡君，就这样逃出去吧！"}
+{"id": "Map468.rvdata2#104", "file": "Map468.rvdata2", "path": "$.@events{43}.@pages[0].@list[3].@parameters[0]", "jp": "体勢を立て直し、あらためて救援を願う！", "cn": "重整态势，重新请求救援！"}
+{"id": "Map468.rvdata2#105", "file": "Map468.rvdata2", "path": "$.@events{43}.@pages[0].@list[5].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#106", "file": "Map468.rvdata2", "path": "$.@events{43}.@pages[0].@list[6].@parameters[0]", "jp": "救援とか無理なの分かってて、捨て石になるつもりでしょ。", "cn": "明知救援无望，打算当弃子吧。"}
+{"id": "Map468.rvdata2#107", "file": "Map468.rvdata2", "path": "$.@events{43}.@pages[0].@list[7].@parameters[0]", "jp": "そういうのって、泣かせるよね～。", "cn": "那种事，会让人哭的啊～。"}
+{"id": "Map468.rvdata2#108", "file": "Map468.rvdata2", "path": "$.@events{44}.@pages[0].@list[1].@parameters[0]", "jp": "【ミンク】", "cn": "【敏可】"}
+{"id": "Map468.rvdata2#109", "file": "Map468.rvdata2", "path": "$.@events{44}.@pages[0].@list[2].@parameters[0]", "jp": "営業妨害や、覚悟してもらうで～！", "cn": "妨碍营业，做好觉悟吧～！"}
+{"id": "Map468.rvdata2#110", "file": "Map468.rvdata2", "path": "$.@events{44}.@pages[0].@list[8].@parameters[0]", "jp": "【たま】", "cn": "【小玉】"}
+{"id": "Map468.rvdata2#111", "file": "Map468.rvdata2", "path": "$.@events{44}.@pages[0].@list[9].@parameters[0]", "jp": "フーッ！！", "cn": "呼——！！"}
+{"id": "Map468.rvdata2#112", "file": "Map468.rvdata2", "path": "$.@events{44}.@pages[0].@list[15].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#113", "file": "Map468.rvdata2", "path": "$.@events{44}.@pages[0].@list[16].@parameters[0]", "jp": "かよわいなぁ……", "cn": "真是脆弱啊……"}
+{"id": "Map468.rvdata2#114", "file": "Map468.rvdata2", "path": "$.@events{44}.@pages[0].@list[17].@parameters[0]", "jp": "弱い者イジメは好きじゃないんだよね。", "cn": "我不喜欢欺负弱者。"}
+{"id": "Map468.rvdata2#115", "file": "Map468.rvdata2", "path": "$.@events{44}.@pages[0].@list[19].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#116", "file": "Map468.rvdata2", "path": "$.@events{44}.@pages[0].@list[20].@parameters[0]", "jp": "……ウソ、大好き♪", "cn": "……撒谎，最喜欢了♪"}
+{"id": "Map468.rvdata2#117", "file": "Map468.rvdata2", "path": "$.@events{45}.@pages[0].@list[1].@parameters[0]", "jp": "【ミンク】", "cn": "【敏可】"}
+{"id": "Map468.rvdata2#118", "file": "Map468.rvdata2", "path": "$.@events{45}.@pages[0].@list[2].@parameters[0]", "jp": "営業妨害や、覚悟してもらうで～！", "cn": "妨碍营业，做好觉悟吧～！"}
+{"id": "Map468.rvdata2#119", "file": "Map468.rvdata2", "path": "$.@events{45}.@pages[0].@list[8].@parameters[0]", "jp": "【たま】", "cn": "【小玉】"}
+{"id": "Map468.rvdata2#120", "file": "Map468.rvdata2", "path": "$.@events{45}.@pages[0].@list[9].@parameters[0]", "jp": "フーッ！！", "cn": "呼——！！"}
+{"id": "Map468.rvdata2#121", "file": "Map468.rvdata2", "path": "$.@events{45}.@pages[0].@list[15].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#122", "file": "Map468.rvdata2", "path": "$.@events{45}.@pages[0].@list[16].@parameters[0]", "jp": "かよわいなぁ……", "cn": "真是脆弱啊……"}
+{"id": "Map468.rvdata2#123", "file": "Map468.rvdata2", "path": "$.@events{45}.@pages[0].@list[17].@parameters[0]", "jp": "弱い者イジメは好きじゃないんだよね。", "cn": "我不喜欢欺负弱者。"}
+{"id": "Map468.rvdata2#124", "file": "Map468.rvdata2", "path": "$.@events{45}.@pages[0].@list[19].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#125", "file": "Map468.rvdata2", "path": "$.@events{45}.@pages[0].@list[20].@parameters[0]", "jp": "……ウソ、大好き♪", "cn": "……撒谎，最喜欢了♪"}
+{"id": "Map468.rvdata2#126", "file": "Map468.rvdata2", "path": "$.@events{47}.@pages[0].@list[1].@parameters[0]", "jp": "【サラマンダー】", "cn": "【萨拉曼达】"}
+{"id": "Map468.rvdata2#127", "file": "Map468.rvdata2", "path": "$.@events{47}.@pages[0].@list[2].@parameters[0]", "jp": "ここから消え失せろ！　おぉぉぉぉっ！", "cn": "从这里消失吧！　哦哦哦哦哦！"}
+{"id": "Map468.rvdata2#128", "file": "Map468.rvdata2", "path": "$.@events{47}.@pages[0].@list[4].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#129", "file": "Map468.rvdata2", "path": "$.@events{47}.@pages[0].@list[5].@parameters[0]", "jp": "暑苦しいなぁ……さっさと鎮火しないとねぇ。", "cn": "真是闷热啊……不快点灭火的话。"}
+{"id": "Map468.rvdata2#130", "file": "Map468.rvdata2", "path": "$.@events{14}.@pages[0].@list[2].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map468.rvdata2#131", "file": "Map468.rvdata2", "path": "$.@events{14}.@pages[0].@list[3].@parameters[0]", "jp": "どこへ行くつもりだ？", "cn": "你要去哪里？"}
+{"id": "Map468.rvdata2#132", "file": "Map468.rvdata2", "path": "$.@events{14}.@pages[0].@list[4].@parameters[0]", "jp": "今は一刻も早く、城の外に脱出するぞ！", "cn": "现在必须尽快逃出城外！"}
+{"id": "Map468.rvdata2#133", "file": "Map468.rvdata2", "path": "$.@events{18}.@pages[0].@list[2].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map468.rvdata2#134", "file": "Map468.rvdata2", "path": "$.@events{18}.@pages[0].@list[3].@parameters[0]", "jp": "正門から出ましょう！", "cn": "我们从正门出去吧！"}
+{"id": "Map468.rvdata2#135", "file": "Map468.rvdata2", "path": "$.@events{18}.@pages[0].@list[4].@parameters[0]", "jp": "そこからガルダに乗って脱出します！！", "cn": "从那里骑上加鲁达逃走吧！！"}
+{"id": "Map468.rvdata2#136", "file": "Map468.rvdata2", "path": "$.@events{15}.@pages[0].@list[1].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map468.rvdata2#137", "file": "Map468.rvdata2", "path": "$.@events{15}.@pages[0].@list[2].@parameters[0]", "jp": "どこに行くのですか！？", "cn": "要去哪里！？"}
+{"id": "Map468.rvdata2#138", "file": "Map468.rvdata2", "path": "$.@events{15}.@pages[0].@list[3].@parameters[0]", "jp": "正門から出て、ガルダを呼ぶのです！！", "cn": "从正门出去，呼叫加鲁达！！"}
+{"id": "Map468.rvdata2#139", "file": "Map468.rvdata2", "path": "$.@events{16}.@pages[0].@list[1].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map468.rvdata2#140", "file": "Map468.rvdata2", "path": "$.@events{16}.@pages[0].@list[2].@parameters[0]", "jp": "どこに行くのですか！？", "cn": "要去哪里！？"}
+{"id": "Map468.rvdata2#141", "file": "Map468.rvdata2", "path": "$.@events{16}.@pages[0].@list[3].@parameters[0]", "jp": "正門から出て、ガルダを呼ぶのです！！", "cn": "从正门出去，呼叫加鲁达！！"}
+{"id": "Map468.rvdata2#142", "file": "Map468.rvdata2", "path": "$.@events{56}.@pages[0].@list[1].@parameters[0]", "jp": "【ゴブ】", "cn": "【葛布】"}
+{"id": "Map468.rvdata2#143", "file": "Map468.rvdata2", "path": "$.@events{56}.@pages[0].@list[2].@parameters[0]", "jp": "このぉっ！　あっち行けっ！", "cn": "你这家伙！　滚开！"}
+{"id": "Map468.rvdata2#144", "file": "Map468.rvdata2", "path": "$.@events{56}.@pages[0].@list[4].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#145", "file": "Map468.rvdata2", "path": "$.@events{56}.@pages[0].@list[5].@parameters[0]", "jp": "遊んでよ、子鬼ちゃ～ん♪", "cn": "来玩吧，小鬼♪"}
+{"id": "Map468.rvdata2#146", "file": "Map468.rvdata2", "path": "$.@events{57}.@pages[0].@list[1].@parameters[0]", "jp": "【ハインリヒ】", "cn": "【海因里希】"}
+{"id": "Map468.rvdata2#147", "file": "Map468.rvdata2", "path": "$.@events{57}.@pages[0].@list[2].@parameters[0]", "jp": "ルカ君、このまま脱出するんだ！", "cn": "鲁卡君，就这样逃出去吧！"}
+{"id": "Map468.rvdata2#148", "file": "Map468.rvdata2", "path": "$.@events{57}.@pages[0].@list[3].@parameters[0]", "jp": "体勢を立て直し、あらためて救援を願う！", "cn": "重整态势，重新请求救援！"}
+{"id": "Map468.rvdata2#149", "file": "Map468.rvdata2", "path": "$.@events{57}.@pages[0].@list[5].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#150", "file": "Map468.rvdata2", "path": "$.@events{57}.@pages[0].@list[6].@parameters[0]", "jp": "救援とか無理なの分かってて、捨て石になるつもりでしょ。", "cn": "明知救援无望，打算当弃子吧。"}
+{"id": "Map468.rvdata2#151", "file": "Map468.rvdata2", "path": "$.@events{57}.@pages[0].@list[7].@parameters[0]", "jp": "そういうのって、泣かせるよね～。", "cn": "那种事，会让人哭的啊～。"}
+{"id": "Map468.rvdata2#152", "file": "Map468.rvdata2", "path": "$.@events{58}.@pages[0].@list[1].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#153", "file": "Map468.rvdata2", "path": "$.@events{58}.@pages[0].@list[2].@parameters[0]", "jp": "一泊いくら？　あたしも泊めてよ～。", "cn": "住一晚多少钱？　我也想住～。"}
+{"id": "Map468.rvdata2#154", "file": "Map468.rvdata2", "path": "$.@events{58}.@pages[0].@list[4].@parameters[0]", "jp": "【プチ】", "cn": "【普蒂】"}
+{"id": "Map468.rvdata2#155", "file": "Map468.rvdata2", "path": "$.@events{58}.@pages[0].@list[5].@parameters[0]", "jp": "宿泊お断り！　出てって！", "cn": "拒绝住宿！　出去！"}
+{"id": "Map468.rvdata2#156", "file": "Map468.rvdata2", "path": "$.@events{29}.@pages[0].@list[1].@parameters[0]", "jp": "【きつね】", "cn": "【狐狸】"}
+{"id": "Map468.rvdata2#157", "file": "Map468.rvdata2", "path": "$.@events{29}.@pages[0].@list[2].@parameters[0]", "jp": "わわわ～！　後がないよ～！", "cn": "哇哇哇～！　没退路了～！"}
+{"id": "Map468.rvdata2#158", "file": "Map468.rvdata2", "path": "$.@events{29}.@pages[0].@list[3].@parameters[0]", "jp": "きつね忍法！　きつね身代わり！", "cn": "狐狸忍法！　狐狸替身！"}
+{"id": "Map468.rvdata2#159", "file": "Map468.rvdata2", "path": "$.@events{29}.@pages[0].@list[9].@parameters[0]", "jp": "【かむろ】", "cn": "【神室】"}
+{"id": "Map468.rvdata2#160", "file": "Map468.rvdata2", "path": "$.@events{29}.@pages[0].@list[10].@parameters[0]", "jp": "先輩！　大丈夫ですか、きつね先輩！", "cn": "前辈！　你还好吗，狐狸前辈！"}
+{"id": "Map468.rvdata2#161", "file": "Map468.rvdata2", "path": "$.@events{29}.@pages[0].@list[16].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#162", "file": "Map468.rvdata2", "path": "$.@events{29}.@pages[0].@list[17].@parameters[0]", "jp": "ほ～ら、混沌空間に落ちちゃうよ～！", "cn": "看吧，要掉进混沌空间了～！"}
+{"id": "Map468.rvdata2#163", "file": "Map468.rvdata2", "path": "$.@events{29}.@pages[0].@list[18].@parameters[0]", "jp": "あははっ、もう助からないよ～！", "cn": "哈哈哈，已经没救了～！"}
+{"id": "Map468.rvdata2#164", "file": "Map468.rvdata2", "path": "$.@events{49}.@pages[0].@list[1].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#165", "file": "Map468.rvdata2", "path": "$.@events{49}.@pages[0].@list[2].@parameters[0]", "jp": "ほ～ら、がんばれ小悪魔～！", "cn": "看吧，加油吧小恶魔～！"}
+{"id": "Map468.rvdata2#166", "file": "Map468.rvdata2", "path": "$.@events{49}.@pages[0].@list[4].@parameters[0]", "jp": "【ラミ】", "cn": "【拉米】"}
+{"id": "Map468.rvdata2#167", "file": "Map468.rvdata2", "path": "$.@events{49}.@pages[0].@list[5].@parameters[0]", "jp": "あたしだって、ルカの仲間なんだから！", "cn": "我也是，鲁卡的伙伴啊！"}
+{"id": "Map468.rvdata2#168", "file": "Map468.rvdata2", "path": "$.@events{49}.@pages[0].@list[11].@parameters[0]", "jp": "【ルミ】", "cn": "【露米】"}
+{"id": "Map468.rvdata2#169", "file": "Map468.rvdata2", "path": "$.@events{49}.@pages[0].@list[12].@parameters[0]", "jp": "戦うよ……！", "cn": "要战斗了……！"}
+{"id": "Map468.rvdata2#170", "file": "Map468.rvdata2", "path": "$.@events{49}.@pages[0].@list[22].@parameters[0]", "jp": "【レミ】", "cn": "【蕾米】"}
+{"id": "Map468.rvdata2#171", "file": "Map468.rvdata2", "path": "$.@events{49}.@pages[0].@list[23].@parameters[0]", "jp": "負けない……", "cn": "不会输的……"}
+{"id": "Map468.rvdata2#172", "file": "Map468.rvdata2", "path": "$.@events{59}.@pages[0].@list[1].@parameters[0]", "jp": "【ヴァニラ】", "cn": "【瓦尼拉】"}
+{"id": "Map468.rvdata2#173", "file": "Map468.rvdata2", "path": "$.@events{59}.@pages[0].@list[2].@parameters[0]", "jp": "我の店に近寄るな！", "cn": "别靠近我的店！"}
+{"id": "Map468.rvdata2#174", "file": "Map468.rvdata2", "path": "$.@events{59}.@pages[0].@list[4].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#175", "file": "Map468.rvdata2", "path": "$.@events{59}.@pages[0].@list[5].@parameters[0]", "jp": "客の選り好みは良くないよ～！", "cn": "挑客人可不好哦～！"}
+{"id": "Map468.rvdata2#176", "file": "Map468.rvdata2", "path": "$.@events{59}.@pages[0].@list[6].@parameters[0]", "jp": "君達の命、いくらで売ってくれるの？", "cn": "你们的命，值多少钱？"}
+{"id": "Map468.rvdata2#177", "file": "Map468.rvdata2", "path": "$.@events{60}.@pages[0].@list[1].@parameters[0]", "jp": "【プロメスティン】", "cn": "【普罗米斯汀】"}
+{"id": "Map468.rvdata2#178", "file": "Map468.rvdata2", "path": "$.@events{60}.@pages[0].@list[2].@parameters[0]", "jp": "現状では、逆転不能です！", "cn": "现在，已经无法逆转了！"}
+{"id": "Map468.rvdata2#179", "file": "Map468.rvdata2", "path": "$.@events{60}.@pages[0].@list[3].@parameters[0]", "jp": "あなた達だけでも、撤退を！", "cn": "你们至少，撤退吧！"}
+{"id": "Map468.rvdata2#180", "file": "Map468.rvdata2", "path": "$.@events{60}.@pages[0].@list[9].@parameters[0]", "jp": "【ライム】", "cn": "【莱姆】"}
+{"id": "Map468.rvdata2#181", "file": "Map468.rvdata2", "path": "$.@events{60}.@pages[0].@list[10].@parameters[0]", "jp": "あとで助けにきてね～！", "cn": "待会儿再来救你们～！"}
+{"id": "Map468.rvdata2#182", "file": "Map468.rvdata2", "path": "$.@events{60}.@pages[0].@list[16].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#183", "file": "Map468.rvdata2", "path": "$.@events{60}.@pages[0].@list[17].@parameters[0]", "jp": "無理無理無理……もう、逃げることさえ出来ないのさ！", "cn": "不行不行不行……已经，连逃跑都做不到了！"}
+{"id": "Map468.rvdata2#184", "file": "Map468.rvdata2", "path": "$.@events{61}.@pages[0].@list[1].@parameters[0]", "jp": "【プロメスティン】", "cn": "【普罗米斯汀】"}
+{"id": "Map468.rvdata2#185", "file": "Map468.rvdata2", "path": "$.@events{61}.@pages[0].@list[2].@parameters[0]", "jp": "現状では、逆転不能です！", "cn": "现在，已经无法逆转了！"}
+{"id": "Map468.rvdata2#186", "file": "Map468.rvdata2", "path": "$.@events{61}.@pages[0].@list[3].@parameters[0]", "jp": "あなた達だけでも、撤退を！", "cn": "你们至少，撤退吧！"}
+{"id": "Map468.rvdata2#187", "file": "Map468.rvdata2", "path": "$.@events{61}.@pages[0].@list[9].@parameters[0]", "jp": "【ライム】", "cn": "【莱姆】"}
+{"id": "Map468.rvdata2#188", "file": "Map468.rvdata2", "path": "$.@events{61}.@pages[0].@list[10].@parameters[0]", "jp": "あとで助けにきてね～！", "cn": "待会儿再来救你们～！"}
+{"id": "Map468.rvdata2#189", "file": "Map468.rvdata2", "path": "$.@events{61}.@pages[0].@list[16].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#190", "file": "Map468.rvdata2", "path": "$.@events{61}.@pages[0].@list[17].@parameters[0]", "jp": "無理無理無理……もう、逃げることさえ出来ないのさ！", "cn": "不行不行不行……已经，连逃跑都做不到了！"}
+{"id": "Map468.rvdata2#191", "file": "Map468.rvdata2", "path": "$.@events{62}.@pages[0].@list[1].@parameters[0]", "jp": "【ミンク】", "cn": "【敏可】"}
+{"id": "Map468.rvdata2#192", "file": "Map468.rvdata2", "path": "$.@events{62}.@pages[0].@list[2].@parameters[0]", "jp": "営業妨害や、覚悟してもらうで～！", "cn": "妨碍营业，做好觉悟吧～！"}
+{"id": "Map468.rvdata2#193", "file": "Map468.rvdata2", "path": "$.@events{62}.@pages[0].@list[8].@parameters[0]", "jp": "【たま】", "cn": "【小玉】"}
+{"id": "Map468.rvdata2#194", "file": "Map468.rvdata2", "path": "$.@events{62}.@pages[0].@list[9].@parameters[0]", "jp": "フーッ！！", "cn": "呼——！！"}
+{"id": "Map468.rvdata2#195", "file": "Map468.rvdata2", "path": "$.@events{62}.@pages[0].@list[15].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#196", "file": "Map468.rvdata2", "path": "$.@events{62}.@pages[0].@list[16].@parameters[0]", "jp": "かよわいなぁ……", "cn": "真是脆弱啊……"}
+{"id": "Map468.rvdata2#197", "file": "Map468.rvdata2", "path": "$.@events{62}.@pages[0].@list[17].@parameters[0]", "jp": "弱い者イジメは好きじゃないんだよね。", "cn": "我不喜欢欺负弱者。"}
+{"id": "Map468.rvdata2#198", "file": "Map468.rvdata2", "path": "$.@events{62}.@pages[0].@list[19].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#199", "file": "Map468.rvdata2", "path": "$.@events{62}.@pages[0].@list[20].@parameters[0]", "jp": "……ウソ、大好き♪", "cn": "……撒谎，最喜欢了♪"}
+{"id": "Map468.rvdata2#200", "file": "Map468.rvdata2", "path": "$.@events{38}.@pages[0].@list[1].@parameters[0]", "jp": "【ヌルコ】", "cn": "【黏黏子】"}
+{"id": "Map468.rvdata2#201", "file": "Map468.rvdata2", "path": "$.@events{38}.@pages[0].@list[2].@parameters[0]", "jp": "きゅきゅきゅ～～！！", "cn": "啾啾啾～～！！"}
+{"id": "Map468.rvdata2#202", "file": "Map468.rvdata2", "path": "$.@events{38}.@pages[0].@list[4].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#203", "file": "Map468.rvdata2", "path": "$.@events{38}.@pages[0].@list[5].@parameters[0]", "jp": "君は、こっち側だろ？", "cn": "你，是这边的人吧？"}
+{"id": "Map468.rvdata2#204", "file": "Map468.rvdata2", "path": "$.@events{38}.@pages[0].@list[6].@parameters[0]", "jp": "なんでジャマするのさ……", "cn": "为什么要妨碍我……"}
+{"id": "Map468.rvdata2#205", "file": "Map468.rvdata2", "path": "$.@events{38}.@pages[0].@list[8].@parameters[0]", "jp": "【ヌルコ】", "cn": "【黏黏子】"}
+{"id": "Map468.rvdata2#206", "file": "Map468.rvdata2", "path": "$.@events{38}.@pages[0].@list[9].@parameters[0]", "jp": "きゅ！　きゅきゅきゅきゅ～！！", "cn": "啾！　啾啾啾啾～！！"}
+{"id": "Map468.rvdata2#207", "file": "Map468.rvdata2", "path": "$.@events{38}.@pages[0].@list[11].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#208", "file": "Map468.rvdata2", "path": "$.@events{38}.@pages[0].@list[12].@parameters[0]", "jp": "はいはい……じゃあ、ここで消えてよ。", "cn": "好好……那就，在这里消失吧。"}
+{"id": "Map468.rvdata2#209", "file": "Map468.rvdata2", "path": "$.@events{46}.@pages[0].@list[1].@parameters[0]", "jp": "【サラマンダー】", "cn": "【萨拉曼达】"}
+{"id": "Map468.rvdata2#210", "file": "Map468.rvdata2", "path": "$.@events{46}.@pages[0].@list[2].@parameters[0]", "jp": "ここから消え失せろ！　おぉぉぉぉっ！", "cn": "从这里消失吧！　哦哦哦哦哦！"}
+{"id": "Map468.rvdata2#211", "file": "Map468.rvdata2", "path": "$.@events{46}.@pages[0].@list[4].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#212", "file": "Map468.rvdata2", "path": "$.@events{46}.@pages[0].@list[5].@parameters[0]", "jp": "暑苦しいなぁ……さっさと鎮火しないとねぇ。", "cn": "真是闷热啊……不快点灭火的话。"}
+{"id": "Map468.rvdata2#213", "file": "Map468.rvdata2", "path": "$.@events{64}.@pages[0].@list[1].@parameters[0]", "jp": "【パピ】", "cn": "【帕皮】"}
+{"id": "Map468.rvdata2#214", "file": "Map468.rvdata2", "path": "$.@events{64}.@pages[0].@list[2].@parameters[0]", "jp": "なんなのだ！　どうなってるのだ！？", "cn": "搞什么啊！　到底怎么回事！？"}
+{"id": "Map468.rvdata2#215", "file": "Map468.rvdata2", "path": "$.@events{64}.@pages[0].@list[8].@parameters[0]", "jp": "【ミニ】", "cn": "【米妮】"}
+{"id": "Map468.rvdata2#216", "file": "Map468.rvdata2", "path": "$.@events{64}.@pages[0].@list[9].@parameters[0]", "jp": "ウサギがいっぱいやって来たぞ～！", "cn": "好多兔子冲过来了～！"}
+{"id": "Map468.rvdata2#217", "file": "Map468.rvdata2", "path": "$.@events{64}.@pages[0].@list[10].@parameters[0]", "jp": "新しい仲間じゃないよな！？", "cn": "不是新伙伴吧！？"}
+{"id": "Map468.rvdata2#218", "file": "Map468.rvdata2", "path": "$.@events{64}.@pages[0].@list[16].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#219", "file": "Map468.rvdata2", "path": "$.@events{64}.@pages[0].@list[17].@parameters[0]", "jp": "なんとアピロ・ラゴスが起き上がって、", "cn": "阿皮洛・拉戈斯站了起来，"}
+{"id": "Map468.rvdata2#220", "file": "Map468.rvdata2", "path": "$.@events{64}.@pages[0].@list[18].@parameters[0]", "jp": "仲間になりたそうにこちらを見ている！", "cn": "好像很想加入我们，正看着这边！"}
+{"id": "Map468.rvdata2#221", "file": "Map468.rvdata2", "path": "$.@events{64}.@pages[0].@list[20].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#222", "file": "Map468.rvdata2", "path": "$.@events{64}.@pages[0].@list[21].@parameters[0]", "jp": "なんてね～♪", "cn": "开玩笑的～♪"}
+{"id": "Map468.rvdata2#223", "file": "Map468.rvdata2", "path": "$.@events{19}.@pages[0].@list[1].@parameters[0]", "jp": "【アピロ・ラゴス】", "cn": "【阿皮洛・拉戈斯】"}
+{"id": "Map468.rvdata2#224", "file": "Map468.rvdata2", "path": "$.@events{19}.@pages[0].@list[2].@parameters[0]", "jp": "どこへ逃げる気なんだい？", "cn": "你想逃到哪里去？"}
+{"id": "Map468.rvdata2#225", "file": "Map468.rvdata2", "path": "$.@events{19}.@pages[0].@list[3].@parameters[0]", "jp": "もう、逃げ場なんかないのさ！", "cn": "已经，没有逃跑的地方了！"}
+{"id": "Map468.rvdata2#226", "file": "Map468.rvdata2", "path": "$.@display_name", "jp": "ポケット魔王城 1F南", "cn": "口袋魔王城 1F南"}

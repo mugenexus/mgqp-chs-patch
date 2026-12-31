@@ -1,0 +1,16 @@
+{"id": "Map003.rvdata2#0", "file": "Map003.rvdata2", "path": "$.@events{2}.@pages[0].@list[4].@parameters[0]", "jp": "【マリー】", "cn": "【玛丽】"}
+{"id": "Map003.rvdata2#1", "file": "Map003.rvdata2", "path": "$.@events{2}.@pages[0].@list[5].@parameters[0]", "jp": "ところでルカ君、私を仲間にする気はない？", "cn": "话说鲁卡君，你不想让我加入你的队伍吗？"}
+{"id": "Map003.rvdata2#2", "file": "Map003.rvdata2", "path": "$.@events{2}.@pages[0].@list[6].@parameters[0]", "jp": "特別に、ついていってあげてもいいわよ。", "cn": "特别地，我可以跟着你哦。"}
+{"id": "Map003.rvdata2#3", "file": "Map003.rvdata2", "path": "$.@events{2}.@pages[0].@list[7].@parameters[0][0]", "jp": "仲間にする", "cn": "加入伙伴"}
+{"id": "Map003.rvdata2#4", "file": "Map003.rvdata2", "path": "$.@events{2}.@pages[0].@list[7].@parameters[0][1]", "jp": "仲間にしない", "cn": "不加入伙伴"}
+{"id": "Map003.rvdata2#5", "file": "Map003.rvdata2", "path": "$.@events{2}.@pages[0].@list[8].@parameters[1]", "jp": "仲間にする", "cn": "加入伙伴"}
+{"id": "Map003.rvdata2#6", "file": "Map003.rvdata2", "path": "$.@events{2}.@pages[0].@list[10].@parameters[0]", "jp": "【マリー】", "cn": "【玛丽】"}
+{"id": "Map003.rvdata2#7", "file": "Map003.rvdata2", "path": "$.@events{2}.@pages[0].@list[11].@parameters[0]", "jp": "それじゃあ、よろしくね……", "cn": "那么，请多关照……"}
+{"id": "Map003.rvdata2#8", "file": "Map003.rvdata2", "path": "$.@events{2}.@pages[0].@list[20].@parameters[0]", "jp": "マリーが仲間に加わった！", "cn": "玛丽加入了队伍！"}
+{"id": "Map003.rvdata2#9", "file": "Map003.rvdata2", "path": "$.@events{2}.@pages[0].@list[24].@parameters[1]", "jp": "仲間にしない", "cn": "不加入伙伴"}
+{"id": "Map003.rvdata2#10", "file": "Map003.rvdata2", "path": "$.@events{2}.@pages[0].@list[26].@parameters[0]", "jp": "【マリー】", "cn": "【玛丽】"}
+{"id": "Map003.rvdata2#11", "file": "Map003.rvdata2", "path": "$.@events{2}.@pages[0].@list[27].@parameters[0]", "jp": "そう……残念ね。", "cn": "这样……真遗憾呢。"}
+{"id": "Map003.rvdata2#12", "file": "Map003.rvdata2", "path": "$.@events{2}.@pages[0].@list[37].@parameters[0]", "jp": "【マリー】", "cn": "【玛丽】"}
+{"id": "Map003.rvdata2#13", "file": "Map003.rvdata2", "path": "$.@events{2}.@pages[0].@list[38].@parameters[0]", "jp": "あなたの旅に、力を貸してあげてもいいわよ……", "cn": "我可以为你的旅行助一臂之力……"}
+{"id": "Map003.rvdata2#14", "file": "Map003.rvdata2", "path": "$.@events{2}.@pages[0].@list[39].@parameters[0]", "jp": "ただし、他の相手達とのBFで好成績を収めたらね。", "cn": "不过，要在与其他对手的BF中取得好成绩哦。"}
+{"id": "Map003.rvdata2#15", "file": "Map003.rvdata2", "path": "$.@display_name", "jp": "秘密のテント", "cn": "秘密帐篷"}

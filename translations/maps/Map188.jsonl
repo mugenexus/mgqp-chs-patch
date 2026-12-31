@@ -1,0 +1,5 @@
+{"id": "Map188.rvdata2#0", "file": "Map188.rvdata2", "path": "$.@events{7}.@pages[0].@list[1].@parameters[0]", "jp": "【衛兵】", "cn": "【卫兵】"}
+{"id": "Map188.rvdata2#1", "file": "Map188.rvdata2", "path": "$.@events{7}.@pages[0].@list[2].@parameters[0]", "jp": "レミナ城へようこそ！", "cn": "欢迎来到雷米娜城！"}
+{"id": "Map188.rvdata2#2", "file": "Map188.rvdata2", "path": "$.@events{8}.@pages[0].@list[1].@parameters[0]", "jp": "【衛兵】", "cn": "【卫兵】"}
+{"id": "Map188.rvdata2#3", "file": "Map188.rvdata2", "path": "$.@events{8}.@pages[0].@list[2].@parameters[0]", "jp": "レミナ城へようこそ！", "cn": "欢迎来到雷米娜城！"}
+{"id": "Map188.rvdata2#4", "file": "Map188.rvdata2", "path": "$.@display_name", "jp": "レミナ城", "cn": "雷米娜城"}

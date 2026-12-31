@@ -1,0 +1,21 @@
+{"id": "Map265.rvdata2#0", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[5].@parameters[0]", "jp": "【ヴァニラ】", "cn": "【瓦尼拉】"}
+{"id": "Map265.rvdata2#1", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[6].@parameters[0]", "jp": "おお、これだな！？", "cn": "哦哦，就是这个吧！？"}
+{"id": "Map265.rvdata2#2", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[11].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map265.rvdata2#3", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[12].@parameters[0]", "jp": "かなりの大きさだな……", "cn": "相当大的尺寸啊……"}
+{"id": "Map265.rvdata2#4", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[13].@parameters[0]", "jp": "どれだけ装備を造ってもらっても、なくなる事はあるまい。", "cn": "无论造多少装备，都不会用完的吧。"}
+{"id": "Map265.rvdata2#5", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[15].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map265.rvdata2#6", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[16].@parameters[0]", "jp": "さあ、ポルノフの鍛冶屋に行くぞ。", "cn": "走吧，去波尔诺夫的铁匠铺。"}
+{"id": "Map265.rvdata2#7", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[17].@parameters[0]", "jp": "これで、鉄製の装備を造ってもらえるはずだ。", "cn": "这样应该就能打造铁制装备了。"}
+{"id": "Map265.rvdata2#8", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[22].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map265.rvdata2#9", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[23].@parameters[0]", "jp": "かなり大きいですね……", "cn": "相当大呢……"}
+{"id": "Map265.rvdata2#10", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[24].@parameters[0]", "jp": "どれだけ装備を造らせても、なくなる事はないでしょう。", "cn": "无论造多少装备，都不会用完的吧。"}
+{"id": "Map265.rvdata2#11", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[26].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map265.rvdata2#12", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[27].@parameters[0]", "jp": "さあ、ポルノフの鍛冶屋に向かいましょう。", "cn": "走吧，去波尔诺夫的铁匠铺。"}
+{"id": "Map265.rvdata2#13", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[28].@parameters[0]", "jp": "鉄製の装備を造ってもらうのです。", "cn": "去那边打造铁制装备。"}
+{"id": "Map265.rvdata2#14", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[33].@parameters[0]", "jp": "【ルカ】", "cn": "【鲁卡】"}
+{"id": "Map265.rvdata2#15", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[34].@parameters[0]", "jp": "それに確か、パピも良質の鉄を欲しがってたな。", "cn": "而且我记得，帕皮也想要优质铁来着。"}
+{"id": "Map265.rvdata2#16", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[35].@parameters[0]", "jp": "イリアスベルクの鍛冶屋にも持って行ってあげよう。", "cn": "也带到伊莉娅丝堡的铁匠铺去吧。"}
+{"id": "Map265.rvdata2#17", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[38].@parameters[0]", "jp": "【ゴブ】", "cn": "【葛布】"}
+{"id": "Map265.rvdata2#18", "file": "Map265.rvdata2", "path": "$.@events{3}.@pages[0].@list[39].@parameters[0]", "jp": "わ～い、久しぶりにパピと遊べるね♪", "cn": "哇～咿、好久没和帕皮玩了♪"}
+{"id": "Map265.rvdata2#19", "file": "Map265.rvdata2", "path": "$.@events{6}.@pages[0].@list[2].@parameters[0]", "jp": "宝箱には鍵が掛かっている……", "cn": "宝箱上挂着锁……"}
+{"id": "Map265.rvdata2#20", "file": "Map265.rvdata2", "path": "$.@display_name", "jp": "ポルノフ鉱山 B2F", "cn": "波尔诺夫矿山 B2F"}

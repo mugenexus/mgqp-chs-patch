@@ -1,0 +1,14 @@
+{"id": "Map313.rvdata2#0", "file": "Map313.rvdata2", "path": "$.@events{6}.@pages[0].@list[2].@parameters[0]", "jp": "【ルカ】", "cn": "【鲁卡】"}
+{"id": "Map313.rvdata2#1", "file": "Map313.rvdata2", "path": "$.@events{6}.@pages[0].@list[3].@parameters[0]", "jp": "地下はけっこう広いな……", "cn": "地下还挺宽敞的……"}
+{"id": "Map313.rvdata2#2", "file": "Map313.rvdata2", "path": "$.@events{6}.@pages[0].@list[4].@parameters[0]", "jp": "モンスターはいないのが幸いだね。", "cn": "幸好没有魔物。"}
+{"id": "Map313.rvdata2#3", "file": "Map313.rvdata2", "path": "$.@events{6}.@pages[0].@list[7].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map313.rvdata2#4", "file": "Map313.rvdata2", "path": "$.@events{6}.@pages[0].@list[8].@parameters[0]", "jp": "白兎は、さらに階下に降りたようだ。", "cn": "白兔好像下到更深的楼层了。"}
+{"id": "Map313.rvdata2#5", "file": "Map313.rvdata2", "path": "$.@events{6}.@pages[0].@list[9].@parameters[0]", "jp": "追うぞ！", "cn": "追！"}
+{"id": "Map313.rvdata2#6", "file": "Map313.rvdata2", "path": "$.@events{6}.@pages[0].@list[14].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map313.rvdata2#7", "file": "Map313.rvdata2", "path": "$.@events{6}.@pages[0].@list[15].@parameters[0]", "jp": "白兎は、さらに階下に降りたようです。", "cn": "白兔好像下到更深的楼层了。"}
+{"id": "Map313.rvdata2#8", "file": "Map313.rvdata2", "path": "$.@events{6}.@pages[0].@list[16].@parameters[0]", "jp": "追いますよ！", "cn": "追吧！"}
+{"id": "Map313.rvdata2#9", "file": "Map313.rvdata2", "path": "$.@events{6}.@pages[0].@list[21].@parameters[0]", "jp": "【うさ】", "cn": "【小兔子】"}
+{"id": "Map313.rvdata2#10", "file": "Map313.rvdata2", "path": "$.@events{6}.@pages[0].@list[22].@parameters[0]", "jp": "まって～！", "cn": "等等～！"}
+{"id": "Map313.rvdata2#11", "file": "Map313.rvdata2", "path": "$.@events{6}.@pages[0].@list[27].@parameters[0]", "jp": "【ヒルデ】", "cn": "【希尔德】"}
+{"id": "Map313.rvdata2#12", "file": "Map313.rvdata2", "path": "$.@events{6}.@pages[0].@list[28].@parameters[0]", "jp": "追跡モードに移行、逃がさないよ……", "cn": "进入追踪模式，不会让它逃掉的……"}
+{"id": "Map313.rvdata2#13", "file": "Map313.rvdata2", "path": "$.@display_name", "jp": "ヘルゴンドのほこら B1F", "cn": "赫尔贡多的圣殿 B1F"}

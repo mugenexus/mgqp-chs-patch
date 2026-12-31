@@ -1,0 +1,3 @@
+{"id": "Map062.rvdata2#0", "file": "Map062.rvdata2", "path": "$.@events{4}.@pages[0].@list[10].@parameters[0]", "jp": "150\\G 手に入れた！", "cn": "150\\G 入手了！"}
+{"id": "Map062.rvdata2#1", "file": "Map062.rvdata2", "path": "$.@events{5}.@pages[0].@list[2].@parameters[0]", "jp": "宝箱には鍵が掛かっている……", "cn": "宝箱上挂着锁……"}
+{"id": "Map062.rvdata2#2", "file": "Map062.rvdata2", "path": "$.@display_name", "jp": "試しの洞窟 B1F", "cn": "试炼洞窟 B1F"}

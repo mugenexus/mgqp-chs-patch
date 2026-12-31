@@ -1,0 +1,5 @@
+{"id": "Map190.rvdata2#0", "file": "Map190.rvdata2", "path": "$.@events{5}.@pages[0].@list[2].@parameters[0]", "jp": "宝箱には鍵が掛かっている……", "cn": "宝箱上挂着锁……"}
+{"id": "Map190.rvdata2#1", "file": "Map190.rvdata2", "path": "$.@events{10}.@pages[0].@list[1].@parameters[0]", "jp": "【エルベティエ】", "cn": "【艾露贝提耶】"}
+{"id": "Map190.rvdata2#2", "file": "Map190.rvdata2", "path": "$.@events{10}.@pages[0].@list[2].@parameters[0]", "jp": "全ての生命を……私の中に……", "cn": "所有的生命……融入我体内……"}
+{"id": "Map190.rvdata2#3", "file": "Map190.rvdata2", "path": "$.@events{11}.@pages[0].@list[1].@parameters[0]", "jp": "壺はマジックポットだった！", "cn": "壶是魔法壶！"}
+{"id": "Map190.rvdata2#4", "file": "Map190.rvdata2", "path": "$.@display_name", "jp": "忘れられし塔 4F", "cn": "被遗忘之塔 4F"}

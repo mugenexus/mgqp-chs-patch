@@ -1,0 +1,3 @@
+{"id": "Map198.rvdata2#0", "file": "Map198.rvdata2", "path": "$.@events{3}.@pages[0].@list[2].@parameters[0]", "jp": "宝箱には鍵が掛かっている……", "cn": "宝箱上挂着锁……"}
+{"id": "Map198.rvdata2#1", "file": "Map198.rvdata2", "path": "$.@events{5}.@pages[0].@list[1].@parameters[0]", "jp": "壺は蜜壺だった！", "cn": "壶是蜜壶！"}
+{"id": "Map198.rvdata2#2", "file": "Map198.rvdata2", "path": "$.@display_name", "jp": "サルーン廃鉱 B2F", "cn": "萨伦废矿 B2F"}

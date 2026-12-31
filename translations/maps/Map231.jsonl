@@ -1,0 +1,15 @@
+{"id": "Map231.rvdata2#0", "file": "Map231.rvdata2", "path": "$.@events{8}.@pages[0].@list[1].@parameters[0]", "jp": "【補給たつのこ】", "cn": "【补给龙之子】"}
+{"id": "Map231.rvdata2#1", "file": "Map231.rvdata2", "path": "$.@events{8}.@pages[0].@list[2].@parameters[0]", "jp": "物資を補給するのです！", "cn": "是来补充物资的！"}
+{"id": "Map231.rvdata2#2", "file": "Map231.rvdata2", "path": "$.@events{8}.@pages[0].@list[3].@parameters[0]", "jp": "転職の書も持ってきているのです！", "cn": "还带来了转职之书！"}
+{"id": "Map231.rvdata2#3", "file": "Map231.rvdata2", "path": "$.@events{8}.@pages[0].@list[4].@parameters[0][0]", "jp": "全回復", "cn": "全恢复"}
+{"id": "Map231.rvdata2#4", "file": "Map231.rvdata2", "path": "$.@events{8}.@pages[0].@list[4].@parameters[0][1]", "jp": "物資の購入", "cn": "购买物资"}
+{"id": "Map231.rvdata2#5", "file": "Map231.rvdata2", "path": "$.@events{8}.@pages[0].@list[4].@parameters[0][2]", "jp": "転職の書", "cn": "转职之书"}
+{"id": "Map231.rvdata2#6", "file": "Map231.rvdata2", "path": "$.@events{8}.@pages[0].@list[4].@parameters[0][3]", "jp": "用はない", "cn": "没有事情"}
+{"id": "Map231.rvdata2#7", "file": "Map231.rvdata2", "path": "$.@events{8}.@pages[0].@list[5].@parameters[1]", "jp": "全回復", "cn": "全恢复"}
+{"id": "Map231.rvdata2#8", "file": "Map231.rvdata2", "path": "$.@events{8}.@pages[0].@list[7].@parameters[0]", "jp": "【補給兵】", "cn": "【补给兵】"}
+{"id": "Map231.rvdata2#9", "file": "Map231.rvdata2", "path": "$.@events{8}.@pages[0].@list[8].@parameters[0]", "jp": "薬草と霊薬の詰め合わせなのです！", "cn": "是药草和灵药的组合！"}
+{"id": "Map231.rvdata2#10", "file": "Map231.rvdata2", "path": "$.@events{8}.@pages[0].@list[13].@parameters[0]", "jp": "ルカ達のHPとMPが全快した！", "cn": "鲁卡等人的HP和MP已经完全恢复了！"}
+{"id": "Map231.rvdata2#11", "file": "Map231.rvdata2", "path": "$.@events{8}.@pages[0].@list[16].@parameters[1]", "jp": "物資の購入", "cn": "购买物资"}
+{"id": "Map231.rvdata2#12", "file": "Map231.rvdata2", "path": "$.@events{8}.@pages[0].@list[32].@parameters[1]", "jp": "転職の書", "cn": "转职之书"}
+{"id": "Map231.rvdata2#13", "file": "Map231.rvdata2", "path": "$.@events{8}.@pages[0].@list[36].@parameters[1]", "jp": "用はない", "cn": "没有事情"}
+{"id": "Map231.rvdata2#14", "file": "Map231.rvdata2", "path": "$.@display_name", "jp": "大海賊の洞窟 1F", "cn": "大海贼的洞窟 1F"}

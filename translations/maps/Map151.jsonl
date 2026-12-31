@@ -1,0 +1,12 @@
+{"id": "Map151.rvdata2#0", "file": "Map151.rvdata2", "path": "$.@events{5}.@pages[0].@list[2].@parameters[0]", "jp": "【ルカ】", "cn": "【鲁卡】"}
+{"id": "Map151.rvdata2#1", "file": "Map151.rvdata2", "path": "$.@events{5}.@pages[0].@list[3].@parameters[0]", "jp": "まさか、ここは……！？", "cn": "难道，这里是……！？"}
+{"id": "Map151.rvdata2#2", "file": "Map151.rvdata2", "path": "$.@events{5}.@pages[0].@list[4].@parameters[0]", "jp": "なんで、あの塔が僕達の世界に！？", "cn": "为什么，那座塔会出现在我们的世界里！？"}
+{"id": "Map151.rvdata2#3", "file": "Map151.rvdata2", "path": "$.@events{5}.@pages[0].@list[7].@parameters[0]", "jp": "【アリス】", "cn": "【爱丽丝】"}
+{"id": "Map151.rvdata2#4", "file": "Map151.rvdata2", "path": "$.@events{5}.@pages[0].@list[8].@parameters[0]", "jp": "あの並行世界の消失が、この世界にも影響を与えたのか……", "cn": "那个平行世界的消失，难道也影响到了这个世界……"}
+{"id": "Map151.rvdata2#5", "file": "Map151.rvdata2", "path": "$.@events{5}.@pages[0].@list[9].@parameters[0]", "jp": "やはり、並行世界は相互作用を与え合っているのだな。", "cn": "看来，平行世界是在相互影响着的啊。"}
+{"id": "Map151.rvdata2#6", "file": "Map151.rvdata2", "path": "$.@events{5}.@pages[0].@list[14].@parameters[0]", "jp": "【イリアス】", "cn": "【伊莉娅丝】"}
+{"id": "Map151.rvdata2#7", "file": "Map151.rvdata2", "path": "$.@events{5}.@pages[0].@list[15].@parameters[0]", "jp": "あの並行世界の消失が、この世界にも影響を与えたのです……", "cn": "那个平行世界的消失，给这个世界也带来了影响……"}
+{"id": "Map151.rvdata2#8", "file": "Map151.rvdata2", "path": "$.@events{5}.@pages[0].@list[16].@parameters[0]", "jp": "やはり、並行世界は相互作用を与え合っているのですね。", "cn": "果然，平行世界是在相互产生影响的呢。"}
+{"id": "Map151.rvdata2#9", "file": "Map151.rvdata2", "path": "$.@events{6}.@pages[0].@list[1].@parameters[0]", "jp": "ここから先の通路は壁で埋まっている。", "cn": "前面的通道被墙壁堵住了。"}
+{"id": "Map151.rvdata2#10", "file": "Map151.rvdata2", "path": "$.@events{6}.@pages[0].@list[2].@parameters[0]", "jp": "これより上の階は存在しないようだ……", "cn": "看来上面这一层是不存在的……"}
+{"id": "Map151.rvdata2#11", "file": "Map151.rvdata2", "path": "$.@display_name", "jp": "管理者の塔 1F", "cn": "管理者之塔 1F"}

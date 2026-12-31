@@ -1,0 +1,390 @@
+{"id": "Map644.rvdata2#0", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[1].@parameters[0]", "jp": "どの迷宮に挑みますか？", "cn": "你要挑战哪个迷宫？"}
+{"id": "Map644.rvdata2#1", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[2].@parameters[0]", "jp": "ex_choice_add(\"永劫の森\",1)", "cn": "ex_choice_add(\"永劫之森\",1)"}
+{"id": "Map644.rvdata2#2", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[3].@parameters[0]", "jp": "ex_choice_add(\"修羅の丘\",2)", "cn": "ex_choice_add(\"修罗之丘\",2)"}
+{"id": "Map644.rvdata2#3", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[4].@parameters[0]", "jp": "ex_choice_add(\"真理の海\",3)", "cn": "ex_choice_add(\"真理之海\",3)"}
+{"id": "Map644.rvdata2#4", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[5].@parameters[0]", "jp": "ex_choice_add(\"忘却の砂漠\",4)", "cn": "ex_choice_add(\"忘却的沙漠\",4)"}
+{"id": "Map644.rvdata2#5", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[6].@parameters[0]", "jp": "ex_choice_add(\"回帰の洞窟\",5)", "cn": "ex_choice_add(\"回归的洞窟\",5)"}
+{"id": "Map644.rvdata2#6", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[7].@parameters[0]", "jp": "ex_choice_add(\"位相の塔\",6)", "cn": "ex_choice_add(\"相位之塔\",6)"}
+{"id": "Map644.rvdata2#7", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[8].@parameters[0]", "jp": "ex_choice_add(\"終焉の町\",7)", "cn": "ex_choice_add(\"终焉之镇\",7)"}
+{"id": "Map644.rvdata2#8", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[9].@parameters[0]", "jp": "ex_choice_add(\"無限の混沌\",8)", "cn": "ex_choice_add(\"无限的混沌\",8)"}
+{"id": "Map644.rvdata2#9", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[12].@parameters[0]", "jp": "ex_choice_add(\"永劫の森 レベル1\",1,", "cn": "ex_choice_add(\"永劫之森 等级1\",1,"}
+{"id": "Map644.rvdata2#10", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[14].@parameters[0]", "jp": "ex_choice_add(\"永劫の森 レベル2\",2,", "cn": "ex_choice_add(\"永劫之森 等级2\",2,"}
+{"id": "Map644.rvdata2#11", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[16].@parameters[0]", "jp": "ex_choice_add(\"永劫の森 レベル3\",3,", "cn": "ex_choice_add(\"永劫之森 等级3\",3,"}
+{"id": "Map644.rvdata2#12", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[18].@parameters[0]", "jp": "ex_choice_add(\"永劫の森 レベル4\",4,", "cn": "ex_choice_add(\"永劫之森 等级4\",4,"}
+{"id": "Map644.rvdata2#13", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[20].@parameters[0]", "jp": "ex_choice_add(\"永劫の森 レベル5\",5,", "cn": "ex_choice_add(\"永劫之森 等级5\",5,"}
+{"id": "Map644.rvdata2#14", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[28].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#15", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[36].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#16", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[44].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#17", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[52].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#18", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[60].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#19", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[69].@parameters[0]", "jp": "ex_choice_add(\"修羅の丘 レベル1\",1,", "cn": "ex_choice_add(\"修罗之丘 等级1\",1,"}
+{"id": "Map644.rvdata2#20", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[71].@parameters[0]", "jp": "ex_choice_add(\"修羅の丘 レベル2\",2,", "cn": "ex_choice_add(\"修罗之丘 等级2\",2,"}
+{"id": "Map644.rvdata2#21", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[73].@parameters[0]", "jp": "ex_choice_add(\"修羅の丘 レベル3\",3,", "cn": "ex_choice_add(\"修罗之丘 等级3\",3,"}
+{"id": "Map644.rvdata2#22", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[75].@parameters[0]", "jp": "ex_choice_add(\"修羅の丘 レベル4\",4,", "cn": "ex_choice_add(\"修罗之丘 等级4\",4,"}
+{"id": "Map644.rvdata2#23", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[77].@parameters[0]", "jp": "ex_choice_add(\"修羅の丘 レベル5\",5,", "cn": "ex_choice_add(\"修罗之丘 等级5\",5,"}
+{"id": "Map644.rvdata2#24", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[85].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#25", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[93].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#26", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[101].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#27", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[109].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#28", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[117].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#29", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[126].@parameters[0]", "jp": "ex_choice_add(\"真理の海 レベル1\",1,", "cn": "ex_choice_add(\"真理之海 等级1\",1,"}
+{"id": "Map644.rvdata2#30", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[128].@parameters[0]", "jp": "ex_choice_add(\"真理の海 レベル2\",2,", "cn": "ex_choice_add(\"真理之海 等级2\",2,"}
+{"id": "Map644.rvdata2#31", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[130].@parameters[0]", "jp": "ex_choice_add(\"真理の海 レベル3\",3,", "cn": "ex_choice_add(\"真理之海 等级3\",3,"}
+{"id": "Map644.rvdata2#32", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[132].@parameters[0]", "jp": "ex_choice_add(\"真理の海 レベル4\",4,", "cn": "ex_choice_add(\"真理之海 等级4\",4,"}
+{"id": "Map644.rvdata2#33", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[134].@parameters[0]", "jp": "ex_choice_add(\"真理の海 レベル5\",5,", "cn": "ex_choice_add(\"真理之海 等级5\",5,"}
+{"id": "Map644.rvdata2#34", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[142].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#35", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[150].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#36", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[158].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#37", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[166].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#38", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[174].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#39", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[183].@parameters[0]", "jp": "ex_choice_add(\"忘却の砂漠 レベル1\",1,", "cn": "ex_choice_add(\"忘却的沙漠 等级1\",1,"}
+{"id": "Map644.rvdata2#40", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[185].@parameters[0]", "jp": "ex_choice_add(\"忘却の砂漠 レベル2\",2,", "cn": "ex_choice_add(\"忘却的沙漠 等级2\",2,"}
+{"id": "Map644.rvdata2#41", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[187].@parameters[0]", "jp": "ex_choice_add(\"忘却の砂漠 レベル3\",3,", "cn": "ex_choice_add(\"忘却的沙漠 等级3\",3,"}
+{"id": "Map644.rvdata2#42", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[189].@parameters[0]", "jp": "ex_choice_add(\"忘却の砂漠 レベル4\",4,", "cn": "ex_choice_add(\"忘却的沙漠 等级4\",4,"}
+{"id": "Map644.rvdata2#43", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[191].@parameters[0]", "jp": "ex_choice_add(\"忘却の砂漠 レベル5\",5,", "cn": "ex_choice_add(\"忘却的沙漠 等级5\",5,"}
+{"id": "Map644.rvdata2#44", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[199].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#45", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[207].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#46", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[215].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#47", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[223].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#48", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[231].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#49", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[240].@parameters[0]", "jp": "ex_choice_add(\"回帰の洞窟 レベル1\",1,", "cn": "ex_choice_add(\"回归的洞窟 等级1\",1,"}
+{"id": "Map644.rvdata2#50", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[242].@parameters[0]", "jp": "ex_choice_add(\"回帰の洞窟 レベル2\",2,", "cn": "ex_choice_add(\"回归的洞窟 等级2\",2,"}
+{"id": "Map644.rvdata2#51", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[244].@parameters[0]", "jp": "ex_choice_add(\"回帰の洞窟 レベル3\",3,", "cn": "ex_choice_add(\"回归的洞窟 等级3\",3,"}
+{"id": "Map644.rvdata2#52", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[246].@parameters[0]", "jp": "ex_choice_add(\"回帰の洞窟 レベル4\",4,", "cn": "ex_choice_add(\"回归的洞窟 等级4\",4,"}
+{"id": "Map644.rvdata2#53", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[248].@parameters[0]", "jp": "ex_choice_add(\"回帰の洞窟 レベル5\",5,", "cn": "ex_choice_add(\"回归的洞窟 等级5\",5,"}
+{"id": "Map644.rvdata2#54", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[256].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#55", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[264].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#56", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[272].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#57", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[280].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#58", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[288].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#59", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[297].@parameters[0]", "jp": "ex_choice_add(\"位相の塔 レベル1\",1,", "cn": "ex_choice_add(\"相位的塔 等级1\",1,"}
+{"id": "Map644.rvdata2#60", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[299].@parameters[0]", "jp": "ex_choice_add(\"位相の塔 レベル2\",2,", "cn": "ex_choice_add(\"相位的塔 等级2\",2,"}
+{"id": "Map644.rvdata2#61", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[301].@parameters[0]", "jp": "ex_choice_add(\"位相の塔 レベル3\",3,", "cn": "ex_choice_add(\"相位的塔 等级3\",3,"}
+{"id": "Map644.rvdata2#62", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[303].@parameters[0]", "jp": "ex_choice_add(\"位相の塔 レベル4\",4,", "cn": "ex_choice_add(\"相位的塔 等级4\",4,"}
+{"id": "Map644.rvdata2#63", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[305].@parameters[0]", "jp": "ex_choice_add(\"位相の塔 レベル5\",5,", "cn": "ex_choice_add(\"相位的塔 等级5\",5,"}
+{"id": "Map644.rvdata2#64", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[313].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#65", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[321].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#66", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[329].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#67", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[337].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#68", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[345].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#69", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[354].@parameters[0]", "jp": "ex_choice_add(\"終焉の町 レベル1\",1,", "cn": "ex_choice_add(\"终焉的城镇 等级1\",1,"}
+{"id": "Map644.rvdata2#70", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[356].@parameters[0]", "jp": "ex_choice_add(\"終焉の町 レベル2\",2,", "cn": "ex_choice_add(\"终焉的城镇 等级2\",2,"}
+{"id": "Map644.rvdata2#71", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[358].@parameters[0]", "jp": "ex_choice_add(\"終焉の町 レベル3\",3,", "cn": "ex_choice_add(\"终焉的城镇 等级3\",3,"}
+{"id": "Map644.rvdata2#72", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[360].@parameters[0]", "jp": "ex_choice_add(\"終焉の町 レベル4\",4,", "cn": "ex_choice_add(\"终焉的城镇 等级4\",4,"}
+{"id": "Map644.rvdata2#73", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[362].@parameters[0]", "jp": "ex_choice_add(\"終焉の町 レベル5\",5,", "cn": "ex_choice_add(\"终焉的城镇 等级5\",5,"}
+{"id": "Map644.rvdata2#74", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[370].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#75", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[378].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#76", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[386].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#77", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[394].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#78", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[402].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#79", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[411].@parameters[0]", "jp": "ex_choice_add(\"無限の混沌 レベル1\",1,", "cn": "ex_choice_add(\"无限的混沌 等级1\",1,"}
+{"id": "Map644.rvdata2#80", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[413].@parameters[0]", "jp": "ex_choice_add(\"無限の混沌 レベル2\",2,", "cn": "ex_choice_add(\"无限的混沌 等级2\",2,"}
+{"id": "Map644.rvdata2#81", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[415].@parameters[0]", "jp": "ex_choice_add(\"無限の混沌 レベル3\",3,", "cn": "ex_choice_add(\"无限的混沌 等级3\",3,"}
+{"id": "Map644.rvdata2#82", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[417].@parameters[0]", "jp": "ex_choice_add(\"無限の混沌 レベル4\",4,", "cn": "ex_choice_add(\"无限的混沌 等级4\",4,"}
+{"id": "Map644.rvdata2#83", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[419].@parameters[0]", "jp": "ex_choice_add(\"無限の混沌 レベル5\",5,", "cn": "ex_choice_add(\"无限的混沌 等级5\",5,"}
+{"id": "Map644.rvdata2#84", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[427].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#85", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[435].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#86", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[443].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#87", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[451].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#88", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[459].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#89", "file": "Map644.rvdata2", "path": "$.@events{2}.@pages[0].@list[473].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#90", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[7].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#91", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[8].@parameters[0]", "jp": "ここに出て来る魔物は、みんな見覚えがあるだろうけど……", "cn": "这里出现的魔物，大家应该都有印象吧……"}
+{"id": "Map644.rvdata2#92", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[9].@parameters[0]", "jp": "強さまで同じだとは思わない方がいいよ。", "cn": "但它们的强度可能并不一样，最好不要这么想。"}
+{"id": "Map644.rvdata2#93", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[11].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#94", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[12].@parameters[0]", "jp": "ゴリ押しは通じないだろうから、耐性を考えるのが大事。", "cn": "硬闯可能行不通，考虑耐性很重要。"}
+{"id": "Map644.rvdata2#95", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[13].@parameters[0]", "jp": "相手の弱点属性を攻めていけば有利に戦えるはずだよ。", "cn": "攻击对方的弱点属性，应该能更有利地战斗。"}
+{"id": "Map644.rvdata2#96", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[15].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#97", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[16].@parameters[0]", "jp": "同じ外見でも、外界の魔物とは属性耐性が異なるから……", "cn": "即使外表相同，与外界的魔物属性耐性也可能不同……"}
+{"id": "Map644.rvdata2#98", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[17].@parameters[0]", "jp": "その点、注意してね。", "cn": "这点要注意。"}
+{"id": "Map644.rvdata2#99", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[23].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#100", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[24].@parameters[0]", "jp": "ダンジョンに出現する魔物は、カオス化した並行事象の断片。", "cn": "出现在迷宫中的魔物，是混沌化的平行事件碎片。"}
+{"id": "Map644.rvdata2#101", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[25].@parameters[0]", "jp": "会話はできないし、仲間にもならないから注意してね。", "cn": "它们无法对话，也不会成为伙伴，要注意。"}
+{"id": "Map644.rvdata2#102", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[27].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#103", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[28].@parameters[0]", "jp": "一部の使用スキルなんかも、図鑑とは違う事があるよ。", "cn": "一些使用的技能，可能与图鉴中的不同。"}
+{"id": "Map644.rvdata2#104", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[29].@parameters[0]", "jp": "属性耐性なんかも、図鑑より強力になってるしね。", "cn": "属性耐性也可能比图鉴中的更强。"}
+{"id": "Map644.rvdata2#105", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[31].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#106", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[32].@parameters[0]", "jp": "誘惑もしてこないし、負けた後の陵辱も省略……", "cn": "它们不会诱惑你，也不会在你失败后侮辱你……"}
+{"id": "Map644.rvdata2#107", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[33].@parameters[0]", "jp": "ねぇ、ちょっとがっかりした？", "cn": "呐，是不是有点失望？"}
+{"id": "Map644.rvdata2#108", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[39].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#109", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[40].@parameters[0]", "jp": "外界の魔物より、耐性が強化されてるってのは言ったよね。", "cn": "之前说过这里的耐性比外界的魔物更强对吧。"}
+{"id": "Map644.rvdata2#110", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[41].@parameters[0]", "jp": "外ではあんまりお目に掛からない、物理耐性なんかもあるよ。", "cn": "甚至还有外面很少见到的物理耐性哦。"}
+{"id": "Map644.rvdata2#111", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[43].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#112", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[44].@parameters[0]", "jp": "だいたい、その魔物の得意技能は耐性も高いんだ。", "cn": "基本上，那种魔物的得意技能耐性也很高。"}
+{"id": "Map644.rvdata2#113", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[45].@parameters[0]", "jp": "戦士タイプだと物理に強くて、魔法タイプだと魔法に強い……", "cn": "战士类型的话物理强，魔法类型的话魔法强……"}
+{"id": "Map644.rvdata2#114", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[47].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#115", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[48].@parameters[0]", "jp": "だから戦士タイプには、魔法で攻めるべきだね。", "cn": "所以对战士类型，应该用魔法攻击。"}
+{"id": "Map644.rvdata2#116", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[49].@parameters[0]", "jp": "たいてい快楽も有効だから……くやしい、でも感じちゃう。", "cn": "通常快乐也有效……虽然很不甘心，但身体还是会变得有感觉。"}
+{"id": "Map644.rvdata2#117", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[51].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#118", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[52].@parameters[0]", "jp": "他にもヌルネバの奴とか、ゴースト系とかは物理に強いんだ。", "cn": "还有像努尔涅巴的家伙，幽灵系也是物理强。"}
+{"id": "Map644.rvdata2#119", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[53].@parameters[0]", "jp": "ヌルネバは雷、ゴーストは炎で攻めると有利に戦えるよ。", "cn": "努尔涅巴用雷，幽灵用火攻击会更有利。"}
+{"id": "Map644.rvdata2#120", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[55].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#121", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[56].@parameters[0]", "jp": "あらためて、イリアス神殿で各種族の耐性を聞いてごらん。", "cn": "重新在伊莉娅丝神殿问问各种族的耐性吧。"}
+{"id": "Map644.rvdata2#122", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[57].@parameters[0]", "jp": "強化されてても、だいたいはその傾向に沿ってるはずだよ。", "cn": "即使强化了，大体上还是符合这个倾向的。"}
+{"id": "Map644.rvdata2#123", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[63].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#124", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[64].@parameters[0]", "jp": "すでに死神から、説明は聞いてると思うけど……", "cn": "我想你已经从死神那里听过了……"}
+{"id": "Map644.rvdata2#125", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[65].@parameters[0]", "jp": "レア値が高いほど、性能の良い秘装備が手に入るよ。", "cn": "稀有值越高，性能好的秘装备越容易入手。"}
+{"id": "Map644.rvdata2#126", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[67].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#127", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[68].@parameters[0]", "jp": "レア値は敵を倒すとちょっとだけ、階段を降りると大きく上がる。", "cn": "稀有值在打倒敌人时会稍微上升，下楼梯时会大幅提高。"}
+{"id": "Map644.rvdata2#128", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[69].@parameters[0]", "jp": "それに対して敵の強さは、階段を降りるごとに上がるんだ。", "cn": "相对的，敌人的强度是每下一层楼梯就会上升。"}
+{"id": "Map644.rvdata2#129", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[71].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#130", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[72].@parameters[0]", "jp": "だから……敵との戦闘を避けて階段をひたすら降り、", "cn": "所以……避开与敌人的战斗，一味地下降楼梯，"}
+{"id": "Map644.rvdata2#131", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[73].@parameters[0]", "jp": "レア値の上がった深層で逃げ回りながら宝箱を漁るのもアリだね。", "cn": "在稀有值上升的深层四处逃窜同时寻找宝箱也是一种策略。"}
+{"id": "Map644.rvdata2#132", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[79].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#133", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[80].@parameters[0]", "jp": "弓矢を持った敵や素早い敵は、攻撃命中率も高いよ。", "cn": "持有弓箭的敌人或敏捷高的敌人，攻击命中率也很高。"}
+{"id": "Map644.rvdata2#134", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[81].@parameters[0]", "jp": "こちらの回避率が高くても、相殺されるから注意してね。", "cn": "即使我方的回避率很高，也会被抵消，所以要注意。"}
+{"id": "Map644.rvdata2#135", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[83].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#136", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[84].@parameters[0]", "jp": "逆に、回避率が異常に高い敵の場合も……", "cn": "相反，如果敌人的回避率异常高……"}
+{"id": "Map644.rvdata2#137", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[85].@parameters[0]", "jp": "弓矢や銃みたいな、命中率が高い攻撃で捕捉可能だよ。", "cn": "像弓箭或铳这样的高命中率攻击可以捕捉到。"}
+{"id": "Map644.rvdata2#138", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[87].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#139", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[88].@parameters[0]", "jp": "あと、「魔力集中」や「精神集中」を使うと……", "cn": "另外，使用「魔力集中」或「精神集中」后……"}
+{"id": "Map644.rvdata2#140", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[89].@parameters[0]", "jp": "その直後の攻撃は、必ず当たる事も覚えておいてね。", "cn": "记住，那之后的攻击一定会命中。"}
+{"id": "Map644.rvdata2#141", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[95].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#142", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[96].@parameters[0]", "jp": "ここの敵は、補助魔法もけっこう使ってくるよ。", "cn": "这里的敌人也会使用相当多的辅助魔法。"}
+{"id": "Map644.rvdata2#143", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[97].@parameters[0]", "jp": "ただでさえ強いのに、強化までされたら厳しいよね？", "cn": "本来就很强，再加上强化的话会很严峻吧？"}
+{"id": "Map644.rvdata2#144", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[99].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#145", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[100].@parameters[0]", "jp": "そういう場合、補助効果の無効化スキルを使おう！", "cn": "在这种情况下，使用辅助效果无效化的技能吧！"}
+{"id": "Map644.rvdata2#146", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[101].@parameters[0]", "jp": "僧侶系の覚えるキャンセルや、獣系の凍てつく波動などだね。", "cn": "比如僧侣系的驱散技能，或兽系的冰冻波动等。"}
+{"id": "Map644.rvdata2#147", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[103].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#148", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[104].@parameters[0]", "jp": "ただし、一部のボスはこうした補助無効スキルを使う事も。", "cn": "不过，一部分的Boss也会使用这种辅助无效技能。"}
+{"id": "Map644.rvdata2#149", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[105].@parameters[0]", "jp": "こちらの強化効果が無効化されるから、注意してね。", "cn": "我方的强化效果会被无效化，所以要注意。"}
+{"id": "Map644.rvdata2#150", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[111].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#151", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[112].@parameters[0]", "jp": "スキルの説明の威力のところに「力・器」とあった場合……", "cn": "如果技能说明的威力部分写着「力・器」……"}
+{"id": "Map644.rvdata2#152", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[113].@parameters[0]", "jp": "力と器用さの両方が、威力に影響するよ。", "cn": "力量和灵巧都会影响威力。"}
+{"id": "Map644.rvdata2#153", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[115].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#154", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[116].@parameters[0]", "jp": "でも「力or器」とあった場合は、高い方が", "cn": "但如果写着「力or灵」，那么就会用数值高的那个来计算威力"}
+{"id": "Map644.rvdata2#155", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[117].@parameters[0]", "jp": "威力計算に使われるんだよ。", "cn": "威力计算时会用数值高的那个。"}
+{"id": "Map644.rvdata2#156", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[119].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#157", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[120].@parameters[0]", "jp": "あと「攻撃力の代わりに器用さが使われる」ってアビリティだけど、", "cn": "还有「用灵巧代替攻击力」这种能力，"}
+{"id": "Map644.rvdata2#158", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[121].@parameters[0]", "jp": "これも実際は高い方の能力値が使われるんだよ。", "cn": "实际上也是用数值高的那个能力值。"}
+{"id": "Map644.rvdata2#159", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[123].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#160", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[124].@parameters[0]", "jp": "「攻撃力の代わりに器用さが使われる」場合、", "cn": "「用灵巧代替攻击力」的情况下，"}
+{"id": "Map644.rvdata2#161", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[125].@parameters[0]", "jp": "器用さよりも攻撃力の方が高かったら、使われるのは攻撃力ね。", "cn": "如果攻击力比灵巧高，那么用的还是攻击力。"}
+{"id": "Map644.rvdata2#162", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[127].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#163", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[128].@parameters[0]", "jp": "だからこういう能力値置き換え系のアビリティでも、", "cn": "所以这种能力值替换的技能，"}
+{"id": "Map644.rvdata2#164", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[129].@parameters[0]", "jp": "かえってダメージが減ったりって事はないから安心だよ～♪", "cn": "反而不会导致伤害减少，可以放心～♪"}
+{"id": "Map644.rvdata2#165", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[135].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#166", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[136].@parameters[0]", "jp": "混沌の迷宮じゃ、100階ごとに超強力なボスが出現するけど……", "cn": "混沌迷宫里，每100层会出现一个超强力Boss，……"}
+{"id": "Map644.rvdata2#167", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[137].@parameters[0]", "jp": "こいつは、戦わなくても先に進むことが出来るよ。", "cn": "不过不打它也能继续前进。"}
+{"id": "Map644.rvdata2#168", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[139].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#169", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[140].@parameters[0]", "jp": "でも超強力ボスを倒せば、とってもいい事があるよ！", "cn": "但如果能打败超强力BOSS，会有非常好的奖励哦！"}
+{"id": "Map644.rvdata2#170", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[141].@parameters[0]", "jp": "腕に自信があれば、挑んでみたらぁ？", "cn": "如果对自己的实力有信心，不妨挑战一下？"}
+{"id": "Map644.rvdata2#171", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[143].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#172", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[144].@parameters[0]", "jp": "どうせ、歯が立たないだろうけど……", "cn": "反正估计是打不过的……"}
+{"id": "Map644.rvdata2#173", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[145].@parameters[0]", "jp": "（君達なら、きっと打ち勝てるよ！）", "cn": "（你们的话，一定能战胜的！）"}
+{"id": "Map644.rvdata2#174", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[147].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#175", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[148].@parameters[0]", "jp": "あっ、ごめ～ん♪♪♪", "cn": "啊，对不起♪♪♪"}
+{"id": "Map644.rvdata2#176", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[149].@parameters[0]", "jp": "本音と建前が逆になっちゃったぁ♪♪♪", "cn": "真心话和场面话刚才不小心说反了呢♪♪♪"}
+{"id": "Map644.rvdata2#177", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[151].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#178", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[152].@parameters[0]", "jp": "イラッとした？", "cn": "生气了吗？"}
+{"id": "Map644.rvdata2#179", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[153].@parameters[0]", "jp": "ねぇねぇ、イラッとしたぁ……？", "cn": "呐呐，生气了吗……？"}
+{"id": "Map644.rvdata2#180", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[159].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#181", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[160].@parameters[0]", "jp": "ちゃんと、レア宝箱を開けられるヒトをパーティに入れてる？", "cn": "有好好地把能打开稀有宝箱的人加入队伍吗？"}
+{"id": "Map644.rvdata2#182", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[161].@parameters[0]", "jp": "青や緑の宝箱を見つけても、開けられなかったら超悔しいよね。", "cn": "看到蓝色或绿色的宝箱却打不开，超郁闷的吧。"}
+{"id": "Map644.rvdata2#183", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[163].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#184", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[164].@parameters[0]", "jp": "あと秘武器は1000個、秘防具は2000個まで持つ事ができるよ。", "cn": "另外，秘密武器最多可以带1000个，秘密防具最多可以带2000个。"}
+{"id": "Map644.rvdata2#185", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[165].@parameters[0]", "jp": "それ以上は持てないから、不要品はこまめに処分してね。", "cn": "超过这个数量就带不了了，所以不要的物品要勤快地处理掉哦。"}
+{"id": "Map644.rvdata2#186", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[167].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#187", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[168].@parameters[0]", "jp": "この数には、仲間が装備している分も含まれるよ。", "cn": "这个数量包括了伙伴们装备的部分。"}
+{"id": "Map644.rvdata2#188", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[169].@parameters[0]", "jp": "鍛冶屋に話し掛けると所持数を教えてくれるから、要チェック！", "cn": "跟铁匠说话的话会告诉你持有数量，要检查哦！"}
+{"id": "Map644.rvdata2#189", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[175].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#190", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[176].@parameters[0]", "jp": "会心率アップや回避率アップの効果は重複するけど……", "cn": "会心率提升和回避率提升的效果是可以叠加的，但是……"}
+{"id": "Map644.rvdata2#191", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[177].@parameters[0]", "jp": "複数あっても、単純な合計値にはならないからね。", "cn": "即使有多个，也不会简单地变成总和。"}
+{"id": "Map644.rvdata2#192", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[179].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#193", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[180].@parameters[0]", "jp": "例えば、会心率50%のアビリティと50%の武器を装備しても……", "cn": "比如，装备了会心率50%的能力和50%的武器……"}
+{"id": "Map644.rvdata2#194", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[181].@parameters[0]", "jp": "合わせて100%じゃなく、75%になっちゃうんだ。", "cn": "加起来不是100%，而是变成75%。"}
+{"id": "Map644.rvdata2#195", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[183].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#196", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[184].@parameters[0]", "jp": "重複計算式を知りたい？　言って分かる？", "cn": "想知道叠加计算公式吗？　说出来能明白吗？"}
+{"id": "Map644.rvdata2#197", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[185].@parameters[0]", "jp": "N,M,Lを補正値として、1-[(1-N)*(1-M)*(1-L)...]だね。", "cn": "N,M,L作为修正值，1-[(1-N)*(1-M)*(1-L)...]对吧。"}
+{"id": "Map644.rvdata2#198", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[187].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#199", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[188].@parameters[0]", "jp": "この計算式が適用されるのは、会心率とか耐性値とか……", "cn": "这个计算公式适用于会心率、耐性值等……"}
+{"id": "Map644.rvdata2#200", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[189].@parameters[0]", "jp": "100%が最高値になるパラメータの重複計算って事に注意。", "cn": "100%达到最高值的参数重叠计算时要注意。"}
+{"id": "Map644.rvdata2#201", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[191].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#202", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[192].@parameters[0]", "jp": "威力強化とか、そういう付加能力はそのまま合計されるよ。", "cn": "威力强化之类的附加能力会直接相加。"}
+{"id": "Map644.rvdata2#203", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[193].@parameters[0]", "jp": "通向けの知識だけど、覚えておいてもいいかもね。", "cn": "虽然只是些小知识，但记住也无妨。"}
+{"id": "Map644.rvdata2#204", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[195].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#205", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[196].@parameters[0]", "jp": "あと、秘装備に同じタイプの付加能力が複数ついた場合……", "cn": "另外，秘装备如果有多个相同类型的附加能力……"}
+{"id": "Map644.rvdata2#206", "file": "Map644.rvdata2", "path": "$.@events{4}.@pages[0].@list[197].@parameters[0]", "jp": "ちゃんと重複するから、損にはならないよ♪", "cn": "确实会重叠，所以不会吃亏哦♪"}
+{"id": "Map644.rvdata2#207", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[1].@parameters[0][0]", "jp": "混沌の迷宮に挑む", "cn": "挑战混沌迷宫"}
+{"id": "Map644.rvdata2#208", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[1].@parameters[0][1]", "jp": "混沌の迷宮・修羅に挑む", "cn": "挑战混沌迷宫・修罗"}
+{"id": "Map644.rvdata2#209", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[1].@parameters[0][2]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map644.rvdata2#210", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[2].@parameters[1]", "jp": "混沌の迷宮に挑む", "cn": "挑战混沌迷宫"}
+{"id": "Map644.rvdata2#211", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[4].@parameters[1]", "jp": "混沌の迷宮・修羅に挑む", "cn": "挑战混沌迷宫・修罗"}
+{"id": "Map644.rvdata2#212", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[11].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#213", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[13].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map644.rvdata2#214", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[23].@parameters[0]", "jp": "混沌の迷宮を第何階層から始めますか？", "cn": "要从混沌迷宫的第几层开始？"}
+{"id": "Map644.rvdata2#215", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[24].@parameters[0]", "jp": "ex_choice_add(\"第1階層\",1)", "cn": "ex_choice_add(\"第1层\",1)"}
+{"id": "Map644.rvdata2#216", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[25].@parameters[0]", "jp": "ex_choice_add(\"第101階層\",2)", "cn": "ex_choice_add(\"第101层\",2)"}
+{"id": "Map644.rvdata2#217", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[26].@parameters[0]", "jp": "ex_choice_add(\"第201階層\",3,", "cn": "ex_choice_add(\"第201层\",3,"}
+{"id": "Map644.rvdata2#218", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[28].@parameters[0]", "jp": "ex_choice_add(\"第301階層\",4,", "cn": "ex_choice_add(\"第301层\",4,"}
+{"id": "Map644.rvdata2#219", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[30].@parameters[0]", "jp": "ex_choice_add(\"第401階層\",5,", "cn": "ex_choice_add(\"第401层\",5,"}
+{"id": "Map644.rvdata2#220", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[32].@parameters[0]", "jp": "ex_choice_add(\"第601階層\",6,", "cn": "ex_choice_add(\"第601层\",6,"}
+{"id": "Map644.rvdata2#221", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[41].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#222", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[50].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#223", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[59].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#224", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[68].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#225", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[77].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#226", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[86].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#227", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[95].@parameters[0]", "jp": "混沌の迷宮に入りますか？", "cn": "要进入混沌迷宫吗？"}
+{"id": "Map644.rvdata2#228", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[96].@parameters[0][0]", "jp": "はい", "cn": "是"}
+{"id": "Map644.rvdata2#229", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[96].@parameters[0][1]", "jp": "いいえ", "cn": "否"}
+{"id": "Map644.rvdata2#230", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[97].@parameters[1]", "jp": "はい", "cn": "是"}
+{"id": "Map644.rvdata2#231", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[103].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#232", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[105].@parameters[1]", "jp": "いいえ", "cn": "否"}
+{"id": "Map644.rvdata2#233", "file": "Map644.rvdata2", "path": "$.@events{3}.@pages[0].@list[113].@parameters[0]", "jp": "開始", "cn": "开始"}
+{"id": "Map644.rvdata2#234", "file": "Map644.rvdata2", "path": "$.@events{5}.@pages[0].@list[2].@parameters[0]", "jp": "最高到達階層：なし", "cn": "最高到达层：没有"}
+{"id": "Map644.rvdata2#235", "file": "Map644.rvdata2", "path": "$.@events{5}.@pages[0].@list[7].@parameters[0]", "jp": "最高到達階層：\\V[122]階層", "cn": "最高到达层：\\V[122]层"}
+{"id": "Map644.rvdata2#236", "file": "Map644.rvdata2", "path": "$.@events{5}.@pages[0].@list[8].@parameters[0]", "jp": "うさぎポイント：\\V[910]", "cn": "兔子点数：\\V[910]"}
+{"id": "Map644.rvdata2#237", "file": "Map644.rvdata2", "path": "$.@events{5}.@pages[0].@list[12].@parameters[0]", "jp": "最高到達階層：\\V[122]階層", "cn": "最高到达层：\\V[122]层"}
+{"id": "Map644.rvdata2#238", "file": "Map644.rvdata2", "path": "$.@events{5}.@pages[0].@list[13].@parameters[0]", "jp": "最高到達階層・修羅：\\V[156]階層", "cn": "最高到达层・修罗：\\V[156]层"}
+{"id": "Map644.rvdata2#239", "file": "Map644.rvdata2", "path": "$.@events{5}.@pages[0].@list[14].@parameters[0]", "jp": "うさぎポイント：\\V[910]", "cn": "兔子点数：\\V[910]"}
+{"id": "Map644.rvdata2#240", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[3].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#241", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[4].@parameters[0]", "jp": "ボクが改造した、メイドv2.2だよ！", "cn": "这是我改造过的，女仆v2.2哦！"}
+{"id": "Map644.rvdata2#242", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[11].@parameters[0]", "jp": "【メイド】", "cn": "【女仆】"}
+{"id": "Map644.rvdata2#243", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[12].@parameters[0]", "jp": "ご用を申し付け下さい。", "cn": "请吩咐。"}
+{"id": "Map644.rvdata2#244", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[13].@parameters[0]", "jp": "転職やアイテム倉庫も、こちらで承ります。", "cn": "转职和物品仓库也在这里办理。"}
+{"id": "Map644.rvdata2#245", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[14].@parameters[0]", "jp": "unlimited_choices(11, [\"転職・転種する\",", "cn": "unlimited_choices(11, [\"转职・转种\","}
+{"id": "Map644.rvdata2#246", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[15].@parameters[0]", "jp": "\"パーティを編集する\",", "cn": "\"编辑队伍\","}
+{"id": "Map644.rvdata2#247", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[16].@parameters[0]", "jp": "\"パーティの登録・呼び出しを行う\",", "cn": "\"进行队伍的录入・呼出\","}
+{"id": "Map644.rvdata2#248", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[17].@parameters[0]", "jp": "\"アイテム倉庫を使う\", ", "cn": "\"使用物品仓库\", "}
+{"id": "Map644.rvdata2#249", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[18].@parameters[0]", "jp": "\"控えメンバーの装備を全て外す\", ", "cn": "\"卸下所有替补成员的装备\", "}
+{"id": "Map644.rvdata2#250", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[19].@parameters[0]", "jp": "\"用はない\"])", "cn": "\"没有事情\"])"}
+{"id": "Map644.rvdata2#251", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[34].@parameters[0][0]", "jp": "登録したパーティを呼び出す", "cn": "呼出已录入的队伍"}
+{"id": "Map644.rvdata2#252", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[34].@parameters[0][1]", "jp": "パーティを登録する ", "cn": "录入队伍 "}
+{"id": "Map644.rvdata2#253", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[34].@parameters[0][2]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map644.rvdata2#254", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[35].@parameters[1]", "jp": "登録したパーティを呼び出す", "cn": "呼出已录入的队伍"}
+{"id": "Map644.rvdata2#255", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[38].@parameters[1]", "jp": "パーティを登録する ", "cn": "录入队伍 "}
+{"id": "Map644.rvdata2#256", "file": "Map644.rvdata2", "path": "$.@events{18}.@pages[0].@list[41].@parameters[1]", "jp": "やめる", "cn": "放弃"}
+{"id": "Map644.rvdata2#257", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[1].@parameters[0]", "jp": "武器やスキルの解説書がある……", "cn": "这里有武器和技能的解说书……"}
+{"id": "Map644.rvdata2#258", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[2].@parameters[0][0]", "jp": "武器固有能力の章", "cn": "武器固有能力章"}
+{"id": "Map644.rvdata2#259", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[2].@parameters[0][1]", "jp": "スキル固有能力の章", "cn": "技能固有能力章"}
+{"id": "Map644.rvdata2#260", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[2].@parameters[0][2]", "jp": "あとがきを読む", "cn": "阅读后记"}
+{"id": "Map644.rvdata2#261", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[2].@parameters[0][3]", "jp": "読むのをやめる", "cn": "停止阅读"}
+{"id": "Map644.rvdata2#262", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[3].@parameters[1]", "jp": "武器固有能力の章", "cn": "武器固有能力章"}
+{"id": "Map644.rvdata2#263", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[5].@parameters[0]", "jp": "短剣：回避率がアップする", "cn": "短剑：提升回避率"}
+{"id": "Map644.rvdata2#264", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[6].@parameters[0]", "jp": "　　　短剣技で暗闇・麻痺・睡眠・ショック状態の敵を攻撃すると特大ダメージ", "cn": "　　　用短剑技能攻击处于黑暗・麻痹・睡眠・电击状态的敌人会造成特大伤害"}
+{"id": "Map644.rvdata2#265", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[7].@parameters[0]", "jp": "剣：剣技使用時、防御状態になる事がある", "cn": "剑：使用剑技时，有时会进入防御状态"}
+{"id": "Map644.rvdata2#266", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[8].@parameters[0]", "jp": "騎士剣：物理攻撃を受け止めて無効化しつつ反撃する事がある", "cn": "骑士剑：有时能抵挡物理攻击并反击"}
+{"id": "Map644.rvdata2#267", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[10].@parameters[0]", "jp": "巨剣：会心率が高く、剣技で攻撃した相手の防御力低下", "cn": "巨剑：会心率高，用剑技攻击对手会降低其防御力"}
+{"id": "Map644.rvdata2#268", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[11].@parameters[0]", "jp": "　　　防御力低下状態の敵を剣技で攻撃すると特大ダメージ", "cn": "　　　用剑技攻击处于防御力降低状态的敌人会造成特大伤害"}
+{"id": "Map644.rvdata2#269", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[12].@parameters[0]", "jp": "尖剣：SPチャージ増加、尖剣技でもSP回復", "cn": "尖剑：SP充能增加，用尖剑技能也能恢复SP"}
+{"id": "Map644.rvdata2#270", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[13].@parameters[0]", "jp": "　　　尖剣技でバーン状態の敵を攻撃すると特大ダメージ", "cn": "　　　用尖剑技能攻击处于燃烧状态的敌人会造成特大伤害"}
+{"id": "Map644.rvdata2#271", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[15].@parameters[0]", "jp": "魔導剣：剣技か魔法を使うと、スイッチングを行い能力値強化", "cn": "魔导剑：使用剑技或魔法时，会切换能力值强化"}
+{"id": "Map644.rvdata2#272", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[16].@parameters[0]", "jp": "　　　　剣技で攻撃力重視、魔法で魔力重視のパラメータになる", "cn": "　　　　剑技侧重攻击力，魔法侧重魔力"}
+{"id": "Map644.rvdata2#273", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[17].@parameters[0]", "jp": "槍：槍技で攻撃した相手の素早さ低下", "cn": "槍：用枪技攻击对手会降低其敏捷"}
+{"id": "Map644.rvdata2#274", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[18].@parameters[0]", "jp": "重槍：素早さ低下・スロウ・ストップの敵を槍技で攻撃すると特大ダメージ", "cn": "重枪：使用枪技攻击敏捷降低、减速、停止的对手时，造成超大伤害"}
+{"id": "Map644.rvdata2#275", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[20].@parameters[0]", "jp": "刀：会心率が高く、会心時のダメージ増加", "cn": "刀：会心率高，会心时伤害增加"}
+{"id": "Map644.rvdata2#276", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[21].@parameters[0]", "jp": "忍者刀：忍術使用時、回避率アップ", "cn": "忍者刀：使用忍术时，提升回避率"}
+{"id": "Map644.rvdata2#277", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[22].@parameters[0]", "jp": "拳：会心率が高く、会心時のダメージ増加", "cn": "拳：会心率高，会心时伤害增加"}
+{"id": "Map644.rvdata2#278", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[23].@parameters[0]", "jp": "牙：会心率が高く、獣技で攻撃した相手の素早さ低下", "cn": "牙：会心率高，用兽技攻击对手会降低其敏捷"}
+{"id": "Map644.rvdata2#279", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[25].@parameters[0]", "jp": "斧：会心率が非常に高く、斧技で攻撃した相手の防御力低下", "cn": "斧：会心率非常高，用斧技攻击对手会降低其防御力"}
+{"id": "Map644.rvdata2#280", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[26].@parameters[0]", "jp": "　　防御力低下状態の敵を斧技で攻撃すると特大ダメージ", "cn": "　　用斧技攻击处于防御力降低状态的敌人会造成特大伤害"}
+{"id": "Map644.rvdata2#281", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[27].@parameters[0]", "jp": "棍：会心率が高く、棍技で攻撃した相手の防御力低下", "cn": "棍：会心率高，用棍技攻击对手会降低其防御力"}
+{"id": "Map644.rvdata2#282", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[28].@parameters[0]", "jp": "　　フリーズ状態の敵を棍技で攻撃すると特大ダメージ", "cn": "　　用棍技攻击处于冻结状态的敌人会造成特大伤害"}
+{"id": "Map644.rvdata2#283", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[30].@parameters[0]", "jp": "鎌：鎌技で攻撃した相手の魔力・精神力低下", "cn": "镰：用镰技攻击对手会降低其魔力和精神力"}
+{"id": "Map644.rvdata2#284", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[31].@parameters[0]", "jp": "　　沈黙・混乱・睡眠状態の敵を鎌技で攻撃すると特大ダメージ", "cn": "　　用镰技攻击处于沉默・混乱・睡眠状态的敌人会造成特大伤害"}
+{"id": "Map644.rvdata2#285", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[32].@parameters[0]", "jp": "杖：ターン終了時、祈りで味方全体を癒す事がある", "cn": "杖：回合结束时，有时会通过祈祷治愈我方全体"}
+{"id": "Map644.rvdata2#286", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[33].@parameters[0]", "jp": "ロッド：ターン開始時、魔力を高める事がある", "cn": "法杖：回合开始时，有时会提升魔力"}
+{"id": "Map644.rvdata2#287", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[35].@parameters[0]", "jp": "弓矢：弱体状態の敵を弓技で攻撃すると特大ダメージ", "cn": "弓箭：用弓技攻击处于弱化状态的敌人会造成特大伤害"}
+{"id": "Map644.rvdata2#288", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[36].@parameters[0]", "jp": "鞭：敵全体を攻撃", "cn": "鞭：攻击全体敌人"}
+{"id": "Map644.rvdata2#289", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[37].@parameters[0]", "jp": "　　鞭技で攻撃した相手を拘束、攻撃力低下", "cn": "　　用鞭技攻击敌人会拘束并降低其攻击力"}
+{"id": "Map644.rvdata2#290", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[38].@parameters[0]", "jp": "竪琴：混乱・誘惑状態の敵を歌う・海技で攻撃すると特大ダメージ", "cn": "竖琴：用歌声・海技攻击处于混乱・诱惑状态的敌人会造成特大伤害"}
+{"id": "Map644.rvdata2#291", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[40].@parameters[0]", "jp": "ブーメラン：敵全体を攻撃", "cn": "回旋镖：攻击全体敌人"}
+{"id": "Map644.rvdata2#292", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[41].@parameters[0]", "jp": "　　　　　　投擲使用時、回避率アップ", "cn": "　　　　　　投掷使用时，回避率提升"}
+{"id": "Map644.rvdata2#293", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[42].@parameters[0]", "jp": "鉄球：敵全体を攻撃", "cn": "铁球：攻击全体敌人"}
+{"id": "Map644.rvdata2#294", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[43].@parameters[0]", "jp": "　　　スタン状態の敵を鉄球技で攻撃すると特大ダメージ", "cn": "　　　用铁球技攻击处于眩晕状态的敌人会造成特大伤害"}
+{"id": "Map644.rvdata2#295", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[45].@parameters[0]", "jp": "扇：会心率が高い", "cn": "扇：会心率高"}
+{"id": "Map644.rvdata2#296", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[46].@parameters[0]", "jp": "　　恍惚・誘惑・失禁状態の敵を扇技で攻撃すると特大ダメージ", "cn": "　　用扇技攻击处于恍惚・诱惑・失禁状态的敌人会造成特大伤害"}
+{"id": "Map644.rvdata2#297", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[47].@parameters[0]", "jp": "包丁：料理使用時、食材を消費しない事がある", "cn": "菜刀：料理使用时，有时不会消耗食材"}
+{"id": "Map644.rvdata2#298", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[48].@parameters[0]", "jp": "そろばん：商技のゴールド消費量を軽減", "cn": "算盘：商技的黄金消耗量减少"}
+{"id": "Map644.rvdata2#299", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[50].@parameters[0]", "jp": "メス：医術で味方に有利な効果の持続ターンが長くなる", "cn": "手术刀：医术使队友的有利效果持续回合变长"}
+{"id": "Map644.rvdata2#300", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[51].@parameters[0]", "jp": "　　　毒・ゾンビ状態の敵を医術で攻撃すると特大ダメージ", "cn": "　　　用医术攻击处于中毒・僵尸状态的敌人会造成特大伤害"}
+{"id": "Map644.rvdata2#301", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[52].@parameters[0]", "jp": "カード：会心率が非常に高く、2回行動できる事がある", "cn": "卡牌：会心率非常高，有时可以进行两次行动"}
+{"id": "Map644.rvdata2#302", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[54].@parameters[0]", "jp": "皿：メイドチェンジ系スキルの持続ターン数が長くなる", "cn": "盘：女仆变身系技能的持续回合数变长"}
+{"id": "Map644.rvdata2#303", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[55].@parameters[0]", "jp": "　　恍惚・失禁状態の敵を御奉仕で攻撃すると特大ダメージ", "cn": "　　用侍奉攻击处于恍惚・失禁状态的敌人会造成特大伤害"}
+{"id": "Map644.rvdata2#304", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[56].@parameters[0]", "jp": "魔導書：魔導科学のSP消費量軽減", "cn": "魔导书：魔导科学的SP消耗量减少"}
+{"id": "Map644.rvdata2#305", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[57].@parameters[0]", "jp": "　　　　魔本術、錬金術使用時にアイテムを消費しない事がある", "cn": "　　　　使用魔本术、炼金术时，有时不会消耗物品"}
+{"id": "Map644.rvdata2#306", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[59].@parameters[0]", "jp": "銃：強化状態の敵を銃技で攻撃すると特大ダメージ", "cn": "铳：强化状态的敌人用铳技攻击会造成特大伤害"}
+{"id": "Map644.rvdata2#307", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[60].@parameters[0]", "jp": "淫具：敏感状態の敵を淫技で攻撃すると特大ダメージ", "cn": "淫具：敏感状态的敌人用淫技攻击会造成特大伤害"}
+{"id": "Map644.rvdata2#308", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[62].@parameters[1]", "jp": "スキル固有能力の章", "cn": "技能固有能力章"}
+{"id": "Map644.rvdata2#309", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[64].@parameters[0]", "jp": "尖剣技：使用後にSP小回復", "cn": "尖剑技：使用后SP小幅回复"}
+{"id": "Map644.rvdata2#310", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[65].@parameters[0]", "jp": "　　　　尖剣装備時はSP回復量がアップ", "cn": "　　　　装备尖剑时SP回复量增加"}
+{"id": "Map644.rvdata2#311", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[66].@parameters[0]", "jp": "槍技：通常より発動が早い", "cn": "枪技：比通常更早发动"}
+{"id": "Map644.rvdata2#312", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[67].@parameters[0]", "jp": "斧技：防御力無視", "cn": "斧技：无视防御力"}
+{"id": "Map644.rvdata2#313", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[69].@parameters[0]", "jp": "踊る：通常より発動が早い", "cn": "跳舞：比通常更早发动"}
+{"id": "Map644.rvdata2#314", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[70].@parameters[0]", "jp": "歌う：通常より発動が早い", "cn": "歌唱：比通常更早发动"}
+{"id": "Map644.rvdata2#315", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[71].@parameters[0]", "jp": "海賊技：スキル使用時、支援砲撃で反撃する事がある", "cn": "海贼技：使用技能时，有时会通过支援炮击反击"}
+{"id": "Map644.rvdata2#316", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[72].@parameters[0]", "jp": "ヒーロー技：残りHPが低いほど威力アップ", "cn": "英雄技：剩余HP越低威力越大"}
+{"id": "Map644.rvdata2#317", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[74].@parameters[0]", "jp": "マキナ：防御力無視", "cn": "器械：无视防御力"}
+{"id": "Map644.rvdata2#318", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[75].@parameters[0]", "jp": "王技：スキル使用時、スキルに応じて反撃する事がある", "cn": "王技：使用技能时，根据技能有时会反击"}
+{"id": "Map644.rvdata2#319", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[76].@parameters[0]", "jp": "勇者技：残りHPが低いほど威力アップ", "cn": "勇者技：剩余HP越低威力越大"}
+{"id": "Map644.rvdata2#320", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[77].@parameters[0]", "jp": "魔技：最も高い能力値が威力に反映", "cn": "魔技：最高的能力值会反映在威力上"}
+{"id": "Map644.rvdata2#321", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[79].@parameters[0]", "jp": "海技：使用スキルの属性を弱点として付加", "cn": "海技：使用技能的属性附加弱点"}
+{"id": "Map644.rvdata2#322", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[80].@parameters[0]", "jp": "粘液技：ヌルヌル状態の敵に特大ダメージ", "cn": "粘液技：对处于黏滑状态的敌人造成特大伤害"}
+{"id": "Map644.rvdata2#323", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[81].@parameters[0]", "jp": "蛇技：拘束状態の敵に大ダメージ", "cn": "蛇技：对处于拘束状态的敌人造成大量伤害"}
+{"id": "Map644.rvdata2#324", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[82].@parameters[0]", "jp": "獣技：暗闇状態の敵に特大ダメージ", "cn": "兽技：对处于黑暗状态的敌人造成特大伤害"}
+{"id": "Map644.rvdata2#325", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[84].@parameters[0]", "jp": "翼技：攻撃した相手の素早さ低下", "cn": "翼技：攻击后使对手的敏捷降低"}
+{"id": "Map644.rvdata2#326", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[85].@parameters[0]", "jp": "虫技：スキル使用時、防御状態になる", "cn": "虫技：使用技能时，进入防御状态"}
+{"id": "Map644.rvdata2#327", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[86].@parameters[0]", "jp": "植物技：毒・混乱・麻痺状態の敵に特大ダメージ", "cn": "植物技：对处于中毒・混乱・麻痹状态的敌人造成特大伤害"}
+{"id": "Map644.rvdata2#328", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[88].@parameters[0]", "jp": "屍技：（ゾンビ習得技）毒・ゾンビ状態の敵に大ダメージ", "cn": "尸技：（僵尸習得技）中毒・僵尸状态的敌人受到大伤害"}
+{"id": "Map644.rvdata2#329", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[89].@parameters[0]", "jp": "　　　（ゴースト習得技）混乱・睡眠状態の敵に大ダメージ", "cn": "　　　（幽灵习得技）对处于混乱・睡眠状态的敌人造成大量伤害"}
+{"id": "Map644.rvdata2#330", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[90].@parameters[0]", "jp": "造技：使用スキルに応じてスイッチングを行い能力値強化", "cn": "造技：根据使用的技能进行切换，强化能力值"}
+{"id": "Map644.rvdata2#331", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[91].@parameters[0]", "jp": "自然感応：使用した技の属性耐性が高まる", "cn": "自然感应：使用技能后，属性耐性提高"}
+{"id": "Map644.rvdata2#332", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[93].@parameters[0]", "jp": "ブレス：現在HPが高いほど威力アップ", "cn": "吐息：当前HP越高，威力越大"}
+{"id": "Map644.rvdata2#333", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[95].@parameters[1]", "jp": "あとがきを読む", "cn": "阅读后记"}
+{"id": "Map644.rvdata2#334", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[97].@parameters[0]", "jp": "～あとがき～", "cn": "～后记～"}
+{"id": "Map644.rvdata2#335", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[98].@parameters[0]", "jp": "がんばって書いたから、役立ててね", "cn": "努力写完了，希望能帮到你"}
+{"id": "Map644.rvdata2#336", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[99].@parameters[0]", "jp": "　　　　　　　　　　　　　　うさぎ", "cn": "　　　　　　　　　　　　　　兔子"}
+{"id": "Map644.rvdata2#337", "file": "Map644.rvdata2", "path": "$.@events{19}.@pages[0].@list[101].@parameters[1]", "jp": "読むのをやめる", "cn": "停止阅读"}
+{"id": "Map644.rvdata2#338", "file": "Map644.rvdata2", "path": "$.@events{13}.@pages[0].@list[1].@parameters[0]", "jp": "エンチャントエラーテスト", "cn": "附魔错误测试"}
+{"id": "Map644.rvdata2#339", "file": "Map644.rvdata2", "path": "$.@events{13}.@pages[0].@list[4].@parameters[0]", "jp": "終了", "cn": "结束"}
+{"id": "Map644.rvdata2#340", "file": "Map644.rvdata2", "path": "$.@events{10}.@pages[0].@list[26].@parameters[0]", "jp": "終章開始につき、過去の迷宮から弾き出された！", "cn": "终章开始，被从过去的迷宫中弹出！"}
+{"id": "Map644.rvdata2#341", "file": "Map644.rvdata2", "path": "$.@events{7}.@pages[0].@list[1].@parameters[0]", "jp": "【影紬】", "cn": "【影䌷】"}
+{"id": "Map644.rvdata2#342", "file": "Map644.rvdata2", "path": "$.@events{7}.@pages[0].@list[2].@parameters[0]", "jp": "ジュークボックス影紬にようこそ。", "cn": "欢迎来到音乐盒影䌷。"}
+{"id": "Map644.rvdata2#343", "file": "Map644.rvdata2", "path": "$.@events{7}.@pages[0].@list[3].@parameters[0]", "jp": "どの曲を楽しまれますか……？", "cn": "您想听哪首曲子……？"}
+{"id": "Map644.rvdata2#345", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[2].@parameters[0]", "jp": "ここは、混沌の迷宮……", "cn": "这里，是混沌的迷宫……"}
+{"id": "Map644.rvdata2#346", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[3].@parameters[0]", "jp": "終着なきカオスの特異点だ。", "cn": "是无尽混沌的特异点。"}
+{"id": "Map644.rvdata2#347", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[4].@parameters[0][0]", "jp": "混沌の迷宮の説明を聞く", "cn": "听取混沌迷宫的说明"}
+{"id": "Map644.rvdata2#348", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[4].@parameters[0][1]", "jp": "用はない", "cn": "没有事情"}
+{"id": "Map644.rvdata2#349", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[5].@parameters[1]", "jp": "混沌の迷宮の説明を聞く", "cn": "听取混沌迷宫的说明"}
+{"id": "Map644.rvdata2#351", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[9].@parameters[0]", "jp": "混沌の迷宮とは、果てしないダンジョン。", "cn": "混沌的迷宫，是无尽的地下城。"}
+{"id": "Map644.rvdata2#352", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[10].@parameters[0]", "jp": "ゴールは存在せず、延々と奥に潜っていく事となる。", "cn": "没有终点，只能不断深入。"}
+{"id": "Map644.rvdata2#354", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[13].@parameters[0]", "jp": "内部のフロア構成は、ダンジョンに入るたびに変わる。", "cn": "内部的楼层结构，每次进入迷宫都会变化。"}
+{"id": "Map644.rvdata2#355", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[14].@parameters[0]", "jp": "宝箱の配置なども変化するから、マップの記憶に意味はない。", "cn": "宝箱的配置也会改变，记忆地图毫无意义。"}
+{"id": "Map644.rvdata2#357", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[17].@parameters[0]", "jp": "深く潜れば潜るほど、登場する敵は強くなっていく。", "cn": "越深入，出现的敌人越强。"}
+{"id": "Map644.rvdata2#358", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[18].@parameters[0]", "jp": "同じモンスターでも、深層ほど能力が高くなるのだ。", "cn": "即使是同一种魔物，深层的能力也会更高。"}
+{"id": "Map644.rvdata2#360", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[21].@parameters[0]", "jp": "また特定の階層では、ボスが道を阻んでくる。", "cn": "在特定的楼层，会有Boss阻挡道路。"}
+{"id": "Map644.rvdata2#361", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[22].@parameters[0]", "jp": "そいつを倒さなければ、先に進むことは出来ないのだ。", "cn": "不打败它，就无法前进。"}
+{"id": "Map644.rvdata2#363", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[25].@parameters[0]", "jp": "そして混沌の迷宮の内部では、秘具が手に入る事がある。", "cn": "在混沌的迷宫内部，有时能获得秘具。"}
+{"id": "Map644.rvdata2#364", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[26].@parameters[0]", "jp": "階層が深いほどに、強力な秘具が入手できるぞ。", "cn": "楼层越深，能获得的秘具越强。"}
+{"id": "Map644.rvdata2#366", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[29].@parameters[0]", "jp": "そしてダンジョン内で敵と戦うたび、レアポイントが高くなる。", "cn": "每次在迷宫内与敌人战斗，稀有度点数都会提高。"}
+{"id": "Map644.rvdata2#367", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[30].@parameters[0]", "jp": "レアポイントが高ければ、より貴重な秘具が入手できるかもな。", "cn": "稀有度点数越高，或许能获得更珍贵的秘具。"}
+{"id": "Map644.rvdata2#369", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[33].@parameters[0]", "jp": "またレアポイントが高いほど、拾える秘具の能力も上がる。", "cn": "而且稀有点数越高，能捡到的秘具能力也越强。"}
+{"id": "Map644.rvdata2#370", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[34].@parameters[0]", "jp": "優れた装備が欲しければ、なるべく戦闘を重ねる事だ。", "cn": "想要优秀的装备，就尽量多战斗吧。"}
+{"id": "Map644.rvdata2#372", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[37].@parameters[0]", "jp": "しかしダンジョンから出てしまえば、レアポイントは元に戻る。", "cn": "但是一旦从迷宫出来，稀有点数就会恢复原样。"}
+{"id": "Map644.rvdata2#373", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[38].@parameters[0]", "jp": "別のダンジョンにレアポイントの持ち越しは出来ないぞ。", "cn": "稀有点数不能带到其他迷宫。"}
+{"id": "Map644.rvdata2#375", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[41].@parameters[0]", "jp": "なお、ダンジョン内では特定の階層でしかセーブできない。", "cn": "另外，迷宫内只能在特定楼层存档。"}
+{"id": "Map644.rvdata2#376", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[42].@parameters[0]", "jp": "重要な事なので、覚えておくがいい。", "cn": "这是很重要的事，记住就好。"}
+{"id": "Map644.rvdata2#378", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[45].@parameters[0]", "jp": "ダンジョンから脱出したい場合、中にいる白兎に頼め。", "cn": "如果想从迷宫逃脱，可以求助里面的白兔。"}
+{"id": "Map644.rvdata2#379", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[46].@parameters[0]", "jp": "……まあ、死んで戻る事も出来るがな。", "cn": "……嘛，死了也能回来。"}
+{"id": "Map644.rvdata2#381", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[49].@parameters[0]", "jp": "一度脱出して、再びダンジョンに挑む場合……", "cn": "如果逃脱后，再次挑战迷宫……"}
+{"id": "Map644.rvdata2#382", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[50].@parameters[0]", "jp": "原則的には、また第1階層からになるので注意が必要だ。", "cn": "原则上，还是要从第一层开始，需要注意。"}
+{"id": "Map644.rvdata2#384", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[53].@parameters[0]", "jp": "これ以上は、アドバイスしてやる義理はない。", "cn": "再多的建议，我也没有义务提供了。"}
+{"id": "Map644.rvdata2#385", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[54].@parameters[0]", "jp": "そこで暇そうにしている白兎にでも聞け。", "cn": "去找那边看起来很闲的白兔问问吧。"}
+{"id": "Map644.rvdata2#387", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[57].@parameters[0]", "jp": "先も言ったように、このダンジョンにゴールはない。", "cn": "如前所述，这个迷宫没有终点。"}
+{"id": "Map644.rvdata2#388", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[58].@parameters[0]", "jp": "どこまで潜る事ができるか、己の限界に挑むがいい。", "cn": "挑战自己的极限，看看能潜到多深吧。"}
+{"id": "Map644.rvdata2#389", "file": "Map644.rvdata2", "path": "$.@events{11}.@pages[0].@list[60].@parameters[1]", "jp": "用はない", "cn": "没有事情"}
+{"id": "Map644.rvdata2#390", "file": "Map644.rvdata2", "path": "$.@events{1}.@pages[0].@list[3].@parameters[0]", "jp": "【ノア】", "cn": "【诺亚】"}
+{"id": "Map644.rvdata2#391", "file": "Map644.rvdata2", "path": "$.@events{1}.@pages[0].@list[4].@parameters[0]", "jp": "よく、ご無事で戻られました。", "cn": "您平安归来真是太好了。"}
+{"id": "Map644.rvdata2#392", "file": "Map644.rvdata2", "path": "$.@events{1}.@pages[0].@list[5].@parameters[0]", "jp": "大神官として、勤めを果たしましょう――", "cn": "作为大神官，我会尽职尽责――"}
+{"id": "Map644.rvdata2#393", "file": "Map644.rvdata2", "path": "$.@events{1}.@pages[0].@list[10].@parameters[0]", "jp": "【ノア】", "cn": "【诺亚】"}
+{"id": "Map644.rvdata2#394", "file": "Map644.rvdata2", "path": "$.@events{1}.@pages[0].@list[11].@parameters[0]", "jp": "転職後は、装備やアビリティの確認を忘れずに。", "cn": "转职后，别忘了检查装备和能力。"}
+{"id": "Map644.rvdata2#395", "file": "Map644.rvdata2", "path": "$.@events{1}.@pages[0].@list[12].@parameters[0]", "jp": "どうか、イリアス様のお導きがあらん事を……", "cn": "愿伊莉娅丝大人指引我们……"}
+{"id": "Map644.rvdata2#396", "file": "Map644.rvdata2", "path": "$.@events{12}.@pages[0].@list[3].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#397", "file": "Map644.rvdata2", "path": "$.@events{12}.@pages[0].@list[4].@parameters[0]", "jp": "おや……終章より前に、ここに来たことがあるみたいだね。", "cn": "哦……你好像在终章之前就来过这里。"}
+{"id": "Map644.rvdata2#398", "file": "Map644.rvdata2", "path": "$.@events{12}.@pages[0].@list[5].@parameters[0]", "jp": "世界の理が変わった影響で、ここのバランスも変わったんだ。", "cn": "由于世界法则的变化，这里的平衡也改变了。"}
+{"id": "Map644.rvdata2#399", "file": "Map644.rvdata2", "path": "$.@events{12}.@pages[0].@list[7].@parameters[0]", "jp": "【白兎】", "cn": "【白兔】"}
+{"id": "Map644.rvdata2#400", "file": "Map644.rvdata2", "path": "$.@events{12}.@pages[0].@list[8].@parameters[0]", "jp": "だから、以前の到達階層記録はリセットされるの。", "cn": "所以，之前的到达楼层记录会被重置。"}
+{"id": "Map644.rvdata2#401", "file": "Map644.rvdata2", "path": "$.@events{12}.@pages[0].@list[9].@parameters[0]", "jp": "前の記録に応じて、うさぎポイントをプレゼントするよ！", "cn": "根据之前的记录，赠送你兔子点数！"}
+{"id": "Map644.rvdata2#402", "file": "Map644.rvdata2", "path": "$.@events{12}.@pages[0].@list[21].@parameters[0]", "jp": "\\V[11] UPを手に入れた！", "cn": "\\V[11] UP入手了！"}
+{"id": "Map644.rvdata2#403", "file": "Map644.rvdata2", "path": "$.@display_name", "jp": "混沌の迷宮", "cn": "混沌迷宫"}

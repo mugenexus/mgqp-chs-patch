@@ -1,0 +1,9 @@
+{
+  "project": "mgqp-chs-patch",
+  "game_title": "勇者大战魔物娘！RPG（Mon-musu Quest! Paradox RPG）",
+  "game_version": "v3.06",
+  "patch_version": "v1.0.0",
+  "default_game_dir": "D:\\Games\\Mon-musu Quest Paradox RPG 3.06",
+  "default_jp_dir": "D:\\Games\\Mon-musu Quest Paradox RPG 3.06\\_trans_harness\\Data_JP",
+  "default_cn_dir": "D:\\Games\\Mon-musu Quest Paradox RPG 3.06\\Data"
+}
